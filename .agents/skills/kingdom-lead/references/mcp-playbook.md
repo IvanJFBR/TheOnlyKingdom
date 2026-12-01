@@ -30,6 +30,7 @@ Consulte sob demanda ao planejar Issues ou redigir o **Prompt do Executor** dos 
 ## 2. MCP `rpgmaker-mz` (`Redseb/rpgmaker-mz-mcp` — 128 tools)
 
 > **Pré-requisito:** Editor do RPG Maker MZ **fechado** antes de qualquer escrita.
+> **PROIBIÇÃO ABSOLUTA DE MAPEAMENTO NO RMMZ:** nunca use `paint_tiles`, `fill_area`, `paint_blueprint`, `place_object` ou `set_map_tile`. Todo mapa visual é feito exclusivamente no **Tiled** e exportado via `Tiled\tools\export_to_rmmz.ps1`. No `rpgmaker-mz`, `create_map` / `update_map` servem **apenas** para dimensões, árvore de mapas, BGM/BGS, encontros e parallax (`parallaxName: "!map<ID>"`, `parallaxShow: true`).
 
 ### Sequência padrão recomendada
 1. **Conferir projeto:** `get_project` (ou `set_project` se precisar apontar para `C:/Users/Ivan/.gemini/antigravity/scratch/TheOnlyKingdom`).
@@ -66,9 +67,11 @@ Consulte sob demanda ao planejar Issues ou redigir o **Prompt do Executor** dos 
    - Para rollback seguro: `tiled_create_checkpoint` / `tiled_preview_checkpoint_restore`.
 4. **QA Obrigatório:**
    - `tiled_validate` + `tiled_check_connectivity` + **`tiled_render_map`** (usa `tmxrasterizer.exe`) ou `tiled_render_preview` / `tiled_render_diff`.
-5. **Ponte VisuStella (`maps/*.tmj` → `maps/*.json` + Parallax):**
-   - O `tiled-mcp-pro` opera nativamente sobre `.tmj`/`.tsj` (JSON padrão do Tiled).
-   - O plugin `VisuMZ_5_TiledMZ.js` lê `.json` diretamente em `maps/` com `"image": "../img/tilesets/<Nome>.png"`. Ao finalizar um mapa `.tmj`/`.tsj`, sincronize a cópia `.json` em `maps/` (mesmo conteúdo JSON, garantindo o caminho `"../img/tilesets/..."`) e gere o parallax:
+5. **Exportação Obrigatória para o RPG Maker MZ (VisuStella `VisuMZ_5_TiledMZ.js`):**
+   - O `tiled-mcp-pro` edita exclusivamente **`.tmj`** (`maps/Map<ID>.tmj`) e **`.tsj`** (`maps/<Nome>.tsj`).
+   - O plugin `VisuMZ_5_TiledMZ.js` (já instalado e ativo) lê `./maps/Map<ID>.json` + tilesets `.json` em `maps/`.
+   - **Sempre** ao finalizar/alterar um mapa no Tiled, execute o script oficial de exportação:
      ```powershell
-     & "C:\Program Files\Tiled\tmxrasterizer.exe" --scale 1 maps\<mapa>.json img\parallaxes\!<mapa>.png
+     powershell -ExecutionPolicy Bypass -File Tiled\tools\export_to_rmmz.ps1 -MapId <ID>
      ```
+     Ele converte `.tmj`/`.tsj` → `maps/Map<ID>.json` + `maps/<Tileset>.json`, garante `"image": "../img/tilesets/<Nome>.png"` e textura `≤ 1024×1024`, e gera `img/parallaxes/!map<ID>.png` via `tmxrasterizer.exe`. Depois disso, configure o container `data/MapXXX.json` via `rpgmaker-mz` (`update_map`: `width`, `height`, `parallaxName: "!map<ID>"`, `parallaxShow: true`).

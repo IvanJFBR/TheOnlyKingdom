@@ -53,8 +53,8 @@ Após aprovação do Story Pack (ou quando o usuário pedir para estruturar um �
 2. Reserve faixas de IDs antes de abrir issues (use `list_allocated_ids` / `next_free_id` no `rpgmaker-mz`).
 3. Crie **1 Épico (Issue pai)** + **Sub-issues atômicas** (`issue_write` + `sub_issue_write`) organizadas em **4 Waves** com `Blocked by` / `Blocks` explícitos:
    - **Wave 1 — Fundação:** Banco de dados (atores, itens, skills, inimigos, switches/variáveis) e tilesets/terrenos base.
-   - **Wave 2 — Mapas (bloqueada pela Wave 1):** 1 issue por mapa no Tiled (`maps/*.json` / `.tmj`) + exportação do parallax `!mapX.png` (`tmxrasterizer.exe`).
-   - **Wave 3 — Cenas & Eventos (bloqueada pelo respectivo Mapa da Wave 2 + DB da Wave 1):** 1 issue por mapa para montar NPCs, diálogos, baús, transferências e cutscenes no RMMZ.
+   - **Wave 2 — Mapas (bloqueada pela Wave 1):** **REGRA ABSOLUTA: todo mapa nasce no Tiled** (`maps/Map<ID>.tmj` via MCP `tiled`, **proibido** pintar tiles direto no RMMZ) e é exportado para o jogo via `Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` (gera `maps/Map<ID>.json`, tilesets `.json` e parallax `!map<ID>.png`), seguido apenas da criação/configuração do container `data/MapXXX.json` no RMMZ (`width`, `height`, `parallaxName: "!map<ID>"`, `parallaxShow: true`).
+   - **Wave 3 — Cenas & Eventos (bloqueada pelo respectivo Mapa da Wave 2 + DB da Wave 1):** 1 issue por mapa para montar NPCs, diálogos, baús, transferências e cutscenes em `data/MapXXX.json` no RMMZ (sem pintar tiles).
    - **Wave 4 — Integração & QA Final (bloqueada pela Wave 3):** `validate_project`, `validate_references`, `render_map` / `run_playtest` e atualização do Memory Bank.
 4. **Prompt autossuficiente em cada Issue:** toda sub-issue DEVE conter o bloco **"Prompt do Executor"** pronto para colar/passar ao Worker, incluindo: arquivos permitidos (**File-Ownership**), trechos do Story Pack, invariantes técnicos relevantes, validação obrigatória e critérios de aceite.
 5. Registre o novo Épico em `.agents/memory/epicsIndex.md` e `activeContext.md`.

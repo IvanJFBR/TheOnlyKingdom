@@ -2,14 +2,14 @@
 
 ## 1. Checklists de Revisão do Especialista (Antes de Aprovar uma Issue)
 
-### Checklist — Mapas (Tiled / Wave 2)
+### Checklist — Mapas (Tiled / Wave 2 — PROIBIDO pintar no RMMZ)
+- [ ] Mapa criado/editado **exclusivamente no Tiled** em `maps/Map<ID>.tmj` (nenhum tile pintado diretamente no RMMZ).
 - [ ] Escala `48×48 px` e dimensões batem com `regions.md`.
 - [ ] 4 Group Layers corretos (`Below` zIndex 1, `Same` zIndex 3, `Above` zIndex 4, `System` com metadados padrão).
-- [ ] Caminhos de tileset seguem regra VisuStella (`maps/*.json` → `"../img/tilesets/..."`, sem `../../`).
-- [ ] Texturas respeitam limite `≤ 1024×1024 px`.
 - [ ] `tiled_validate` e `tiled_check_connectivity` passaram sem erros.
 - [ ] `tiled_render_map` / `tiled_render_preview` inspecionado visualmente (sem bordas quebradas, sem portas bloqueadas).
-- [ ] Parallax `!mapX.png` exportado em `img/parallaxes/` com dimensão exata `(L*48) × (A*48)`.
+- [ ] Script oficial rodou com `ok: true`: `powershell -ExecutionPolicy Bypass -File Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` (gerou `maps/Map<ID>.json`, tilesets `maps/*.json` com `"../img/tilesets/..."` ≤ 1024×1024 e `img/parallaxes/!map<ID>.png` com `(L*48) × (A*48)`).
+- [ ] Container `data/MapXXX.json` sincronizado no RMMZ (`width`, `height`, `parallaxName: "!map<ID>"`, `parallaxShow: true`).
 
 ### Checklist — Banco de Dados & Cenas (RMMZ / Waves 1 e 3)
 - [ ] IDs de switches, variáveis, mapas e itens batem com as faixas reservadas no Épico.

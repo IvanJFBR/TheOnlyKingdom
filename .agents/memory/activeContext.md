@@ -5,7 +5,8 @@
 ## Estado Atual
 - **Ambiente & MCPs:** `github`, `rpgmaker-mz` (`Redseb/rpgmaker-mz-mcp` v1.4.0, 128 tools) e `tiled` (`sitapix/tiled-mcp-pro` v0.2.0, 52 tools + `tmxrasterizer.exe`) instalados e validados no Antigravity.
 - **Governança:** Skill unificada `kingdom-lead` e Memory Bank enxuto configurados em `.agents/`.
-- **Mapa Base:** `Map001` (17×13 tiles, 816×624 px) com grupos `Below`/`Same`/`Above`/`System` e parallax `img/parallaxes/!map1.png` sincronizado.
+- **Pipeline de Mapas (Regra Absoluta):** Mapas criados **somente no Tiled** (`maps/Map<ID>.tmj` + `maps/*.tsj`), exportados para o VisuStella `VisuMZ_5_TiledMZ.js` (já instalado e ativo) via `Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` → `maps/Map<ID>.json` + `img/parallaxes/!map<ID>.png`.
+- **Mapa Base:** `Map001` (`maps/Map1.tmj` → `maps/Map1.json`, 17×13 tiles, 816×624 px) com grupos `Below`/`Same`/`Above`/`System` e parallax `img/parallaxes/!map1.png` validado via MCP `tiled`.
 - **Épicos Ativos:** nenhum aberto ainda (ver `epicsIndex.md`).
 
 ## Decisões Recentes

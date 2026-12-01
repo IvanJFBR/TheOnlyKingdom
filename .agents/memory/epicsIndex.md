@@ -12,5 +12,5 @@
 - *(nenhum ainda)*
 
 ## Mapa de Alocação Rápida (Anti-Colisão)
-- **Mapas existentes:** `Map001` (`maps/map1.json`, 17×13, parallax `img/parallaxes/!map1.png`).
+- **Mapas existentes:** `Map001` (fonte Tiled `maps/Map1.tmj` → runtime `maps/Map1.json`, 17×13, parallax `img/parallaxes/!map1.png`).
 - **Faixas reservadas de Switches / Variáveis:** consultar sempre `list_allocated_ids` antes de reservar novas faixas por Épico.

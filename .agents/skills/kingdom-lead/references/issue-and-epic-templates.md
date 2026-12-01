@@ -89,15 +89,15 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 
 ### Invariantes Técnicos Obrigatórios
 - <Copie apenas os invariantes aplicáveis de `.agents/memory/systemPatterns.md`, ex.:>
+  - **REGRA ABSOLUTA:** Mapas são feitos **exclusivamente no Tiled** (`maps/Map<ID>.tmj`). **PROIBIDO** usar `paint_tiles`, `fill_area`, `paint_blueprint`, `place_object` ou `set_map_tile` no `rpgmaker-mz`.
   - Grade 48×48 px; texturas ≤ 1024×1024 px.
-  - JSONs de tileset diretamente em `maps/` com `"image": "../img/tilesets/<Nome>.png"` (regra VisuStella `paths.shift()`).
   - 4 Group Layers: `Below` (zIndex 1), `Same` (zIndex 3), `Above` (zIndex 4), `System` (metadados padrão).
-  - Exportar parallax via `tmxrasterizer.exe --scale 1 ... img/parallaxes/!mapX.png`.
-  - Para RMMZ: usar `wrap: true` em diálogos, `build_*` builders de evento e nunca deixar autorun sem self-switch/condição de saída.
+  - Exportar sempre com `powershell -ExecutionPolicy Bypass -File Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` (gera `maps/Map<ID>.json`, tilesets `maps/*.json` com `"../img/tilesets/..."` e parallax `img/parallaxes/!map<ID>.png`).
+  - No `rpgmaker-mz`: atualizar apenas o container `data/MapXXX.json` (`width`, `height`, `parallaxName: "!map<ID>"`, `parallaxShow: true`) e eventos (`wrap: true`, `build_*`, nunca autorun sem condição de saída).
 
 ### Validação Obrigatória Antes de Reportar Conclusão
 *(Consulte `mcp-playbook.md` ao montar este bloco para incluir a sequência exata do MCP.)*
-- <Ex. Tiled:> Seguir `tiled_get_map_summary` → `tiled_preview_*` → `tiled_apply_change_set`; validar com `tiled_validate`, `tiled_check_connectivity` e `tiled_render_map` (informar caminho do PNG) + sincronizar `.json` em `maps/` e parallax `!mapX.png`.
+- <Ex. Tiled:> Seguir `tiled_get_map_summary` → `tiled_preview_*` → `tiled_apply_change_set`; validar com `tiled_validate`, `tiled_check_connectivity` e `tiled_render_map` (PNG); rodar `Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` com `ok: true` e sincronizar container `data/MapXXX.json`.
 - <Ex. RMMZ:> Usar `list_names`/`list_allocated_ids`/`build_*`/`create_npc` (`wrap: true`); validar com `validate_event` / `validate_project`, `validate_references` e `render_map` (quando aplicável).
 
 ### Critérios de Aceite

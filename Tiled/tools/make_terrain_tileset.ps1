@@ -1,4 +1,4 @@
-# Converte um tileset de autotiles A2 do RPG Maker MZ em um tileset de terreno
+﻿# Converte um tileset de autotiles A2 do RPG Maker MZ em um tileset de terreno
 # (Wang "corner") para o Tiled. Cada autotile vira 16 tiles de 48x48.
 # O RMMZ só aceita imagens de tileset de até 1024x1024, então a saída é dividida
 # em partes de 16 autotiles (768x768): <Name>_Terrain1, <Name>_Terrain2, ...
@@ -60,8 +60,10 @@ $json = [ordered]@{
   tiledversion = "1.12.2"; type = "tileset"; version = "1.10"; wangsets = $wangsets
 } | ConvertTo-Json -Depth 10 -Compress
 [System.IO.File]::WriteAllText("$root\maps\$tn.json", $json)
+# Também salva como .tsj para edição nativa via MCP tiled (sitapix/tiled-mcp-pro)
+[System.IO.File]::WriteAllText("$root\maps\$tn.tsj", $json)
 # Também salva em maps\tilesets\ para compatibilidade se aberto de lá
 [System.IO.File]::WriteAllText("$root\maps\tilesets\$tn.json", $json)
-"OK: terrenos $($first + 1)-$($first + $count) -> maps\$tn.json"
+"OK: terrenos $($first + 1)-$($first + $count) -> maps\$tn.tsj + maps\$tn.json"
 }
 $src.Dispose()

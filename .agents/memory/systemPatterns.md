@@ -2,6 +2,18 @@
 
 > Mantenha este arquivo **enxuto** (meta ≤ 90 linhas). Guarde apenas invariantes técnicos que impedem bugs graves.
 
+## 0. REGRA ABSOLUTA — Mapas SOMENTE no Tiled (Exportados para o RMMZ)
+- **Plugin já instalado e ativo:** `VisuMZ_5_TiledMZ.js` (v0.16, `status: true` em `js/plugins.js`). Ele carrega automaticamente `./maps/Map<ID>.json` para cada `data/MapXXX.json`.
+- **PROIBIDO criar/pintar mapas direto no RPG Maker MZ:** nunca usar `paint_tiles`, `fill_area`, `paint_blueprint`, `place_object` ou `set_map_tile` do MCP `rpgmaker-mz`.
+- **Pipeline oficial obrigatório de todo mapa:**
+  1. Criar/editar fonte no **Tiled** (via MCP `tiled`): `maps/Map<ID>.tmj` + tilesets `maps/<Nome>.tsj`.
+  2. Exportar para o jogo com **1 comando**:
+     ```powershell
+     powershell -ExecutionPolicy Bypass -File Tiled\tools\export_to_rmmz.ps1 -MapId <ID>
+     ```
+     *(Gera `maps/Map<ID>.json`, sincroniza `maps/<Tileset>.json` com `"image": "../img/tilesets/<Nome>.png"`, valida limite ≤ 1024×1024 e exporta o parallax `img/parallaxes/!map<ID>.png` via `tmxrasterizer.exe`.)*
+  3. No **RPG Maker MZ** (via MCP `rpgmaker-mz`), `data/MapXXX.json` atua **apenas como container**: configurar `width`, `height`, `parallaxName: "!map<ID>"`, `parallaxShow: true`, BGM/BGS/encontros e **eventos/NPCs/baús/transfers**.
+
 ## 1. Escala e Texturas (RMMZ + Tiled)
 - **Grade obrigatória:** `48×48 px` em todos os mapas e tilesets (nunca 32px).
 - **Limite WebGL do RMMZ:** imagens de tileset **≤ 1024×1024 px** (folhas A2 decompostas em blocos de no máximo 16 autotiles, 768×768 px).
