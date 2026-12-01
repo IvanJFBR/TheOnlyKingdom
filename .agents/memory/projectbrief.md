@@ -1,7 +1,16 @@
-# Project Brief - The Only Kingdom
+# Project Brief — The Only Kingdom
 
-## Visão Geral
+## Identidade
+- **Projeto:** The Only Kingdom (RPG 2D)
+- **Repositório GitHub:** `IvanJFBR/TheOnlyKingdom`
 - **Motor:** RPG Maker MZ
-- **Projeto:** The Only Kingdom
-- **Pipeline de Mapeamento:** Tiled Map Editor (versão 1.12.2+) integrado ao RMMZ via plugin VisuStella [VisuMZ_5_TiledMZ.js].
-- **Controle & Automação:** Agentes do Antigravity IDE conectados via MCP Servers (`tiled-ai` e `rpgmaker-mz`).
+- **Mapeamento:** Tiled Map Editor 1.12.2+ integrado via VisuStella (`VisuMZ_5_TiledMZ.js`)
+- **Lore Macro:** Um mundo com 4 reinos onde outrora existiu um 5º reino que controlava todos os outros, mas desapareceu misteriosamente. (Detalhes completos em `docs/story/lore-index.md` quando criado.)
+
+## Ferramentas & MCPs Ativos
+- **`github`:** Épicos, sub-issues, dependências, branches e PRs em `IvanJFBR/TheOnlyKingdom`.
+- **`rpgmaker-mz`** (`Redseb/rpgmaker-mz-mcp` — 128 tools): Banco de dados, eventos, diálogos, switches/variáveis, validação de referências, render e playtest headless.
+- **`tiled`** (`sitapix/tiled-mcp-pro` — 52 tools): Mapas, tilesets, camadas, Wang/terrenos, AutoMapping, validação, checkpoints e renderização via `tmxrasterizer.exe`.
+
+## Regra de Governança
+- A coordenação do projeto segue a skill **`kingdom-lead`** em `.agents/skills/kingdom-lead/SKILL.md`.

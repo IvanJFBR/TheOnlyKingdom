@@ -1,36 +1,42 @@
-# Memory Bank & Context Handoff Protocol
+# Memory Bank & Context Governance Protocol
 
-Este protocolo evita degradação de contexto, alucinações e perda de histórico em conversas longas através da persistência de estado em arquivos e handoffs estruturados.
-
----
-
-## 1. Estrutura do Memory Bank
-O estado contínuo do projeto fica salvo na pasta `.agents/memory/`:
-- `projectbrief.md`: Visão geral do jogo, escopo e tecnologias centrais.
-- `systemPatterns.md`: Padrões de arquitetura, convenções técnicas (ex: escala de tiles, caminhos do VisuStella, scripts de geração).
-- `activeContext.md`: Estado atual, foco recente, decisões tomadas na sessão e o que está pendente.
-- `progress.md`: O que já está implementado e validado, problemas conhecidos e backlog de tarefas.
+Protocolo obrigatório para continuidade entre sessões com **baixo consumo de tokens** e **zero perda de contexto**.
 
 ---
 
-## 2. Inicialização de um Novo Agente
-Ao iniciar uma nova sessão ou receber a primeira mensagem neste repositório:
-1. **Consulte o Memory Bank:** Leia `.agents/memory/activeContext.md` e `.agents/memory/systemPatterns.md` antes de tomar decisões arquiteturais.
-2. Confirme o entendimento do estado atual e pergunte qual é a prioridade da nova sessão.
+## 1. Estrutura & Orçamento de Tamanho (`.agents/memory/`)
+| Arquivo | Conteúdo | Meta de Tamanho |
+| :--- | :--- | :---: |
+| `projectbrief.md` | Identidade, stack, repo GitHub, MCPs ativos | ≤ 25 linhas |
+| `systemPatterns.md` | Invariantes técnicos imutáveis (48px, VisuStella, camadas, MCPs) | ≤ 90 linhas |
+| `epicsIndex.md` | Tabela enxuta de Épicos ativos/concluídos, Wave atual e mapas existentes | ≤ 50 linhas |
+| `activeContext.md` | Estado exato atual, decisões recentes, próximo passo imediato | ≤ 45 linhas |
+| `progress.md` | Marcos concluídos (resumidos) e backlog macro | ≤ 50 linhas |
+
+> **Total alvo do Memory Bank inteiro:** ≤ 260 linhas. Nunca despeje lore extenso, logs de terminal ou listas longas de issues aqui — lore vai para `docs/story/` e detalhes de tarefas ficam nas Issues do GitHub.
 
 ---
 
-## 3. Gatilhos de Atualização e Handoff (Encerramento de Contexto)
-O agente deve acionar o procedimento de handoff quando:
-- Uma grande etapa ou milestone for concluído com sucesso.
-- A conversa estiver ficando muito longa ou com muitas saídas de terminal acumuladas.
-- O usuário solicitar o encerramento, handoff ou preparação para um novo chat.
+## 2. Quem Lê o Memory Bank (Economia de Tokens)
+- **Apenas o Especialista Líder (`kingdom-lead`)** lê `.agents/memory/` no início da sessão.
+- **Subagentes / Workers NÃO leem o Memory Bank por padrão.** O Especialista inclui no prompt da Issue apenas os trechos necessários (ou aponta 1 arquivo específico quando estritamente ligado à tarefa).
 
-### Procedimento de Handoff:
-1. **Atualizar os arquivos do Memory Bank:**
-   - Registre o que foi finalizado em `progress.md`.
-   - Atualize `activeContext.md` com o status exato dos arquivos, decisões recentes e próximos passos imediatos.
-   - Adicione novos aprendizados técnicos ou regras em `systemPatterns.md`.
-2. **Gerar o Prompt do Próximo Agente:**
-   - Finalize a resposta fornecendo um bloco de texto curto e objetivo que o usuário poderá simplesmente colar na abertura do novo chat.
-   - Esse prompt deve instruir o novo agente a ler `.agents/memory/activeContext.md` e prosseguir a partir do ponto exato onde a sessão parou.
+---
+
+## 3. Boot de Nova Sessão (Especialista)
+1. Leia `activeContext.md`, `epicsIndex.md` e `systemPatterns.md` (e `projectbrief.md` se precisar confirmar visão geral/repo).
+2. Se houver Épico ativo em `epicsIndex.md`, consulte apenas as issues abertas daquele Épico no GitHub para confirmar o estado real (GitHub vence em caso de divergência).
+3. Confirme brevemente o estado atual e prossiga com o pedido do usuário.
+
+---
+
+## 4. Checkpoints Obrigatórios (Anti-Amnésia)
+Atualize `.agents/memory/` **antes** de encerrar qualquer um destes marcos:
+- Criação ou conclusão de um Épico ou mudança de Wave.
+- Conclusão/aprovação de uma Issue importante ou bloqueio (`needs-human`).
+- Nova convenção técnica descoberta (adicionar em `systemPatterns.md`).
+- Conversa longa ou pedido de encerramento/handoff (recomende `/compact` ao usuário após salvar o Memory Bank).
+
+### Regra de Compactação
+- Ao atualizar `activeContext.md`, **substitua** o estado antigo em vez de acumular diário infinito.
+- Ao concluir um Épico, mova-o para 1 linha em `epicsIndex.md` ("Épicos Concluídos") e 1 item em `progress.md`.

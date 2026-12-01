@@ -1,49 +1,35 @@
 # System Patterns & Convenções Técnicas
 
-## 1. Escala de Tiles (48x48)
-- Todos os mapas e tilesets no Tiled devem usar **48×48 pixels** (padrão nativo do RMMZ).
-- Tilesets RTP originais do RMMZ já vêm em 48px. Não cortar em 32px.
+> Mantenha este arquivo **enxuto** (meta ≤ 90 linhas). Guarde apenas invariantes técnicos que impedem bugs graves.
 
-## 2. Parallax de Referência no Editor
-- Utilizado como guia no editor do RMMZ para posicionamento visual de eventos (baús, NPCs, portas).
-- **Dimensões exatas:** `(largura_em_tiles * 48) x (altura_em_tiles * 48)`.
-  - Ex: Mapa de 17×13 tiles = **816×624 px**.
-- **Exportação via CLI (tmxrasterizer):**
+## 1. Escala e Texturas (RMMZ + Tiled)
+- **Grade obrigatória:** `48×48 px` em todos os mapas e tilesets (nunca 32px).
+- **Limite WebGL do RMMZ:** imagens de tileset **≤ 1024×1024 px** (folhas A2 decompostas em blocos de no máximo 16 autotiles, 768×768 px).
+- **Gerador de Terrenos (Wang Sets):** `Tiled\tools\make_terrain_tileset.ps1 -Name <NomeDoTilesetA2>` (16 peças de canto com automação de bordas).
+
+## 2. Regra Crítica de Caminhos do VisuStella (`VisuMZ_5_TiledMZ.js`)
+- O plugin executa `paths.shift()` no campo `"image"` do tileset.
+- **Obrigatório:** JSONs de tileset usados pelo jogo ficam diretamente em `maps/` referenciando `"../img/tilesets/<Nome>.png"`. Subpastas (`maps/tilesets/`) geram `"../../img/..."` e causam **404 in-game**.
+
+## 3. Parallax de Alinhamento no Editor RMMZ
+- Dimensões exatas: `(largura_tiles * 48) × (altura_tiles * 48)` (ex.: 17×13 → 816×624 px).
+- Exportação CLI:
   ```powershell
   & "C:\Program Files\Tiled\tmxrasterizer.exe" --scale 1 maps\map1.json img\parallaxes\!map1.png
   ```
-- O prefixo `!` no nome do arquivo impede o parallax de rolar com paralaxe infinito, fixando-o na grade 1:1.
+- Prefixo `!` trava o parallax na grade 1:1 (sem rolagem infinita).
 
-## 3. Regra Crítica de Caminhos do VisuStella (`VisuMZ_5_TiledMZ.js`)
-- O leitor do VisuStella executa `paths.shift()` no campo `"image"` do tileset.
-- **Regra obrigatória:** Os arquivos JSON dos tilesets devem residir diretamente na pasta `maps/` e referenciar a imagem como `"../img/tilesets/<Nome>.png"`.
-- Se o JSON estiver em subpastas como `maps/tilesets/`, o Tiled gravará `"../../img/..."`, quebrando o carregamento com erro 404.
+## 4. Estrutura Padrão de Camadas no Tiled (Group Layers)
+O VisuStella herda propriedades do grupo para as camadas filhas:
+1. **`Below`** (`group`, `zIndex: 1` int): chão e terrenos abaixo dos personagens.
+2. **`Same`** (`group`, `zIndex: 3` int): troncos, muros, móveis na altura do personagem.
+3. **`Above`** (`group`, `zIndex: 4` int): copas, telhados acima dos personagens.
+4. **`System`** (`group`, sem `zIndex`): `collision: "tile-base"`, `flags: "tile-base"`, `hiddenInGame: true`, `hideOnLevel: 1`, `level: 0`, `regionId: "tile-base"`, `terrainTag: "tile-base"`, `toLevel: "tile-base"`.
 
-## 4. Limite de Textura do RMMZ WebGL (1024×1024)
-- Imagens de tileset não podem ultrapassar 1024px de largura ou altura.
-- O gerador de terrenos decompõe folhas A2 em pacotes de no máximo 16 autotiles por imagem (768×768 px): `Outside_A2_Terrain1.png`, `Outside_A2_Terrain2.png`, etc.
-
-## 5. Gerador de Terrenos (Wang Sets)
-- Script: `Tiled\tools\make_terrain_tileset.ps1 -Name <NomeDoTilesetA2>`
-- Gera tilesets de 16 peças de canto (`corner`) com automação de bordas e curvas idêntica ao RPG Maker.
-
-## 6. Servidores MCP
-- `tiled-ai`: Comunicação via ponte local na porta padrão. Conexão no Tiled via menu **Map → Tiled AI: Connect**.
-- `rpgmaker-mz`: Servidor stdio localizado em `C:\Users\Ivan\OneDrive\Documentos\RMMZ\Usefulls\rpgmaker-mz-mcp\dist\index.js` para controle de banco de dados, mapas, eventos e variáveis.
-
-## 7. Convenção de Camadas e Pastas (Group Layers) no Tiled
-- As camadas do mapa devem ser agrupadas em 4 pastas principais (tipo `group`):
-  1. **`Below`**: Camadas de terreno/chão abaixo dos personagens. Propriedade: `zIndex: 1` (int). Camadas filhas herdam esse valor.
-  2. **`Same`**: Elementos na mesma altura dos personagens (troncos, mesas, muros). Propriedade: `zIndex: 3` (int).
-  3. **`Above`**: Elementos acima dos personagens (copas de árvores, telhados). Propriedade: `zIndex: 4` (int).
-  4. **`System`**: Camadas de sistema e metadados. Não possui `zIndex`. Contém as propriedades padrão:
-     - `collision`: "tile-base" (string)
-     - `flags`: "tile-base" (string)
-     - `hiddenInGame`: true (bool)
-     - `hideOnLevel`: 1 (int)
-     - `level`: 0 (int)
-     - `regionId`: "tile-base" (string)
-     - `terrainTag`: "tile-base" (string)
-     - `toLevel`: "tile-base" (string)
-- O VisuStella MZ (`VisuMZ_5_TiledMZ.js`) extrai camadas recursivamente (`DataManager.recursiveExtractLayers`) e repassa as propriedades do grupo para as camadas filhas que não possuírem sobreposição individual.
-
+## 5. Operação Segura dos MCPs
+- **Editor RMMZ fechado:** nunca rodar escritas do MCP `rpgmaker-mz` com o editor do RPG Maker MZ aberto (evita sobrescrita).
+- **Economia de tokens:** usar `list_names` / `get_map(..., includeData: false)` / `tiled_get_map_summary` antes de leituras completas; usar `next_free_id` / `list_allocated_ids` antes de criar switches, variáveis ou eventos comuns.
+- **Validação obrigatória antes de concluir:**
+  - Tiled: `tiled_validate` + `tiled_check_connectivity` + `tiled_render_map` (ou `tiled_render_preview`).
+  - RMMZ: `validate_project` + `validate_references` (+ `render_map` / `run_playtest` quando aplicável).
+- **Lock de arquivos em paralelo:** nunca 2 agentes editando o mesmo `MapXXX.json`, mesmo mapa Tiled ou mesmo arquivo de DB (`System.json`, `Items.json`, etc.) simultaneamente.

@@ -1,16 +1,14 @@
 # Progresso do Projeto
 
-## Concluído
-- [x] Diagnóstico de desalinhamento do parallax e escala (32px -> 48px).
-- [x] Correção dos tilesets do Tiled para a resolução padrão do RMMZ (48×48).
-- [x] Criação do script de automação de terrenos Wang Sets para o Tiled (`make_terrain_tileset.ps1`).
-- [x] Solução do bug do VisuStella TiledMZ relacionado ao corte de caminhos `../` e tamanho de textura (1024px).
-- [x] Exportação e validação in-game do Map001 com camadas de chão e estrada.
-- [x] Clonagem, compilação e configuração do servidor MCP do RPG Maker MZ (`k4zuki0539/-rpgmaker-mz-mcp`).
-- [x] Commit e push de todas as alterações para o GitHub.
-- [x] Estruturação da regra de Memory Bank e protocolo de Handoff em `.agents/rules/memory-bank.md`.
+> Meta: ≤ 50 linhas. Agrupe entregas antigas em marcos curtos para não inflar leitura.
 
-## Backlog / Pendente
-- [ ] Criação de eventos jogáveis no Map001 (ex: baú, NPC, transfer).
-- [ ] Teste de ferramentas de evento do MCP `rpgmaker-mz`.
-- [ ] Criação do próximo mapa do mundo/interior.
+## Concluído
+- [x] Pipeline Tiled ↔ RMMZ validado: escala 48×48, grupos `Below`/`Same`/`Above`/`System`, script Wang (`make_terrain_tileset.ps1`), correção `paths.shift()` do VisuStella e limite de textura 1024px.
+- [x] `Map001` exportado com parallax `!map1.png` e validado in-game.
+- [x] Upgrade de MCPs concluído: `Redseb/rpgmaker-mz-mcp` (128 tools) e `sitapix/tiled-mcp-pro` (52 tools + `tmxrasterizer.exe`).
+- [x] Skill `kingdom-lead` e Memory Bank enxuto com `epicsIndex.md` estruturados em `.agents/`.
+
+## Backlog Macro (Pré-Épicos)
+- [ ] Definir e aprovar primeiro arco narrativo (Story Pack em `docs/story/`).
+- [ ] Abrir Épico #1 no GitHub com sub-issues hierárquicas e bloqueios por Wave.
+- [ ] Implementar eventos jogáveis e primeiro fluxo completo (mapa + cenas + playtest).
