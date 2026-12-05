@@ -1,0 +1,256 @@
+﻿Transparent|透明
+Savanna Acacia Tree|アカシアの木
+Savanna Baobab Tree|バオバブの木
+Savanna Scrub Cluster|サバンナ茂み
+Feralis Small Tent|フェラリス小テント
+Feralis Medium Tent|フェラリス中テント
+Feralis Medium Tent|フェラリス中テント
+Savanna Oasis Palm|オアシスのヤシ
+Feralis Large Tent|フェラリス大テント
+Feralis Large Tent|フェラリス大テント
+Regalia Sailing Ship|レガリア帆船
+Regalia Sailing Ship|レガリア帆船
+Regalia Rowboat|レガリア小舟
+Regalia Pier (H)|レガリア桟橋（横）
+Regalia Pier (V)|レガリア桟橋（縦）
+Regalia Dock Corner|レガリア桟橋角
+Feralis Large Tent|フェラリス大テント
+Feralis Large Tent|フェラリス大テント
+Regalia Sailing Ship|レガリア帆船
+Regalia Sailing Ship|レガリア帆船
+Regalia Harbor Lighthouse|レガリア灯台
+Regalia Small Sailboat|レガリア小帆船
+Sylvanel Elven Shrine|シルヴァネル祠
+Celestia Cloud Bridge|セレスティア雲橋
+Sylvanel World-Tree|シルヴァネル世界樹
+Sylvanel World-Tree|シルヴァネル世界樹
+Celestia Sky Sanctuary|セレスティア天空聖域
+Celestia Sky Sanctuary|セレスティア天空聖域
+Regalia Harbor Lighthouse|レガリア灯台
+Empty|空
+Empty|空
+Empty|空
+Sylvanel World-Tree|シルヴァネル世界樹
+Sylvanel World-Tree|シルヴァネル世界樹
+Celestia Garden Temple|セレスティア空中神殿
+Celestia Garden Temple|セレスティア空中神殿
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Eldorath Grand Ruined Castle|エルドラス廃城
+Eldorath Grand Ruined Castle|エルドラス廃城
+Eldorath Grand Ruined Castle|エルドラス廃城
+Terras Oni Ruined Citadel|鬼の廃城砦
+Terras Oni Ruined Citadel|鬼の廃城砦
+Eldorath Miasma Fissure|エルドラス瘴気裂け目
+Eldorath Dead Monolith|エルドラス碑石
+Oni Horned Gate|鬼の角門
+Eldorath Grand Ruined Castle|エルドラス廃城
+Eldorath Grand Ruined Castle|エルドラス廃城
+Eldorath Grand Ruined Castle|エルドラス廃城
+Terras Oni Ruined Citadel|鬼の廃城砦
+Terras Oni Ruined Citadel|鬼の廃城砦
+Oni Shrine Ruins|鬼の廃社
+Crimson Boulders|紅蓮の岩
+Lava Vent|溶岩噴出孔
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空

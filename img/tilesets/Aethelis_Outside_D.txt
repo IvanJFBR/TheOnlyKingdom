@@ -1,0 +1,256 @@
+﻿Transparent|透明
+Harbor Dock Plank (Center)|桟橋床（中央）
+Harbor Dock Plank (Top)|桟橋床（上端）
+Harbor Dock Plank (Bottom)|桟橋床（下端）
+Harbor Dock Plank (Left)|桟橋床（左端）
+Harbor Dock Plank (Right)|桟橋床（右端）
+Harbor Piling Post|桟橋の杭
+Harbor Mooring Cleat|係留ビット
+Harbor Sailing Galleon|港の大型帆船
+Harbor Sailing Galleon|港の大型帆船
+Harbor Sailing Galleon|港の大型帆船
+Harbor Merchant Boat|港の商船
+Harbor Merchant Boat|港の商船
+Wooden Rowboat (H)|木製小舟（横）
+Wooden Rowboat (V)|木製小舟（縦）
+Port Cargo Stack|港の木箱積荷
+Harbor Sailing Galleon|港の大型帆船
+Harbor Sailing Galleon|港の大型帆船
+Harbor Sailing Galleon|港の大型帆船
+Harbor Merchant Boat|港の商船
+Harbor Merchant Boat|港の商船
+Port Fish Crate|港の魚箱
+Harbor Crane Post|港のクレーン
+Harbor Lantern Post|港の街灯
+Stone Fence (H)|石柵（横）
+Stone Fence (V)|石柵（縦）
+Wood Fence (H)|木柵（横）
+Wood Fence (V)|木柵（縦）
+Wide Wood Bridge (H)|木橋（横）
+Wide Wood Bridge (V)|木橋（縦）
+Market Stall (Crimson)|露店（紅）
+Market Stall (Azure)|露店（青）
+Regalia Oak Tree|レガリア大樹
+Regalia Oak Tree|レガリア大樹
+Regalia Cypress Tree|糸杉の木
+Ancient Ruin Pillar|古代遺跡の柱
+Ancient Stone Altar|古代の石祭壇
+Oni Seal Pedestal|鬼の封印台座
+Broken Ruin Arch (L)|壊れた遺跡（左）
+Broken Ruin Arch (R)|壊れた遺跡（右）
+Regalia Oak Tree|レガリア大樹
+Regalia Oak Tree|レガリア大樹
+Regalia Cypress Tree|糸杉の木
+Ancient Ruin Pillar|古代遺跡の柱
+Village Notice Board|村の掲示板
+Guard Weapon Rack|武器掛け
+Campfire Pit|焚き火
+Stone Brazier|石の篝火
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空
+Empty|空

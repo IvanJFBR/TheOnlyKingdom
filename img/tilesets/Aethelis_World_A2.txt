@@ -1,0 +1,32 @@
+﻿Grassland A|è‰åŽŸA
+Grassland A (Dark)|è‰åŽŸAï¼ˆæ¿ƒï¼‰
+Grassland B|è‰åŽŸB
+Grassland B (Dark)|è‰åŽŸBï¼ˆæ¿ƒï¼‰
+Forest|æ£®
+Forest (Conifer)|æ£®ï¼ˆé‡è‘‰æ¨¹ï¼‰
+Mountain (Grass)|å±±ï¼ˆè‰ï¼‰
+Mountain (Dirt)|å±±ï¼ˆåœŸï¼‰
+Wasteland A|è’ã‚Œåœ°A
+Wasteland B|è’ã‚Œåœ°B
+Dirt Field A|åœŸè‚ŒA
+Dirt Field B|åœŸè‚ŒB
+Forest (Dead Trees)|æ£®ï¼ˆæž¯ã‚Œæœ¨ï¼‰
+Road (Dirt)|é“ï¼ˆåœŸï¼‰
+Hill (Dirt)|ä¸˜ï¼ˆåœŸï¼‰
+Mountain (Sandstone)|å±±ï¼ˆç ‚å²©ï¼‰
+Savanna Plains (Feralis)|サバンナ草原
+Savanna Low Scrub (Feralis)|サバンナ低木
+Rocky Land A|å²©åœ°A
+Rocky Land B (Lava)|å²©åœ°Bï¼ˆæº¶å²©ï¼‰
+Forest (Palm Trees)|æ£®ï¼ˆãƒ¤ã‚·ã®æœ¨ï¼‰
+Road (Paved)|é“ï¼ˆèˆ—è£…ï¼‰
+Mountain (Rock)|å±±ï¼ˆå²©ï¼‰
+Mountain (Lava)|å±±ï¼ˆæº¶å²©ï¼‰
+Crimson Plains (Terras Oni)|紅蓮の荒野
+Crimson Rock Mountain (Terras Oni)|紅蓮の岩山
+Clouds|é›²
+Large Clouds|å¤§ããªé›²
+Dense Emerald Forest (Sylvanel)|深緑のエメラルド森
+Pit|ç©´
+Degraded Cracked Ground (Eldorath)|荒廃した亀裂の地
+Crimson Arid Scrub (Terras Oni)|紅蓮の茨低木
