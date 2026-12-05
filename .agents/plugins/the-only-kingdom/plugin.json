@@ -1,0 +1,13 @@
+{
+  "name": "the-only-kingdom",
+  "displayName": "The Only Kingdom",
+  "version": "1.0.0",
+  "description": "Especialista Tech Lead (kingdom-lead) e protocolo de Memory Bank para o desenvolvimento de The Only Kingdom com RPG Maker MZ, Tiled e GitHub.",
+  "author": "Ivan Junior",
+  "repository": "https://github.com/IvanJFBR/TheOnlyKingdom",
+  "suggestedPrompts": [
+    "Ative a skill kingdom-lead — vou mandar o texto macro do próximo arco da história",
+    "Ative a skill kingdom-lead e continue o Épico ativo no GitHub",
+    "Ative a skill kingdom-lead e revise o estado atual do Memory Bank"
+  ]
+}

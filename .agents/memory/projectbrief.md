@@ -13,4 +13,4 @@
 - **`tiled`** (`sitapix/tiled-mcp-pro` — 52 tools): Mapas, tilesets, camadas, Wang/terrenos, AutoMapping, validação, checkpoints e renderização via `tmxrasterizer.exe`.
 
 ## Regra de Governança
-- A coordenação do projeto segue a skill **`kingdom-lead`** em `.agents/skills/kingdom-lead/SKILL.md`.
+- A coordenação do projeto segue o plugin **`the-only-kingdom`** (skill **`kingdom-lead`** e regra `AGENTS.md`) em `.agents/plugins/the-only-kingdom/`.
