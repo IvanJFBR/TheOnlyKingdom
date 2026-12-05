@@ -9,7 +9,7 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 
 | Wave | Tipo de Trabalho | Dependência (`Blocked by`) | Pode rodar em paralelo? |
 | :--- | :--- | :--- | :--- |
-| **Wave 1** | Fundação: DB RMMZ (atores, itens, skills, inimigos, switches/variáveis) + Tilesets/Terrenos base | Nenhuma | Sim, **apenas** se arquivos forem disjuntos (agrupe edições em `System.json` numa única issue!) |
+| **Wave 1** | Fundação: Plugins necessários, Assets/Placeholders faltantes, DB RMMZ (atores, itens, skills, inimigos, switches/variáveis) + Tilesets/Terrenos base | Nenhuma | Sim, **apenas** se arquivos forem disjuntos (agrupe edições em `System.json` numa única issue!) |
 | **Wave 2** | Mapas no Tiled (`maps/<nome>.json` ou `.tmj`) + parallax `!mapX.png` | Wave 1 (tilesets) | Sim — até 5 mapas diferentes em paralelo |
 | **Wave 3** | Cenas, NPCs, diálogos, baús, transferências no RMMZ (`data/MapXXX.json`) | Respectivo Mapa da Wave 2 + DB da Wave 1 | Sim — máximo **1 Worker por `MapXXX.json`** |
 | **Wave 4** | Integração, `validate_project`, `validate_references`, playtest headless, atualização de docs/Memory Bank | Todas as issues da Wave 3 | Sequencial (1 Worker ou revisão direta do Líder) |
@@ -19,7 +19,7 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 ## 2. Labels Recomendadas
 
 - Tipo: `epic`, `wave-1-foundation`, `wave-2-map`, `wave-3-scene`, `wave-4-qa`
-- Domínio: `story`, `tiled`, `rmmz-db`, `rmmz-events`
+- Domínio: `story`, `tiled`, `rmmz-db`, `rmmz-events`, `plugins`, `assets`
 - Controle: `blocked`, `needs-human`, `escalated`
 
 ---
@@ -42,6 +42,11 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 - **Switches:** `#A`..`#B`
 - **Variáveis:** `#C`..`#D`
 
+## Varredura de Plugins & Assets (Gap Analysis)
+- **Plugins já instalados utilizados:** `<lista ou "Nenhum extra">`
+- **Plugins faltantes detectados:** `<lista + issue bloqueante [W1-PLUGIN] ou "Nenhum">`
+- **Assets faltantes detectados (tilesets, sprites, faces, battlers, CGs, áudio):** `<lista + issue bloqueante [W1-ASSET] ou "Nenhum">`
+
 ## Plano de Waves & Sub-issues
 ### Wave 1 — Fundação
 - [ ] #<id> — <título>
@@ -62,7 +67,7 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 
 ## 4. Template de Sub-issue (Com Prompt Pronto do Executor)
 
-**Título:** `[W2-MAP] Criar mapa <Nome> (MapXXX)` *(use prefixos `[W1-DB]`, `[W1-TILES]`, `[W2-MAP]`, `[W3-SCENE]`, `[W4-QA]`)*
+**Título:** `[W2-MAP] Criar mapa <Nome> (MapXXX)` *(use prefixos `[W1-PLUGIN]`, `[W1-ASSET]`, `[W1-DB]`, `[W1-TILES]`, `[W2-MAP]`, `[W3-SCENE]`, `[W4-QA]`)*
 
 ```markdown
 ## Contexto & Hierarquia
@@ -71,6 +76,10 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 - **Blocked by:** <#id1, #id2 ou "Nenhum">
 - **Blocks:** <#id3, #id4 ou "Nenhum">
 - **Modelo sugerido para o Worker:** `<flash | pro>` (nunca `flash_lite` / `low`)
+
+## Varredura de Plugins & Assets
+- **Plugins necessários:** `<já instalados ou issue bloqueante>`
+- **Assets necessários:** `<já presentes em img/audio ou issue bloqueante>`
 
 ## Escopo Fechado de Arquivos (File-Ownership)
 - **Permitido editar/criar:** `<lista exata de arquivos, ex.: maps/vila_norte.tmj, maps/vila_norte.json, img/parallaxes/!map2.png>`

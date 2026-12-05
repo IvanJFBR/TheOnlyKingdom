@@ -19,7 +19,8 @@
 - [ ] `validate_project` e `validate_references` passaram sem erros estruturais (0 referências quebradas).
 - [ ] Transferências conferidas nos dois sentidos (origem e destino em tiles passáveis).
 
-### Checklist — Escopo & Higiene
+### Checklist — Escopo, Plugins/Assets & Higiene
+- [ ] Varredura de plugins e assets respeitada: nenhum plugin ou asset inexistente foi referenciado (se faltou algum recurso, foi aberta issue bloqueante `[W1-PLUGIN]`/`[W1-ASSET]`).
 - [ ] Apenas arquivos declarados no **File-Ownership** da issue foram alterados.
 - [ ] Nenhum arquivo temporário ou lixo foi deixado na raiz do repositório.
 

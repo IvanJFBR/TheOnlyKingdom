@@ -40,28 +40,35 @@ Ao ser acionado no início de uma sessão:
      - `narrative.md` — enredo, personagens, escolhas, consequências e switches/variáveis globais.
      - `regions.md` — especificação objetiva de cada mapa (dimensões em tiles, conexões, bioma, camadas `Below`/`Same`/`Above`/`System`, pontos de interesse).
      - `scenes.md` — cenas, NPCs, diálogos prontos, escolhas, condicionais, itens/recompensas e triggers.
+   - **Varredura Obrigatória de Plugins e Assets (Gap Analysis):** antes de apresentar o Story Pack, inspecione `js/plugins.js` (`scan_plugins`) e os assets reais do projeto (`list_assets` / `img/*` / `audio/*`) e liste explicitamente se alguma mecânica, UI, bioma, personagem, inimigo ou cena do arco exige **plugin** ou **asset** ainda inexistente no repositório.
    - Atualize `docs/story/lore-index.md` com 1 resumo curto do arco.
    - *Nota:* para arcos muito extensos, você pode delegar o primeiro rascunho de `narrative.md` / `scenes.md` a um subagente (modelo médio+ / `pro`) e revisar o resultado antes de apresentar.
 3. **Portão de Aprovação Humana (Obrigatório):**
-   - Apresente um resumo executivo (história aprofundada, lista de mapas, cenas e proposta de Waves/Issues) e peça aprovação do usuário **antes** de criar qualquer coisa no GitHub.
+   - Apresente um resumo executivo (história aprofundada, lista de mapas, cenas, **lacunas de plugins/assets detectadas** e proposta de Waves/Issues) e peça aprovação do usuário **antes** de criar qualquer coisa no GitHub.
    - Se for um arco grande ou complexo, sugira `/plan` para revisar o plano de execução antes de abrir o Épico.
 
 ### B. Planejamento no GitHub (Épico + Sub-issues + Bloqueios)
 
 Após aprovação do Story Pack (ou quando o usuário pedir para estruturar um Épico):
 1. Siga rigorosamente [issue-and-epic-templates.md](./references/issue-and-epic-templates.md).
-2. Reserve faixas de IDs antes de abrir issues (use `list_allocated_ids` / `next_free_id` no `rpgmaker-mz`).
-3. Crie **1 Épico (Issue pai)** + **Sub-issues atômicas** (`issue_write` + `sub_issue_write`) organizadas em **4 Waves** com `Blocked by` / `Blocks` explícitos:
-   - **Wave 1 — Fundação:** Banco de dados (atores, itens, skills, inimigos, switches/variáveis) e tilesets/terrenos base.
+2. **Varredura Pré-Épico / Pré-Issue de Plugins e Assets (Obrigatória):**
+   - Antes de abrir um Épico ou despachar qualquer Issue, confira `js/plugins.js` (`scan_plugins`) e o acervo atual (`list_assets` / `img/*` / `audio/*`).
+   - Sempre que um Épico ou Issue exigir uma mecânica sem suporte nativo (ex.: passiva especial, galeria CG, quest log, sistema de escudo/endure) ou um recurso visual/sonoro ausente (tileset de bioma, sprite de raça/soberana, face, battler, CG, BGM/SE):
+     1. Registre a lacuna no bloco **Dependências de Plugins & Assets** do Épico e da Issue afetada.
+     2. Crie (ou vincule) uma sub-issue bloqueante na **Wave 1** (ex.: `[W1-PLUGIN]` / `[W1-ASSET]`) para instalar/configurar o plugin ou obter o asset/placeholder antes de liberar a issue dependente (`Blocked by`).
+     3. Nunca deixe um Worker improvisar ou referenciar um plugin/asset inexistente no projeto.
+3. Reserve faixas de IDs antes de abrir issues (use `list_allocated_ids` / `next_free_id` no `rpgmaker-mz`).
+4. Crie **1 Épico (Issue pai)** + **Sub-issues atômicas** (`issue_write` + `sub_issue_write`) organizadas em **4 Waves** com `Blocked by` / `Blocks` explícitos:
+   - **Wave 1 — Fundação:** Banco de dados (atores, itens, skills, inimigos, switches/variáveis), **plugins necessários**, **assets/placeholders faltantes** e tilesets/terrenos base.
    - **Wave 2 — Mapas (bloqueada pela Wave 1):** **REGRA ABSOLUTA: todo mapa nasce no Tiled** (`maps/Map<ID>.tmj` via MCP `tiled`, **proibido** pintar tiles direto no RMMZ) e é exportado para o jogo via `Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` (gera `maps/Map<ID>.json`, tilesets `.json` e parallax `!map<ID>.png`), seguido apenas da criação/configuração do container `data/MapXXX.json` no RMMZ (`width`, `height`, `parallaxName: "!map<ID>"`, `parallaxShow: true`).
    - **Wave 3 — Cenas & Eventos (bloqueada pelo respectivo Mapa da Wave 2 + DB da Wave 1):** 1 issue por mapa para montar NPCs, diálogos, baús, transferências e cutscenes em `data/MapXXX.json` no RMMZ (sem pintar tiles).
    - **Wave 4 — Integração & QA Final (bloqueada pela Wave 3):** `validate_project`, `validate_references`, `render_map` / `run_playtest` e atualização do Memory Bank.
-4. **Prompt autossuficiente em cada Issue:** toda sub-issue DEVE conter o bloco **"Prompt do Executor"** pronto para colar/passar ao Worker, incluindo: arquivos permitidos (**File-Ownership**), trechos do Story Pack, invariantes técnicos relevantes, validação obrigatória e critérios de aceite.
-5. Registre o novo Épico em `.agents/memory/epicsIndex.md` e `activeContext.md`.
+5. **Prompt autossuficiente em cada Issue:** toda sub-issue DEVE conter o bloco **"Prompt do Executor"** pronto para colar/passar ao Worker, incluindo: arquivos permitidos (**File-Ownership**), **Dependências de Plugins & Assets verificadas**, trechos do Story Pack, invariantes técnicos relevantes, validação obrigatória e critérios de aceite.
+6. Registre o novo Épico em `.agents/memory/epicsIndex.md` e `activeContext.md`.
 
 ### C. Execução de Épico / Wave (Orquestração de Workers)
 
-1. Verifique no GitHub quais sub-issues estão **desbloqueadas** (todas as dependências `Blocked by` fechadas).
+1. Verifique no GitHub quais sub-issues estão **desbloqueadas** (todas as dependências `Blocked by` fechadas) e execute uma **checagem rápida de plugins/assets** da issue antes de despachar o Worker: se a execução revelar uma necessidade nova de plugin ou asset não previsto, interrompa o despacho/execução, abra a issue bloqueante de `[W1-PLUGIN]`/`[W1-ASSET]` e atualize os bloqueios no GitHub.
 2. **Regras estritas de paralelismo e anti-conflito:**
    - **Limite máximo:** **5 agentes simultâneos** (`MAX_CONCURRENT_AGENTS = 5`).
    - **File-Ownership (Zero Conflito):** nunca despache em paralelo duas issues que editem o **mesmo arquivo** (ex.: mesmo `MapXXX.json`, mesmo mapa Tiled ou mesmo arquivo em `data/*.json`). Se houver sobreposição, execute em sequência ou marque dependência.
