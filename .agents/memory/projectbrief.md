@@ -1,7 +1,7 @@
 # Project Brief — The Only Kingdom (Aethelis)
 
 ## Identidade
-- **Projeto:** The Only Kingdom — **Aethelis** (RPG narrativo linear 2D +18)
+- **Projeto:** **The Only Kingdom: Aethelis** (RPG narrativo linear 2D +18)
 - **Repositório GitHub:** `IvanJFBR/TheOnlyKingdom`
 - **Motor:** RPG Maker MZ
 - **Mapeamento:** **RPG Maker MZ nativo** via MCP `rpgmaker-mz` (Tiled/`VisuMZ_5_TiledMZ.js` descontinuados em 2026-12-05, arquivados em `archive/tiled-pipeline/`)

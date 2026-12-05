@@ -6,7 +6,7 @@
 ## Épicos Ativos
 | Épico (GitHub) | Nome / Arco | Status | Wave Atual | Especificação | Observações |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| *(criando)* | Fundação de Aethelis | Planejado | Wave 1 | `docs/epics/01-fundacao.md` | 7 sub-issues (PLUGIN, ASSET, DB Sistema, DB Selos, MAP Overworld, SCENE Overworld, QA) |
+| `#1` | Fundação — The Only Kingdom: Aethelis | Em andamento | Wave 1 | `docs/epics/01-fundacao.md` | Sub-issues `#2`..`#8` criadas e vinculadas (`#2`, `#3`, `#4` desbloqueadas) |
 
 ## Épicos Concluídos (Resumo Compacto)
 - *(nenhum ainda)*

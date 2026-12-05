@@ -26,21 +26,21 @@ Deixar o projeto pronto para receber o Prólogo e o Ato I: plugins essenciais, a
   - `2 SELOS_DOMINADOS` (0–5) · `3 SOBERANAS_CONQUISTADAS` (0–6) · `4 ESCOLHA_FINAL` (0 nenhuma · 1 heroico · 2 sombrio) · `5 REGALIA_PROGRESSO` · `6–10` reservados.
 - **Eventos Comuns #1–#4:** já declarados e vazios — disponíveis para lógica das habilidades dos selos.
 
-## Sub-issues por Wave
-| Wave | Prefixo | Entrega | Blocked by | Arquivos (File-Ownership) |
-| :-: | :--- | :--- | :--- | :--- |
-| 1 | `[W1-PLUGIN]` | Plugins essenciais + `docs/plugins-manifest.md` | — | `js/plugins/*`, `js/plugins.js`, `docs/plugins-manifest.md` |
-| 1 | `[W1-ASSET]` | Acervo gratuito provisório + `docs/assets-credits.md` | — | `img/tilesets/*`, `img/characters/*`, `img/faces/*`, `img/enemies/*`, `img/sv_actors/*`, `data/Tilesets.json`, `docs/assets-credits.md` |
-| 1 | `[W1-DB]` Sistema | Título, switches/variáveis, ator protagonista, item-chave, veículos | — | `data/System.json`, `data/Actors.json`, `data/Classes.json`, `data/Items.json` |
-| 1 | `[W1-DB]` Selos | 6 habilidades + estados dos selos, boss Cavaleiro Mágico | `[W1-PLUGIN]` | `data/Skills.json`, `data/States.json`, `data/Enemies.json`, `data/Troops.json`, `data/CommonEvents.json` |
-| 2 | `[W2-MAP]` | Overworld macro em `Map001` | `[W1-ASSET]` | `data/Map001.json`, `data/MapInfos.json` |
-| 3 | `[W3-SCENE]` | Posição inicial, BGM, marcadores de Regalia (eventos placeholder) | `[W2-MAP]`, `[W1-DB]` Sistema | `data/Map001.json`, `data/System.json` |
-| 4 | `[W4-QA]` | Validação integral + playtest + Memory Bank | todas | `.agents/memory/*`, `docs/epics/01-fundacao.md` |
+## Sub-issues por Wave (Épico `#1`)
+| Wave | Issue | Prefixo | Entrega | Blocked by | Arquivos (File-Ownership) |
+| :-: | :-: | :--- | :--- | :--- | :--- |
+| 1 | `#2` | `[W1-PLUGIN]` | Plugins essenciais + `docs/plugins-manifest.md` | — | `js/plugins/*`, `js/plugins.js`, `docs/plugins-manifest.md` |
+| 1 | `#3` | `[W1-ASSET]` | Acervo gratuito provisório + `docs/assets-credits.md` | — | `img/tilesets/*`, `img/characters/*`, `img/faces/*`, `img/enemies/*`, `img/sv_enemies/*`, `data/Tilesets.json`, `docs/assets-credits.md` |
+| 1 | `#4` | `[W1-DB]` Sistema | Título, switches/variáveis, ator protagonista, item-chave, veículos | — | `data/System.json`, `data/Actors.json`, `data/Classes.json`, `data/Items.json` |
+| 1 | `#5` | `[W1-DB]` Selos | 6 habilidades + estados dos selos, boss Cavaleiro Mágico | `#2` | `data/Skills.json`, `data/States.json`, `data/Enemies.json`, `data/Troops.json`, `data/CommonEvents.json` |
+| 2 | `#6` | `[W2-MAP]` | Overworld macro em `Map001` | `#3` | `data/Map001.json`, `data/MapInfos.json` |
+| 3 | `#7` | `[W3-SCENE]` | Posição inicial, BGM, marcadores de Regalia (eventos placeholder) | `#4`, `#6` | `data/Map001.json`, `data/System.json` |
+| 4 | `#8` | `[W4-QA]` | Validação integral + playtest + Memory Bank | `#2`..`#7` | `.agents/memory/*`, `docs/epics/01-fundacao.md` |
 
 ## Especificações-Chave
 
-### [W1-DB] Sistema
-- Título provisório **"Aethelis"** (confirmar com o usuário antes de fechar).
+### [W1-DB] Sistema (`#4`)
+- Título oficial: **`The Only Kingdom: Aethelis`**.
 - Atores: substituir os 8 atores padrão por **1 ator "Protagonista"** (placeholder de nome/visual; usar `dryRun` em remoções) e grupo inicial só com ele.
 - Item-chave: **"Carta de Acesso à Capital"** (tipo Key Item).
 - Veículos: barco/navio/aeronave sem posição inicial (locomoção 100% a pé).
