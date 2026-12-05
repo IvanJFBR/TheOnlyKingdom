@@ -8,7 +8,7 @@ Protocolo obrigatório para continuidade entre sessões com **baixo consumo de t
 | Arquivo | Conteúdo | Meta de Tamanho |
 | :--- | :--- | :---: |
 | `projectbrief.md` | Identidade, stack, repo GitHub, MCPs ativos | ≤ 25 linhas |
-| `systemPatterns.md` | Invariantes técnicos imutáveis (48px, VisuStella, camadas, MCPs) | ≤ 90 linhas |
+| `systemPatterns.md` | Invariantes técnicos imutáveis (48px, mapas nativos RMMZ, camadas/regiões, plugins/assets, MCPs) | ≤ 90 linhas |
 | `epicsIndex.md` | Tabela enxuta de Épicos ativos/concluídos, Wave atual e mapas existentes | ≤ 50 linhas |
 | `activeContext.md` | Estado exato atual, decisões recentes, próximo passo imediato | ≤ 45 linhas |
 | `progress.md` | Marcos concluídos (resumidos) e backlog macro | ≤ 50 linhas |

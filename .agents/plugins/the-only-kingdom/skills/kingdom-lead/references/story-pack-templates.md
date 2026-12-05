@@ -39,11 +39,12 @@ Mantenha `docs/story/lore-index.md` com **no máximo 3–5 linhas por arco** par
 ```markdown
 # Regiões e Mapas — <Nome do Arco>
 
-## Mapa: <Nome do Mapa> (`MapXXX` / `maps/<nome>.json`)
+## Mapa: <Nome do Mapa> (`MapXXX` / `data/MapXXX.json`)
 - **Dimensões:** `<L>x<A>` tiles (48×48 px → `<L*48>x<A*48>` px)
-- **Tilesets necessários:** <ex.: `Outside_A2_Terrain1.json`, `Outside_B`>
+- **Folhas/objetos necessários:** <ex.: `Outside_A2` (grama/terra), `Outside_B` (casas), pack extra de `docs/assets-credits.md`>
 - **Clima / Atmosfera / BGM:** <ex.: vila medieval tranquila, BGM `Town1`>
-- **Camadas obrigatórias (VisuStella):** `Below` (zIndex 1), `Same` (zIndex 3), `Above` (zIndex 4), `System` (collision/flags/regionId).
+- **Tileset RMMZ (`tilesetId`):** <1 Mapa do Mundo | 2 Exterior | 3 Interior | 4 Calabouço | novo tileset da issue de assets>
+- **Camadas (RMMZ nativo):** `0` chão · `1` sobreposição · `2` objetos B–E · `3` extras · `4` sombras · `5` Region IDs (listar regiões usadas).
 
 ### Layout Macro (Zonas)
 - **Norte:** ...

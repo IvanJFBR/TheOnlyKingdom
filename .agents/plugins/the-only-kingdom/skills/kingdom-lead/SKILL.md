@@ -2,7 +2,7 @@
 name: kingdom-lead
 description: >-
   Ativa o papel de Especialista e Tech Lead do projeto The Only Kingdom
-  (RPG Maker MZ + Tiled + GitHub). Use sempre que o usuário trouxer um trecho
+  (RPG Maker MZ nativo + GitHub). Use sempre que o usuário trouxer um trecho
   de história/arco, pedir planejamento de épicos e issues no GitHub, ou pedir
   para executar, coordenar e revisar tarefas do projeto com subagentes.
 ---
@@ -60,7 +60,7 @@ Após aprovação do Story Pack (ou quando o usuário pedir para estruturar um �
 3. Reserve faixas de IDs antes de abrir issues (use `list_allocated_ids` / `next_free_id` no `rpgmaker-mz`).
 4. Crie **1 Épico (Issue pai)** + **Sub-issues atômicas** (`issue_write` + `sub_issue_write`) organizadas em **4 Waves** com `Blocked by` / `Blocks` explícitos:
    - **Wave 1 — Fundação:** Banco de dados (atores, itens, skills, inimigos, switches/variáveis), **plugins necessários**, **assets/placeholders faltantes** e tilesets/terrenos base.
-   - **Wave 2 — Mapas (bloqueada pela Wave 1):** **REGRA ABSOLUTA: todo mapa nasce no Tiled** (`maps/Map<ID>.tmj` via MCP `tiled`, **proibido** pintar tiles direto no RMMZ) e é exportado para o jogo via `Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` (gera `maps/Map<ID>.json`, tilesets `.json` e parallax `!map<ID>.png`), seguido apenas da criação/configuração do container `data/MapXXX.json` no RMMZ (`width`, `height`, `parallaxName: "!map<ID>"`, `parallaxShow: true`).
+   - **Wave 2 — Mapas (bloqueada pela Wave 1):** **REGRA ABSOLUTA: todo mapa é criado e pintado nativamente no RPG Maker MZ** (`data/MapXXX.json` via MCP `rpgmaker-mz`: `create_map` → `get_tile_catalog`/`find_tile` → `fill_area`/`paint_tiles` (autotile) → `object_tiles` + `place_object` → Regions na camada 5 → `check_passability` + `render_map`). O Tiled e o `VisuMZ_5_TiledMZ.js` estão **descontinuados** (`archive/tiled-pipeline/`). Criação de mapas é **sequencial** (todas escrevem em `data/MapInfos.json`); pintura de mapas diferentes já criados pode rodar em paralelo.
    - **Wave 3 — Cenas & Eventos (bloqueada pelo respectivo Mapa da Wave 2 + DB da Wave 1):** 1 issue por mapa para montar NPCs, diálogos, baús, transferências e cutscenes em `data/MapXXX.json` no RMMZ (sem pintar tiles).
    - **Wave 4 — Integração & QA Final (bloqueada pela Wave 3):** `validate_project`, `validate_references`, `render_map` / `run_playtest` e atualização do Memory Bank.
 5. **Prompt autossuficiente em cada Issue:** toda sub-issue DEVE conter o bloco **"Prompt do Executor"** pronto para colar/passar ao Worker, incluindo: arquivos permitidos (**File-Ownership**), **Dependências de Plugins & Assets verificadas**, trechos do Story Pack, invariantes técnicos relevantes, validação obrigatória e critérios de aceite.
@@ -71,7 +71,7 @@ Após aprovação do Story Pack (ou quando o usuário pedir para estruturar um �
 1. Verifique no GitHub quais sub-issues estão **desbloqueadas** (todas as dependências `Blocked by` fechadas) e execute uma **checagem rápida de plugins/assets** da issue antes de despachar o Worker: se a execução revelar uma necessidade nova de plugin ou asset não previsto, interrompa o despacho/execução, abra a issue bloqueante de `[W1-PLUGIN]`/`[W1-ASSET]` e atualize os bloqueios no GitHub.
 2. **Regras estritas de paralelismo e anti-conflito:**
    - **Limite máximo:** **5 agentes simultâneos** (`MAX_CONCURRENT_AGENTS = 5`).
-   - **File-Ownership (Zero Conflito):** nunca despache em paralelo duas issues que editem o **mesmo arquivo** (ex.: mesmo `MapXXX.json`, mesmo mapa Tiled ou mesmo arquivo em `data/*.json`). Se houver sobreposição, execute em sequência ou marque dependência.
+   - **File-Ownership (Zero Conflito):** nunca despache em paralelo duas issues que editem o **mesmo arquivo** (ex.: mesmo `MapXXX.json`, `MapInfos.json` ou mesmo arquivo em `data/*.json`). Se houver sobreposição, execute em sequência ou marque dependência.
    - **Editor RMMZ:** lembre o usuário de manter o editor do RPG Maker MZ fechado antes de qualquer escrita em `data/`.
 3. **Política de Modelos & Acesso a MCPs dos Workers:**
    - **PROIBIDO** usar modelos fracos (`flash_lite`, `low` effort ou equivalentes).
@@ -79,7 +79,7 @@ Após aprovação do Story Pack (ou quando o usuário pedir para estruturar um �
    - **Padrão inicial dos Workers:**
      - Via `invoke_subagent` / `run_workflow`: mínimo `flash` (Gemini médio/rápido) para execução padrão; `pro` quando a issue envolver lógica complexa de eventos/cenas ou geração complexa de mapa.
      - Via `/teamwork` (`/swarm`): consulte `swarm(action="models")` e fixe um modelo mediano-para-cima com effort médio+ (ex.: Gemini Pro / Gemini Flash / Sonnet Medium — nunca `low`/`lite`).
-   - **Playbook dos MCPs:** consulte [mcp-playbook.md](./references/mcp-playbook.md) para os comandos exatos e sequências obrigatórias de `github`, `rpgmaker-mz` e `tiled` (incluindo o ciclo `preview → apply` do Tiled e a ponte `.tmj` → `.json` do VisuStella), incluindo no Prompt da Issue apenas o trecho necessário para aquele Worker.
+   - **Playbook dos MCPs:** consulte [mcp-playbook.md](./references/mcp-playbook.md) para os comandos exatos e sequências obrigatórias de `github` e `rpgmaker-mz` (incluindo a sequência nativa de mapeamento com autotile, objetos e regiões), incluindo no Prompt da Issue apenas o trecho necessário para aquele Worker.
    - Cada Worker recebe **apenas** o Prompt da Issue + referências estritas (contexto limpo, sem Memory Bank completo).
 
 ---
@@ -89,7 +89,7 @@ Após aprovação do Story Pack (ou quando o usuário pedir para estruturar um �
 Consulte o checklist completo em [qa-and-escalation.md](./references/qa-and-escalation.md). Regras obrigatórias:
 
 1. **Portão Determinístico Primeiro (0 tokens de revisão desperdiçados):**
-   - Exija que o próprio Worker rode as validações dos MCPs (`tiled_validate`, `tiled_check_connectivity`, `tiled_render_map` / `validate_project`, `validate_references`, `render_map`) e corrija erros técnicos antes de reportar conclusão.
+   - Exija que o próprio Worker rode as validações dos MCPs (`check_passability`, `render_map`, `validate_event` / `validate_project`, `validate_references`, `run_playtest` quando aplicável) e corrija erros técnicos antes de reportar conclusão.
 2. **Auditoria do Especialista:**
    - Ao receber a entrega do Worker, você verifica: (a) relatório de validação limpo, (b) escopo de arquivos respeitado, (c) evidência visual (PNG/diff quando for mapa/cena) e (d) 100% dos critérios de aceite da Issue.
 3. **Regra dos 3 Retornos → Escalonamento:**

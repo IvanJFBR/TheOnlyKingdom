@@ -3,17 +3,17 @@
 > Meta: ≤ 45 linhas. Atualize sempre ao concluir uma issue, mudar de Wave ou encerrar uma sessão.
 
 ## Estado Atual
-- **Documento Base Consolidado:** Arquivado no repositório em `docs/story/aethelis-base.md` (indexado em `docs/story/lore-index.md`).
-- **Governança Atualizada:** Skill `kingdom-lead` (`SKILL.md`, `issue-and-epic-templates.md`, `qa-and-escalation.md`) atualizada com **Varredura Obrigatória de Plugins e Assets (Gap Analysis)** antes de abrir Épicos e antes de despachar/fechar Issues.
-- **Decisão Pendente (Pipeline de Mapas):** Avaliando migrar de **Tiled (`VisuMZ_5_TiledMZ.js`)** para **RPG Maker MZ nativo** (amigo que ajudaria no Tiled desistiu). Regras de `systemPatterns.md` só serão alteradas após confirmação do usuário.
-- **GitHub Issues:** `0` abertas ainda — os formulários interativos das 2 issues de fundação (`[W1-ASSET]` e `[W1-PLUGIN]`) não foram submetidos no GitHub; prontos para reenvio assim que a decisão Tiled vs. RMMZ for confirmada.
-- **Épicos Ativos:** nenhum aberto ainda (aguardando decisão do pipeline + definição se iniciamos já o Épico de Fundação / Mapa-Múndi Base antes do roteiro completo do Prólogo/Ato I).
+- **Pipeline de mapas migrado para RPG Maker MZ nativo (2026-12-05):** `VisuMZ_5_TiledMZ.js` desativado; Tiled arquivado em `archive/tiled-pipeline/`; `Map001` sem parallax (será o Overworld). Skill `kingdom-lead`, playbook, templates, QA e `systemPatterns.md` atualizados.
+- **Varredura de Plugins & Assets** obrigatória em todo Story Pack/Épico/Issue (abre `[W1-PLUGIN]`/`[W1-ASSET]` bloqueantes).
+- **Bíblia base:** `docs/story/aethelis-base.md` (+ `docs/story/lore-index.md`).
+- **Épico #1 — Fundação de Aethelis:** especificado em `docs/epics/01-fundacao.md`; criação no GitHub em andamento (1 issue por vez — o MCP `github` abre formulário de confirmação para o usuário).
 
 ## Decisões Recentes
-- Incorporada a bíblia base de **Aethelis** como fonte única de verdade em `docs/story/aethelis-base.md`.
-- Adicionada regra permanente de varredura de plugins/assets na skill `kingdom-lead`, abrindo automaticamente `[W1-PLUGIN]` / `[W1-ASSET]` bloqueantes quando faltar recurso.
+- RMMZ nativo aprovado pelo usuário (amigo mapper do Tiled saiu do projeto).
+- Faixas reservadas: Switches #1–#20, Variáveis #1–#10, Eventos Comuns #1–#4, `Map001` = Overworld.
+- Título provisório do jogo "Aethelis" (pendente confirmação do usuário).
 
 ## Próximos Passos Imediatos
-1. Confirmar decisão **RPG Maker MZ Nativo vs. Tiled** (e atualizar `systemPatterns.md`/skill/`plugins.js` caso migre para nativo).
-2. Reabrir e submeter as 2 issues base (`[W1-ASSET]` e `[W1-PLUGIN]`) já alinhadas à decisão de mapeamento.
-3. Decidir quais blocos do relatório de Fundação (DB base, Mapa-Múndi macro + marcadores de Regalia) já viram **Épico #1 — Fundação de Aethelis** enquanto o usuário escreve o Prólogo e o Ato I.
+1. Concluir criação do Épico + 7 sub-issues no GitHub (ordem: Épico → PLUGIN → ASSET → DB Sistema → DB Selos → MAP → SCENE → QA).
+2. Despachar Wave 1 em paralelo (PLUGIN, ASSET, DB Sistema — arquivos disjuntos); DB Selos após PLUGIN.
+3. Usuário segue escrevendo Prólogo + Ato I → Story Pack → Épico #2.

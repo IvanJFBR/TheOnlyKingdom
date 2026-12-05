@@ -1,8 +1,8 @@
 {
   "name": "the-only-kingdom",
   "displayName": "The Only Kingdom",
-  "version": "1.0.0",
-  "description": "Especialista Tech Lead (kingdom-lead) e protocolo de Memory Bank para o desenvolvimento de The Only Kingdom com RPG Maker MZ, Tiled e GitHub.",
+  "version": "1.1.0",
+  "description": "Especialista Tech Lead (kingdom-lead) e protocolo de Memory Bank para o desenvolvimento de The Only Kingdom (Aethelis) com RPG Maker MZ nativo e GitHub.",
   "author": "Ivan Junior",
   "repository": "https://github.com/IvanJFBR/TheOnlyKingdom",
   "suggestedPrompts": [

@@ -2,14 +2,14 @@
 
 ## 1. Checklists de Revisão do Especialista (Antes de Aprovar uma Issue)
 
-### Checklist — Mapas (Tiled / Wave 2 — PROIBIDO pintar no RMMZ)
-- [ ] Mapa criado/editado **exclusivamente no Tiled** em `maps/Map<ID>.tmj` (nenhum tile pintado diretamente no RMMZ).
-- [ ] Escala `48×48 px` e dimensões batem com `regions.md`.
-- [ ] 4 Group Layers corretos (`Below` zIndex 1, `Same` zIndex 3, `Above` zIndex 4, `System` com metadados padrão).
-- [ ] `tiled_validate` e `tiled_check_connectivity` passaram sem erros.
-- [ ] `tiled_render_map` / `tiled_render_preview` inspecionado visualmente (sem bordas quebradas, sem portas bloqueadas).
-- [ ] Script oficial rodou com `ok: true`: `powershell -ExecutionPolicy Bypass -File Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` (gerou `maps/Map<ID>.json`, tilesets `maps/*.json` com `"../img/tilesets/..."` ≤ 1024×1024 e `img/parallaxes/!map<ID>.png` com `(L*48) × (A*48)`).
-- [ ] Container `data/MapXXX.json` sincronizado no RMMZ (`width`, `height`, `parallaxName: "!map<ID>"`, `parallaxShow: true`).
+### Checklist — Mapas (RMMZ Nativo / Wave 2)
+- [ ] Mapa criado/pintado nativamente em `data/MapXXX.json` (nenhum uso do MCP `tiled` / plugin TiledMZ).
+- [ ] Escala `48×48 px`, `tilesetId` e dimensões batem com `regions.md` / Issue.
+- [ ] Autotiles com bordas corretas (costas, rios, penhascos) e nenhum "void" (tile transparente sem base na camada 0).
+- [ ] Objetos B–E nas camadas 2–3 com colisão coerente (`place_object` → `collision` revisado); copas/telhados não bloqueiam caminhos indevidamente.
+- [ ] Region IDs pintados na camada 5 conforme convenção (`systemPatterns.md`).
+- [ ] `check_passability` confirmou entradas, pontes, portas e caminhos críticos.
+- [ ] `render_map` gerado e inspecionado visualmente (PNG anexado como evidência) + `validate_project` sem erros.
 
 ### Checklist — Banco de Dados & Cenas (RMMZ / Waves 1 e 3)
 - [ ] IDs de switches, variáveis, mapas e itens batem com as faixas reservadas no Épico.

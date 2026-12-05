@@ -8,9 +8,9 @@
 - [x] Skill `kingdom-lead` e Memory Bank enxuto estruturados em `.agents/`.
 - [x] Bíblia base de **Aethelis** arquivada em `docs/story/aethelis-base.md` e indexada em `docs/story/lore-index.md`.
 - [x] Varredura obrigatória de **Plugins & Assets** adicionada à skill `kingdom-lead` e aos templates de Épico/Issue/QA.
+- [x] Pipeline de mapas migrado para **RPG Maker MZ nativo** (Tiled arquivado, plugin TiledMZ desativado).
+- [x] Épico #1 — Fundação de Aethelis especificado (`docs/epics/01-fundacao.md`).
 
 ## Backlog Macro (Fundação & Ato I)
-- [ ] Decidir pipeline definitivo de mapas: **RPG Maker MZ Nativo vs. Tiled**.
-- [ ] Submeter e executar issues base `[W1-ASSET]` (acervo gratuito provisório) e `[W1-PLUGIN]` (plugins essenciais).
-- [ ] Abrir Épico de Fundação de Aethelis (DB base + Mapa-Múndi macro + marcadores iniciais de Regalia).
+- [ ] Criar no GitHub e executar o Épico #1 (Wave 1 → Wave 4).
 - [ ] Receber roteiro do Prólogo + Ato I (Vilarejo 1 → Rio → Vilarejo 2 → Capital de Regalia) para Story Pack e Épico #2.

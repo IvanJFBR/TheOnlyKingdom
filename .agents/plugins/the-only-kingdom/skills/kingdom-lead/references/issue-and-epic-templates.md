@@ -10,7 +10,7 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 | Wave | Tipo de Trabalho | Dependência (`Blocked by`) | Pode rodar em paralelo? |
 | :--- | :--- | :--- | :--- |
 | **Wave 1** | Fundação: Plugins necessários, Assets/Placeholders faltantes, DB RMMZ (atores, itens, skills, inimigos, switches/variáveis) + Tilesets/Terrenos base | Nenhuma | Sim, **apenas** se arquivos forem disjuntos (agrupe edições em `System.json` numa única issue!) |
-| **Wave 2** | Mapas no Tiled (`maps/<nome>.json` ou `.tmj`) + parallax `!mapX.png` | Wave 1 (tilesets) | Sim — até 5 mapas diferentes em paralelo |
+| **Wave 2** | Mapas nativos no RMMZ (`data/MapXXX.json`: `create_map` → autotile/objetos/regiões) | Wave 1 (tilesets/assets) | Criação (`MapInfos.json`) sequencial; pintura de mapas distintos em paralelo (até 5) |
 | **Wave 3** | Cenas, NPCs, diálogos, baús, transferências no RMMZ (`data/MapXXX.json`) | Respectivo Mapa da Wave 2 + DB da Wave 1 | Sim — máximo **1 Worker por `MapXXX.json`** |
 | **Wave 4** | Integração, `validate_project`, `validate_references`, playtest headless, atualização de docs/Memory Bank | Todas as issues da Wave 3 | Sequencial (1 Worker ou revisão direta do Líder) |
 
@@ -19,7 +19,7 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 ## 2. Labels Recomendadas
 
 - Tipo: `epic`, `wave-1-foundation`, `wave-2-map`, `wave-3-scene`, `wave-4-qa`
-- Domínio: `story`, `tiled`, `rmmz-db`, `rmmz-events`, `plugins`, `assets`
+- Domínio: `story`, `rmmz-map`, `rmmz-db`, `rmmz-events`, `plugins`, `assets`
 - Controle: `blocked`, `needs-human`, `escalated`
 
 ---
@@ -82,7 +82,7 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 - **Assets necessários:** `<já presentes em img/audio ou issue bloqueante>`
 
 ## Escopo Fechado de Arquivos (File-Ownership)
-- **Permitido editar/criar:** `<lista exata de arquivos, ex.: maps/vila_norte.tmj, maps/vila_norte.json, img/parallaxes/!map2.png>`
+- **Permitido editar/criar:** `<lista exata de arquivos, ex.: data/Map002.json, data/MapInfos.json>`
 - **Proibido tocar:** qualquer arquivo fora da lista acima.
 
 ---
@@ -98,16 +98,16 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 
 ### Invariantes Técnicos Obrigatórios
 - <Copie apenas os invariantes aplicáveis de `.agents/memory/systemPatterns.md`, ex.:>
-  - **REGRA ABSOLUTA:** Mapas são feitos **exclusivamente no Tiled** (`maps/Map<ID>.tmj`). **PROIBIDO** usar `paint_tiles`, `fill_area`, `paint_blueprint`, `place_object` ou `set_map_tile` no `rpgmaker-mz`.
-  - Grade 48×48 px; texturas ≤ 1024×1024 px.
-  - 4 Group Layers: `Below` (zIndex 1), `Same` (zIndex 3), `Above` (zIndex 4), `System` (metadados padrão).
-  - Exportar sempre com `powershell -ExecutionPolicy Bypass -File Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` (gera `maps/Map<ID>.json`, tilesets `maps/*.json` com `"../img/tilesets/..."` e parallax `img/parallaxes/!map<ID>.png`).
-  - No `rpgmaker-mz`: atualizar apenas o container `data/MapXXX.json` (`width`, `height`, `parallaxName: "!map<ID>"`, `parallaxShow: true`) e eventos (`wrap: true`, `build_*`, nunca autorun sem condição de saída).
+  - **REGRA ABSOLUTA:** Mapas são criados e pintados **nativamente no RPG Maker MZ** (`data/MapXXX.json`) via `rpgmaker-mz`. **PROIBIDO** usar o MCP `tiled` ou reativar `VisuMZ_5_TiledMZ.js`.
+  - Grade 48×48 px; folhas de tileset no padrão MZ (A1/A2 768×576, A3 768×384, A4 768×720, A5 384×768, B–E 768×768).
+  - Camadas: `0` chão base · `1` sobreposição · `2` objetos B–E · `3` extras · `4` sombras · `5` Region ID (convenção de regiões em `systemPatterns.md`).
+  - Nunca deixar tile transparente sozinho na camada 0 (conferir `describe_tile` → `transparent`).
+  - Eventos: `wrap: true`, `build_*`, nunca autorun sem condição de saída.
 
 ### Validação Obrigatória Antes de Reportar Conclusão
 *(Consulte `mcp-playbook.md` ao montar este bloco para incluir a sequência exata do MCP.)*
-- <Ex. Tiled:> Seguir `tiled_get_map_summary` → `tiled_preview_*` → `tiled_apply_change_set`; validar com `tiled_validate`, `tiled_check_connectivity` e `tiled_render_map` (PNG); rodar `Tiled\tools\export_to_rmmz.ps1 -MapId <ID>` com `ok: true` e sincronizar container `data/MapXXX.json`.
-- <Ex. RMMZ:> Usar `list_names`/`list_allocated_ids`/`build_*`/`create_npc` (`wrap: true`); validar com `validate_event` / `validate_project`, `validate_references` e `render_map` (quando aplicável).
+- <Ex. Mapa:> `create_map`/`resize_map` → `get_tile_catalog`/`find_tile` → `fill_area`/`paint_tiles` → `object_tiles` + `place_object` → regiões (camada 5); validar com `check_passability` (entradas/caminhos críticos), `render_map` (PNG inspecionado) e `validate_project`.
+- <Ex. RMMZ DB/Eventos:> Usar `list_names`/`list_allocated_ids`/`build_*`/`create_npc` (`wrap: true`); validar com `validate_event` / `validate_project`, `validate_references` e `render_map` / `run_playtest` (quando aplicável).
 
 ### Critérios de Aceite
 - [ ] <Critério verificável 1>

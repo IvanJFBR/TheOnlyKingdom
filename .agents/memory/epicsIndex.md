@@ -1,16 +1,17 @@
-# Índice de Épicos — The Only Kingdom
+# Índice de Épicos — The Only Kingdom (Aethelis)
 
 > Fonte rápida para o Especialista (`kingdom-lead`) localizar épicos ativos sem varrer o GitHub inteiro.
 > **Regra:** em caso de divergência, o GitHub (`IvanJFBR/TheOnlyKingdom`) é a fonte da verdade de status das issues — sincronize esta tabela ao detectar mudanças.
 
 ## Épicos Ativos
-| Épico (GitHub) | Nome / Arco | Status | Wave Atual | Story Pack | Observações |
+| Épico (GitHub) | Nome / Arco | Status | Wave Atual | Especificação | Observações |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| *(nenhum ainda)* | — | — | — | — | Aguardando primeiro arco/história para refinar e abrir Épico |
+| *(criando)* | Fundação de Aethelis | Planejado | Wave 1 | `docs/epics/01-fundacao.md` | 7 sub-issues (PLUGIN, ASSET, DB Sistema, DB Selos, MAP Overworld, SCENE Overworld, QA) |
 
 ## Épicos Concluídos (Resumo Compacto)
 - *(nenhum ainda)*
 
 ## Mapa de Alocação Rápida (Anti-Colisão)
-- **Mapas existentes:** `Map001` (fonte Tiled `maps/Map1.tmj` → runtime `maps/Map1.json`, 17×13, parallax `img/parallaxes/!map1.png`).
-- **Faixas reservadas de Switches / Variáveis:** consultar sempre `list_allocated_ids` antes de reservar novas faixas por Épico.
+- **Mapas:** `Map001` = Overworld "Aethelis" (120×90, tileset 1; reconstrução do mapa legado Tiled). Ato I a partir de `Map002`.
+- **Switches:** `#1–#20` Campanha Global (Épico #1). **Variáveis:** `#1–#10` Campanha Global (Épico #1). **Eventos Comuns:** `#1–#4` habilidades dos selos.
+- **Regiões Overworld:** 1 Regalia · 2 Feralis · 3 Sylvanel · 4 Celestia · 5 Eldorath · 6 Terras Oni.
