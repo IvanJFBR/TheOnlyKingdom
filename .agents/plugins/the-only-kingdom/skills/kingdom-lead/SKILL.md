@@ -38,7 +38,7 @@ Ao ser acionado no início de uma sessão:
    - Consulte `docs/story/lore-index.md` (se existir) para manter coerência.
    - Aprofunde o texto e produza o **Story Pack** em `docs/story/<slug-arco>/` seguindo [story-pack-templates.md](./references/story-pack-templates.md):
      - `narrative.md` — enredo, personagens, escolhas, consequências e switches/variáveis globais.
-     - `regions.md` — especificação objetiva de cada mapa (dimensões em tiles, conexões, bioma, camadas `Below`/`Same`/`Above`/`System`, pontos de interesse).
+     - `regions.md` — **Blueprint permanente de cada mapa**: Parte A agnóstica de assets (extraída do texto e enriquecida até ser construível: dimensões, zonas com coordenadas, terreno, marcos, conexões, caminhos obrigatórios, clima; inferências marcadas `[inferido]`) + Parte B As-Built (tileset, coordenadas reais, desvios, eventos, renders), atualizada por você após o QA de cada mapa. Serve para construir o mapa e para **recriá-lo com outro tileset** na migração futura de assets.
      - `scenes.md` — cenas, NPCs, diálogos prontos, escolhas, condicionais, itens/recompensas e triggers.
    - **Varredura Obrigatória de Plugins e Assets (Gap Analysis):** antes de apresentar o Story Pack, inspecione `js/plugins.js` (`scan_plugins`) e os assets reais do projeto (`list_assets` / `img/*` / `audio/*`) e liste explicitamente se alguma mecânica, UI, bioma, personagem, inimigo ou cena do arco exige **plugin** ou **asset** ainda inexistente no repositório.
    - Atualize `docs/story/lore-index.md` com 1 resumo curto do arco.

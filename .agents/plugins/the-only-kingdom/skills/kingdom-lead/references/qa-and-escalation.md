@@ -10,6 +10,7 @@
 - [ ] Region IDs pintados na camada 5 conforme convenção (`systemPatterns.md`).
 - [ ] `check_passability` confirmou entradas, pontes, portas e caminhos críticos.
 - [ ] `render_map` gerado e inspecionado visualmente (PNG anexado como evidência) + `validate_project` sem erros.
+- [ ] **Blueprint atualizado:** após aprovar, o Especialista preenche a Parte B (As-Built) do mapa em `regions.md` (coordenadas reais, desvios, renders); na Wave 3, registra os eventos criados.
 
 ### Checklist — Banco de Dados & Cenas (RMMZ / Waves 1 e 3)
 - [ ] IDs de switches, variáveis, mapas e itens batem com as faixas reservadas no Épico.
