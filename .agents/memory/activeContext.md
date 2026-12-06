@@ -4,17 +4,22 @@
 
 ## Estado Atual
 - **Título Oficial:** **The Only Kingdom: Aethelis** (pipeline 100% nativo RMMZ; `VisuMZ_5_TiledMZ: false`).
-- **GitHub CLI (`gh`):** `C:\Program Files\GitHub CLI\gh.exe` autenticado como `IvanJFBR`; **Project `#1`** (`The Only Kingdom: Aethelis`, `PVT_kwHOAjQF9c4BuwRt`) vinculado a todas as issues `#1`–`#8` (assignee `IvanJFBR` + labels de Wave e Domínio).
-- **Épico Ativo (`#1` — Fundação):** 5/7 sub-issues concluídas e commitadas em `main`:
-  - **Concluídas (Waves 1 e 2):** `#2` `[W1-PLUGIN]`, `#3` `[W1-ASSET]`, `#4` `[W1-DB]` Sistema (`ede4a1c`), `#5` `[W1-DB]` Selos (`934807e`), `#6` `[W2-MAP]` Overworld `Map001` (`10339d5`).
-  - **Desbloqueada (Wave 3):** `#7` `[W3-SCENE]` Posição inicial, BGM e eventos placeholder de Regalia em `Map001`.
-  - **Bloqueada (Wave 4):** `#8` `[W4-QA]` (aguarda `#7`).
+- **GitHub:** `gh` em `C:\Program Files\GitHub CLI\gh.exe` (`IvanJFBR`). **Project `#1`** `The Only Kingdom: Aethelis` (`PVT_kwHOAjQF9c4BuwRt`) com todas as issues (assignee `IvanJFBR` + labels Wave/Domínio/`placeholder`).
+- **Épico Ativo (`#1` — Fundação):** 6/7 sub-issues fechadas e commitadas em `main`:
+  - `#2`–`#4` (`ede4a1c`), `#5` (`934807e`), `#6` (`10339d5`), `#7` (`4d34585`).
+  - **Desbloqueada (Wave 4):** `#8` `[W4-QA]` validação integral + playtest headless + fechamento do Épico.
 
-## Referências Rápidas da Entrega Recente
-- **Selos (`#5`):** States `#31–#34` (`#31 <AntiHitKill>`), Skills `#236–#241` (`#241 <VontadeDoRei>`), `#242 Sentença Arcana` (`<InstantKill>`), Common Events `#1–#2`, Enemy/Troop `#6 Cavaleiro Mágico`.
-- **Overworld `Map001` (`#6`, `120×90`):** Vila 1 `(12,62)`, Ponte Rio Divisor `(22..23,64)`, Vila 2 `(30,66)`, Capital + Porto `(35..36,75..81)`; Regions `1–6` na camada 5; 100% navegável a pé (`5406` tiles conectados).
+## Referências Rápidas
+- **Selos (`#5`):** States `#31–#34`, Skills `#236–#242`, CE `#1–#2`, Enemy/Troop `#6 Cavaleiro Mágico`.
+- **Map001 (`#6`/`#7`):** início `(12,63)`, BGM `Field1`, sem encontros; eventos EV1 Vila 1 `(12,62)`, EV2 Ponte `(21,64)`, EV3 Vila 2 `(30,66)`, EV4 Capital `(35,76)` → todos chamam CE `#5` (exceto EV2).
+- **CE `#5` `UTIL_AVISO_EM_CONSTRUCAO`** (SE `Book1` + aviso); faixa utilitária `#5–#10`.
+- **Ator `#1`:** wrapper `Aethelis_Protagonist` (characters/faces/sv_actors).
+
+## Decisões Recentes
+- **Diretriz de troca global de assets** (alvo futuro: Winlu, sem compra agora) — `systemPatterns.md` §3.1 + `docs/assets-credits.md` §4. Épico de migração só com decisão do usuário.
+- **Relatórios finais:** sucintos (tabela) + Casos de Teste manuais (formato em `qa-and-escalation.md` §4).
+- **Memory Bank:** leitura/escrita exclusiva do Especialista.
 
 ## Próximos Passos Imediatos
-1. Executar `#7` (`[W3-SCENE]` Overworld: posição inicial ao lado de Vila 1, BGM RTP, 4 eventos placeholder em Regalia, encontros desativados).
-2. Após fechar `#7`, executar `#8` (`[W4-QA]` validação integral, playtest headless e fechamento do Épico `#1`).
-3. Usuário segue escrevendo Prólogo + Ato I → Story Pack → Épico `#2`.
+1. Executar `#8` `[W4-QA]` e fechar o Épico `#1`.
+2. Usuário segue escrevendo Prólogo + Ato I → Story Pack → Épico `#2`.
