@@ -1,7 +1,9 @@
 # Épico #1 — Fundação de Aethelis (Especificação Técnica)
 
 > Fonte da verdade das sub-issues do Épico de Fundação. Base narrativa: `docs/story/aethelis-base.md`.
+> Blueprint permanente do Overworld (`Map001`): `docs/story/fundacao-aethelis/regions.md`.
 > Pipeline de mapas: **RPG Maker MZ nativo** (ver `.agents/memory/systemPatterns.md`).
+> **Status:** Concluído em 2026-12-05 (`#1`–`#8` fechadas e validadas em QA).
 
 ## Objetivo
 Deixar o projeto pronto para receber o Prólogo e o Ato I: plugins essenciais, acervo de assets provisório, banco de dados base (sistema, flags de campanha, habilidades dos selos) e o **Mapa-Múndi macro** com os marcadores iniciais de Regalia, jogável do "Novo Jogo" até o Overworld.

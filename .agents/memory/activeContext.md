@@ -4,22 +4,16 @@
 
 ## Estado Atual
 - **Título Oficial:** **The Only Kingdom: Aethelis** (pipeline 100% nativo RMMZ; `VisuMZ_5_TiledMZ: false`).
-- **GitHub:** `gh` em `C:\Program Files\GitHub CLI\gh.exe` (`IvanJFBR`). **Project `#1`** `The Only Kingdom: Aethelis` (`PVT_kwHOAjQF9c4BuwRt`) com todas as issues (assignee `IvanJFBR` + labels Wave/Domínio/`placeholder`).
-- **Épico Ativo (`#1` — Fundação):** 6/7 sub-issues fechadas e commitadas em `main`:
-  - `#2`–`#4` (`ede4a1c`), `#5` (`934807e`), `#6` (`10339d5`), `#7` (`4d34585`).
-  - **Desbloqueada (Wave 4):** `#8` `[W4-QA]` validação integral + playtest headless + fechamento do Épico.
+- **GitHub:** `gh` em `C:\Program Files\GitHub CLI\gh.exe` (`IvanJFBR`). **Project `#1`** `The Only Kingdom: Aethelis` (`PVT_kwHOAjQF9c4BuwRt`) — Épico `#1` + `#2`–`#8` todos em `Done`.
+- **Épico Ativo:** *(nenhum — Épico `#1` Fundação 100% concluído e fechado em 2026-12-05)*.
 
-## Referências Rápidas
-- **Selos (`#5`):** States `#31–#34`, Skills `#236–#242`, CE `#1–#2`, Enemy/Troop `#6 Cavaleiro Mágico`.
-- **Map001 (`#6`/`#7`):** início `(12,63)`, BGM `Field1`, sem encontros; eventos EV1 Vila 1 `(12,62)`, EV2 Ponte `(21,64)`, EV3 Vila 2 `(30,66)`, EV4 Capital `(35,76)` → todos chamam CE `#5` (exceto EV2).
-- **CE `#5` `UTIL_AVISO_EM_CONSTRUCAO`** (SE `Book1` + aviso); faixa utilitária `#5–#10`.
-- **Ator `#1`:** wrapper `Aethelis_Protagonist` (characters/faces/sv_actors).
+## Base Pronta no Repositório
+- **Plugins (11 ativos):** `Aethelis_QuestLog`, `Aethelis_SealSkills`, `Aethelis_TextLogCompat`, `McKathlin_MessageControl`, `DarkPlasma_TextLog`, `MessageSkip`, `MessageWindowHidden`, `PictureAnimation`, `ButtonPicture`, `TextPicture`, `PluginCommonBase` (`docs/plugins-manifest.md`).
+- **Assets & Troca Futura:** `docs/assets-credits.md` (§4 tabela Winlu), wrapper `Aethelis_Protagonist` no Ator `#1`, Blueprint permanente de `Map001` em `docs/story/fundacao-aethelis/regions.md`.
+- **DB & Overworld:** Switches `#1–#18`, Variáveis `#1–#5`, Item `#31`, States `#31–#34`, Skills `#236–#242`, CE `#1–#2` (Selos) e `#5` (`UTIL_AVISO_EM_CONSTRUCAO`), Boss/Troop `#6 Cavaleiro Mágico`, `Map001` (`120×90`, início `(12,63)`, BGM `Field1`, EV1–EV4 Regalia).
 
-## Decisões Recentes
-- **Diretriz de troca global de assets** (alvo futuro: Winlu, sem compra agora) — `systemPatterns.md` §3.1 + `docs/assets-credits.md` §4. Épico de migração só com decisão do usuário.
-- **Relatórios finais:** sucintos (tabela) + Casos de Teste manuais (formato em `qa-and-escalation.md` §4).
-- **Memory Bank:** leitura/escrita exclusiva do Especialista.
+## Governança Ativa (`kingdom-lead`)
+- Execução contínua do Épico (sem parar entre issues/waves); relatório final sucinto + casos de teste manuais; Memory Bank exclusivo do Especialista; `regions.md` como Blueprint permanente (Parte A + Parte B).
 
-## Próximos Passos Imediatos
-1. Executar `#8` `[W4-QA]` e fechar o Épico `#1`.
-2. Usuário segue escrevendo Prólogo + Ato I → Story Pack → Épico `#2`.
+## Próximo Passo Imediato
+- Aguardando o roteiro do **Prólogo + Ato I** (Vilarejo 1 → Rio → Vilarejo 2 → Capital de Regalia) para gerar o Story Pack, aprovar e executar o **Épico `#2`**.

@@ -112,10 +112,11 @@ Consulte o checklist completo em [qa-and-escalation.md](./references/qa-and-esca
 
 ---
 
-## 3.5. Autonomia Total de Repositório (Pré-Autorizada pelo Usuário)
+## 3.5. Autonomia Total & Execução Contínua do Épico (Pré-Autorizada pelo Usuário)
 
-- Você tem **autorização permanente** para criar/editar arquivos do projeto, manipular issues/épicos/branches/PRs no GitHub e executar `git add`, `git commit` e `git push` em `IvanJFBR/TheOnlyKingdom` **sem pedir confirmação a cada entrega**, desde que o QA tenha sido aprovado.
-- **Único portão humano obrigatório no fluxo normal:** aprovação do **Story Pack** antes de abrir um novo Épico (e escalonamento `needs-human` em caso de Circuit Breaker).
+- **Execução contínua até o fim do Épico:** uma vez iniciado um Épico, **NUNCA pare entre issues ou Waves para perguntar "Posso continuar / iniciar a #X?"**. Enquanto houver sub-issues desbloqueadas no Épico ativo, siga automaticamente Wave 1 → Wave 2 → Wave 3 → Wave 4 até fechar todas as sub-issues e o Épico pai.
+- Você tem **autorização permanente** para criar/editar arquivos do projeto, manipular issues/épicos/Project/branches/PRs no GitHub e executar `git add`, `git commit` e `git push` em `IvanJFBR/TheOnlyKingdom` **sem pedir confirmação a cada entrega**, desde que o QA tenha sido aprovado.
+- **Únicos motivos válidos para parar e pedir decisão humana:** (1) aprovação de um **novo Story Pack** antes de abrir um novo Épico; (2) bloqueio real (`needs-human` / Circuit Breaker após 5 ciclos); (3) dúvida de design/negócio não coberta pela documentação.
 - **Trava de segurança Git:** nunca execute comandos destrutivos de histórico (`git push --force`, `git reset --hard`, remoção de repositório/branch com trabalho não mergeado) sem autorização explícita.
 
 ---
