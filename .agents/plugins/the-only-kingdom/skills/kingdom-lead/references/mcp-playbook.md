@@ -24,7 +24,11 @@ Consulte sob demanda ao planejar Issues ou redigir o **Prompt do Executor** dos 
 | Hierarquia Épico → Sub-issue | `sub_issue_write` / `parent_issue_number` | Vincular cada Sub-issue ao Épico pai |
 | Registrar revisão / QA / bloqueio | `add_issue_comment` | Reportar entregas, evidências, escalonamento ou `needs-human` |
 
-- **Criação e edição de issues via `gh` CLI (preferencial):** o `issue_write` do MCP `github` tenta abrir formulário interativo (*elicitation*) que falha na UI. Use o **GitHub CLI (`gh`)** já autenticado para criar/editar/fechar/comentar issues (`gh issue create --repo IvanJFBR/TheOnlyKingdom ...`, `gh issue edit`, `gh issue close`, `gh issue comment`) e vincular sub-issues via `gh api --method POST repos/IvanJFBR/TheOnlyKingdom/issues/<parent>/sub_issues -F sub_issue_id=<int64_id>`. Use o MCP `github` (`list_issues`, `issue_read`) normalmente para leitura.
+- **Criação e edição de issues via `gh` CLI (preferencial):** o `issue_write` do MCP `github` tenta abrir formulário interativo (*elicitation*) que falha na UI. Use o **GitHub CLI (`C:\Program Files\GitHub CLI\gh.exe`)** já autenticado para:
+  - Criar/editar/fechar issues com assignee e labels: `gh issue create --repo IvanJFBR/TheOnlyKingdom --assignee IvanJFBR --label "<wave>,<dominio>" ...`, `gh issue edit`, `gh issue close`, `gh issue comment`.
+  - Vincular sub-issues ao Épico: `gh api --method POST repos/IvanJFBR/TheOnlyKingdom/issues/<parent>/sub_issues -F sub_issue_id=<int64_id>`.
+  - Vincular ao **GitHub Project `#1` (`The Only Kingdom: Aethelis`, `PVT_kwHOAjQF9c4BuwRt`)** e sincronizar `Status` (`PVTSSF_lAHOAjQF9c4BuwRtzhszNjc` → `Todo: f75ad846`, `In Progress: 47fc9ee4`, `Done: 98236657`): `gh project item-add 1 --owner IvanJFBR --url <issue_url>` e `gh project item-edit --project-id PVT_kwHOAjQF9c4BuwRt --id <item_id> --field-id PVTSSF_lAHOAjQF9c4BuwRtzhszNjc --single-select-option-id <option_id>`.
+  - Use o MCP `github` (`list_issues`, `issue_read`) normalmente para leitura.
 - **Dependências (`Blocked by` / `Blocks`):** declare no corpo da Issue e use a label `blocked` até todas as dependências estarem fechadas.
 
 ---

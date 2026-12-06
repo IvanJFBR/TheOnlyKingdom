@@ -4,7 +4,7 @@
 
 ## Estado Atual
 - **Título Oficial:** **The Only Kingdom: Aethelis** (pipeline 100% nativo RMMZ; `VisuMZ_5_TiledMZ: false`).
-- **GitHub CLI (`gh`):** `C:\Program Files\GitHub CLI\gh.exe` autenticado como `IvanJFBR`.
+- **GitHub CLI (`gh`):** `C:\Program Files\GitHub CLI\gh.exe` autenticado como `IvanJFBR`; **Project `#1`** (`The Only Kingdom: Aethelis`, `PVT_kwHOAjQF9c4BuwRt`) vinculado a todas as issues `#1`–`#8` (assignee `IvanJFBR` + labels de Wave e Domínio).
 - **Épico Ativo (`#1` — Fundação):** 5/7 sub-issues concluídas e commitadas em `main`:
   - **Concluídas (Waves 1 e 2):** `#2` `[W1-PLUGIN]`, `#3` `[W1-ASSET]`, `#4` `[W1-DB]` Sistema (`ede4a1c`), `#5` `[W1-DB]` Selos (`934807e`), `#6` `[W2-MAP]` Overworld `Map001` (`10339d5`).
   - **Desbloqueada (Wave 3):** `#7` `[W3-SCENE]` Posição inicial, BGM e eventos placeholder de Regalia em `Map001`.

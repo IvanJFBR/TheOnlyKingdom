@@ -73,3 +73,26 @@ Ao reprovar uma entrega, **nunca** responda "não ficou bom, refaça". Use sempr
 2. **Falhas objetivas (numeradas):**
    - `[Arquivo / Coordenada / Event ID]` — O que está errado vs. o que deve ser.
 3. **Verificação exigida:** qual validação rodar novamente antes de devolver.
+
+---
+
+## 4. Relatório Final Sucinto & Casos de Teste Manuais (Obrigatório)
+
+Ao encerrar entregas, Waves ou Épicos, o Especialista responde ao usuário **sem floreio** neste formato enxuto:
+
+```markdown
+### Resumo das Entregas
+| Issue | Entrega | Commit | Status |
+| :---: | :--- | :---: | :---: |
+| `#N` | <1 frase objetiva do que foi entregue> | `<hash>` | Concluída |
+
+### Casos de Teste (Verificação Manual no Jogo)
+1. **[CT-01] <Nome curto>:** <Ação exata no jogo> → **Esperado:** <Comportamento verificável>.
+2. **[CT-02] <Nome curto>:** <Ação exata no jogo> → **Esperado:** <Comportamento verificável>.
+
+### Próximo Passo
+- <1 linha com a próxima issue desbloqueada>
+```
+
+- **Regras de estilo:** direto ao ponto, sem introduções longas, sem repetir o mesmo fato em vários parágrafos.
+- **Cobertura dos casos de teste:** cobrir cada entrega jogável/verificável da rodada (menu/plugins, mapas/passabilidade, eventos/diálogos, combate/skills/boss).

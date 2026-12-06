@@ -17,9 +17,9 @@ Protocolo obrigatório para continuidade entre sessões com **baixo consumo de t
 
 ---
 
-## 2. Quem Lê o Memory Bank (Economia de Tokens)
-- **Apenas o Especialista Líder (`kingdom-lead`)** lê `.agents/memory/` no início da sessão.
-- **Subagentes / Workers NÃO leem o Memory Bank por padrão.** O Especialista inclui no prompt da Issue apenas os trechos necessários (ou aponta 1 arquivo específico quando estritamente ligado à tarefa).
+## 2. Governança & Autoridade Exclusiva do Memory Bank
+- **Apenas o Especialista Líder (`kingdom-lead`)** lê e tem **autorização exclusiva para atualizar** `.agents/memory/*`.
+- **Subagentes / Workers NÃO leem e são estritamente PROIBIDOS de editar** `.agents/memory/*` (mesmo em issues `[W4-QA]`). O Especialista inclui no prompt da Issue apenas os trechos necessários (ou aponta 1 arquivo específico quando estritamente ligado à tarefa) e atualiza o Memory Bank pessoalmente após aprovar o QA.
 
 ---
 

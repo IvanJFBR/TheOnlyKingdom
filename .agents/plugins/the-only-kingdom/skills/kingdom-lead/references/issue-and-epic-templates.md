@@ -16,11 +16,15 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 
 ---
 
-## 2. Labels Recomendadas
+## 2. Governança Obrigatória (Project, Assignee e Labels)
 
-- Tipo: `epic`, `wave-1-foundation`, `wave-2-map`, `wave-3-scene`, `wave-4-qa`
-- Domínio: `story`, `rmmz-map`, `rmmz-db`, `rmmz-events`, `plugins`, `assets`
-- Controle: `blocked`, `needs-human`, `escalated`
+Toda Issue (Épico ou Sub-issue) DEVE ser criada/mantida com:
+- **Project:** Project `#1` (**`The Only Kingdom: Aethelis`**) com campo `Status` sincronizado (`Todo` / `In Progress` / `Done`).
+- **Assignee:** `IvanJFBR`.
+- **Labels (sempre combinar Wave + Domínio + Controle quando aplicável):**
+  - **Wave / Tipo:** `epic`, `wave-1-foundation`, `wave-2-map`, `wave-3-scene`, `wave-4-qa`
+  - **Domínio (filtro funcional):** `plugins` (plugin), `assets` (arte/áudio/tileset), `rmmz-db` (banco de dados/skills/inimigos), `rmmz-map` (mapa nativo), `rmmz-events` (eventos/cenas/NPCs), `story` (narrativa/Story Pack), `qa` (validação/testes)
+  - **Controle:** `blocked`, `in-progress`, `escalated`, `needs-human`
 
 ---
 

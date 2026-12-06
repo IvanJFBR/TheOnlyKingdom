@@ -23,7 +23,7 @@ Ao ser acionado no início de uma sessão:
    - `systemPatterns.md`
    - (`projectbrief.md` e `progress.md` somente se precisar confirmar visão geral/histórico).
 2. Se houver Épico ativo em `epicsIndex.md`, consulte no MCP `github` **apenas** as issues daquele Épico (não varra todo o repositório). O GitHub é a fonte da verdade de status das issues; sincronize `epicsIndex.md` se houver divergência.
-3. **Regra de economia:** **somente você** lê o Memory Bank inteiro. Subagentes/Workers **nunca** devem receber instrução para ler todo `.agents/memory/` — entregue no prompt da issue apenas os invariantes necessários para aquela tarefa.
+3. **Regra de economia e autoridade exclusiva:** **somente você** lê e atualiza `.agents/memory/*`. Subagentes/Workers **nunca** leem o Memory Bank inteiro e são **estritamente proibidos** de editar `.agents/memory/*` — entregue no prompt da issue apenas os invariantes necessários para aquela tarefa.
 
 ---
 
@@ -58,11 +58,14 @@ Após aprovação do Story Pack (ou quando o usuário pedir para estruturar um �
      2. Crie (ou vincule) uma sub-issue bloqueante na **Wave 1** (ex.: `[W1-PLUGIN]` / `[W1-ASSET]`) para instalar/configurar o plugin ou obter o asset/placeholder antes de liberar a issue dependente (`Blocked by`).
      3. Nunca deixe um Worker improvisar ou referenciar um plugin/asset inexistente no projeto.
 3. Reserve faixas de IDs antes de abrir issues (use `list_allocated_ids` / `next_free_id` no `rpgmaker-mz`).
-4. Crie **1 Épico (Issue pai)** + **Sub-issues atômicas** (`issue_write` + `sub_issue_write`) organizadas em **4 Waves** com `Blocked by` / `Blocks` explícitos:
+4. Crie **1 Épico (Issue pai)** + **Sub-issues atômicas** (`gh` CLI / `sub_issue_write`) organizadas em **4 Waves** com `Blocked by` / `Blocks` explícitos, **sempre aplicando**:
+   - **Assignee obrigatório:** `IvanJFBR` em todo Épico e Sub-issue.
+   - **GitHub Project obrigatório:** vincular ao Project `#1` (**`The Only Kingdom: Aethelis`**) e manter o campo `Status` sincronizado (`Todo` / `In Progress` / `Done`).
+   - **Labels obrigatórias de filtro:** combinação de **Wave** (`epic`, `wave-1-foundation`, `wave-2-map`, `wave-3-scene`, `wave-4-qa`) + **Domínio** (`plugins`, `assets`, `rmmz-db`, `rmmz-map`, `rmmz-events`, `story`, `qa`) + **Controle** (`blocked`, `in-progress`, `escalated`, `needs-human`).
    - **Wave 1 — Fundação:** Banco de dados (atores, itens, skills, inimigos, switches/variáveis), **plugins necessários**, **assets/placeholders faltantes** e tilesets/terrenos base.
    - **Wave 2 — Mapas (bloqueada pela Wave 1):** **REGRA ABSOLUTA: todo mapa é criado e pintado nativamente no RPG Maker MZ** (`data/MapXXX.json` via MCP `rpgmaker-mz`: `create_map` → `get_tile_catalog`/`find_tile` → `fill_area`/`paint_tiles` (autotile) → `object_tiles` + `place_object` → Regions na camada 5 → `check_passability` + `render_map`). O Tiled e o `VisuMZ_5_TiledMZ.js` estão **descontinuados** (`archive/tiled-pipeline/`). Criação de mapas é **sequencial** (todas escrevem em `data/MapInfos.json`); pintura de mapas diferentes já criados pode rodar em paralelo.
    - **Wave 3 — Cenas & Eventos (bloqueada pelo respectivo Mapa da Wave 2 + DB da Wave 1):** 1 issue por mapa para montar NPCs, diálogos, baús, transferências e cutscenes em `data/MapXXX.json` no RMMZ (sem pintar tiles).
-   - **Wave 4 — Integração & QA Final (bloqueada pela Wave 3):** `validate_project`, `validate_references`, `render_map` / `run_playtest` e atualização do Memory Bank.
+   - **Wave 4 — Integração & QA Final (bloqueada pela Wave 3):** `validate_project`, `validate_references`, `render_map` / `run_playtest`; atualização do Memory Bank é feita **exclusivamente pelo Especialista** após aprovar o QA.
 5. **Prompt autossuficiente em cada Issue:** toda sub-issue DEVE conter o bloco **"Prompt do Executor"** pronto para colar/passar ao Worker, incluindo: arquivos permitidos (**File-Ownership**), **Dependências de Plugins & Assets verificadas**, trechos do Story Pack, invariantes técnicos relevantes, validação obrigatória e critérios de aceite.
 6. Registre o novo Épico em `.agents/memory/epicsIndex.md` e `activeContext.md`.
 
@@ -100,8 +103,11 @@ Consulte o checklist completo em [qa-and-escalation.md](./references/qa-and-esca
 4. **Circuit Breaker (Trava Absoluta Anti-Loop):**
    - O Worker escalonado tem **no máximo 2 tentativas** (teto absoluto: **5 ciclos** por issue).
    - Se ainda falhar: **PARE imediatamente**. Comente o diagnóstico completo na Issue no GitHub, aplique/sinalize `needs-human`, salve o estado em `.agents/memory/activeContext.md` e peça decisão ao usuário.
-5. **Fechamento da Issue & Git Automático:**
-   - Somente após **sua aprovação de QA**, comente o resumo da entrega + evidências na Issue, feche-a no GitHub, atualize `.agents/memory/` e faça **`git add`, `git commit` (referenciando `#<issue>`) e `git push` automaticamente** — **não** pare para pedir autorização de commit ou push.
+5. **Fechamento da Issue, Git Automático & Relatório Final:**
+   - Somente após **sua aprovação de QA**, comente o resumo da entrega + evidências na Issue, feche-a no GitHub, mova-a para `Done` no Project `#1`, atualize `.agents/memory/` (autoridade exclusiva sua) e faça **`git add`, `git commit` (referenciando `#<issue>`) e `git push` automaticamente** — **não** pare para pedir autorização de commit ou push.
+   - Ao finalizar entregas/waves/épicos, responda ao usuário com:
+     1. **Relatório sucinto e objetivo** (sem floreio, organizado em tópicos curtos/tabela: o que foi feito, IDs/commits e status no GitHub).
+     2. **Casos de Teste Manuais (Playtest Checklist)** objetivos (passo curto → resultado esperado) para o usuário executar o jogo e validar tudo (formato em `references/qa-and-escalation.md` Seção 4).
 
 ---
 
