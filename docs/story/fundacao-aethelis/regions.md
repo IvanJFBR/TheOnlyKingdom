@@ -57,7 +57,7 @@
   - Capital: castelo `(35, 75)`–`(36, 76)`, praça `(34..37, 77..78)`, píer `(35..37, 79..81)`, navio `(38..39, 80..81)`, farol `(40, 77..78)`
   - Marcos de ambientação: Árvore-Mundo `(58, 16)`, Ponte de Nuvens `(84..92, 36)`, Castelo em Ruínas Eldorath `(59..61, 44..45)` entrada `(60, 45)`, Cidadela Oni `(91, 66)`.
 - **Desvios em relação à Parte A:** nenhum.
-- **Eventos (Wave 3 — `#7`, todos sem sprite, `priorityType: 0`, `Action Button`):**
+- **Eventos (Wave 3 — `#7`, ajustados pós-teste para `Player Touch`, todos sem sprite, `priorityType: 0`):**
   - `EV001` `Vilarejo 1` `(12, 62)` — aviso + `CE #5` (`UTIL_AVISO_EM_CONSTRUCAO`)
   - `EV002` `Ponte do Rio Divisor` `(21, 64)` — aviso informativo (sem `CE #5`)
   - `EV003` `Vilarejo 2` `(30, 66)` — aviso + `CE #5`
