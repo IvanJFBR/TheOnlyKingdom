@@ -21,6 +21,7 @@
 
 ### Checklist — Escopo, Plugins/Assets & Higiene
 - [ ] Varredura de plugins e assets respeitada: nenhum plugin ou asset inexistente foi referenciado (se faltou algum recurso, foi aberta issue bloqueante `[W1-PLUGIN]`/`[W1-ASSET]`).
+- [ ] **Prontidão para troca de assets:** papéis fixos usam sprites/faces `Aethelis_*` (nunca `Actor*`/`People*` direto); skills usam animações documentadas; efeitos repetidos passam por Evento Comum utilitário (`#5–#10`); issue com asset provisório tem label `placeholder`.
 - [ ] Apenas arquivos declarados no **File-Ownership** da issue foram alterados.
 - [ ] Nenhum arquivo temporário ou lixo foi deixado na raiz do repositório.
 

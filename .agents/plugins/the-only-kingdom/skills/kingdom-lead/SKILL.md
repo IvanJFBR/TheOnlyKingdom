@@ -57,6 +57,7 @@ Após aprovação do Story Pack (ou quando o usuário pedir para estruturar um �
      1. Registre a lacuna no bloco **Dependências de Plugins & Assets** do Épico e da Issue afetada.
      2. Crie (ou vincule) uma sub-issue bloqueante na **Wave 1** (ex.: `[W1-PLUGIN]` / `[W1-ASSET]`) para instalar/configurar o plugin ou obter o asset/placeholder antes de liberar a issue dependente (`Blocked by`).
      3. Nunca deixe um Worker improvisar ou referenciar um plugin/asset inexistente no projeto.
+   - **Prontidão para troca global de assets (diretriz ativa):** o projeto migrará futuramente para packs pagos (alvo: Winlu). Inclua no Prompt do Executor os invariantes de `systemPatterns.md` §3.1 quando a issue tocar sprites, animações, eventos repetidos ou mapas, e aplique a label `placeholder` quando usar asset provisório. **Não** abra Épico de migração sem decisão explícita do usuário.
 3. Reserve faixas de IDs antes de abrir issues (use `list_allocated_ids` / `next_free_id` no `rpgmaker-mz`).
 4. Crie **1 Épico (Issue pai)** + **Sub-issues atômicas** (`gh` CLI / `sub_issue_write`) organizadas em **4 Waves** com `Blocked by` / `Blocks` explícitos, **sempre aplicando**:
    - **Assignee obrigatório:** `IvanJFBR` em todo Épico e Sub-issue.

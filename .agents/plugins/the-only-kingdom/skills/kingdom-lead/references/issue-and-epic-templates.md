@@ -25,6 +25,7 @@ Toda Issue (Épico ou Sub-issue) DEVE ser criada/mantida com:
   - **Wave / Tipo:** `epic`, `wave-1-foundation`, `wave-2-map`, `wave-3-scene`, `wave-4-qa`
   - **Domínio (filtro funcional):** `plugins` (plugin), `assets` (arte/áudio/tileset), `rmmz-db` (banco de dados/skills/inimigos), `rmmz-map` (mapa nativo), `rmmz-events` (eventos/cenas/NPCs), `story` (narrativa/Story Pack), `qa` (validação/testes)
   - **Controle:** `blocked`, `in-progress`, `escalated`, `needs-human`
+  - **Rastreio de assets:** `placeholder` (issue usa asset provisório que será trocado na migração visual futura — ver `systemPatterns.md` §3.1)
 
 ---
 
@@ -107,6 +108,7 @@ Toda Issue (Épico ou Sub-issue) DEVE ser criada/mantida com:
   - Camadas: `0` chão base · `1` sobreposição · `2` objetos B–E · `3` extras · `4` sombras · `5` Region ID (convenção de regiões em `systemPatterns.md`).
   - Nunca deixar tile transparente sozinho na camada 0 (conferir `describe_tile` → `transparent`).
   - Eventos: `wrap: true`, `build_*`, nunca autorun sem condição de saída.
+  - **Troca de assets (systemPatterns §3.1):** papéis fixos com sprites/faces `Aethelis_*`; animações por ID documentado; efeitos repetidos via Evento Comum utilitário (`#5–#10`).
 
 ### Validação Obrigatória Antes de Reportar Conclusão
 *(Consulte `mcp-playbook.md` ao montar este bloco para incluir a sequência exata do MCP.)*

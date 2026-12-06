@@ -31,6 +31,13 @@
 - **Créditos:** todo asset externo registrado em `docs/assets-credits.md` (autor, URL, licença, placeholder sim/não).
 - **Plugins:** documentados em `docs/plugins-manifest.md` (arquivo, versão, autor, licença, ordem de carga, propósito).
 
+## 3.1 Prontidão para Troca Global de Assets (alvo futuro: packs Winlu — sem compra agora)
+- **Sprites/Faces/SV de papéis fixos:** sempre arquivos próprios `Aethelis_*.png` (wrapper, mesmo que cópia do RTP). **PROIBIDO** apontar atores/NPCs recorrentes direto para `Actor*`/`People*`/`Evil` etc. Troca futura = substituir o PNG mantendo nome e layout.
+- **Animações:** skills usam IDs documentados em `docs/assets-credits.md` §4 (Selos: 51, 28, 41, 96, 45; boss: 102). Troca = editar `Animations.json`, nunca as skills.
+- **Efeitos repetidos (SE, flash, transição, aviso, retrato):** via Evento Comum utilitário (faixa `#5–#10`) ou comando de plugin — nunca copiados evento a evento.
+- **Mapas (não blindável 100%):** manter catálogo semântico nome→tileId em `docs/assets-credits.md` §3; na migração criar tilesets novos (`5+`) e remapear por script, sem sobrescrever os atuais.
+- **Rastreio:** label `placeholder` nas issues que usam asset provisório + tabela "Substituição alvo" em `docs/assets-credits.md` §4. Épico de migração só é aberto quando o usuário decidir comprar (antes: piloto com 1 pack pequeno e confirmação da licença +18).
+
 ## 4. Operação Segura dos MCPs
 - **Editor RMMZ fechado:** nunca rodar escritas do MCP `rpgmaker-mz` com o editor do RPG Maker MZ aberto (evita sobrescrita). Se o usuário estiver editando um mapa no editor, aquele mapa fica travado para agentes.
 - **Economia de tokens:** usar `list_names` / `get_map(..., includeData: false)` / `get_map_region` antes de leituras completas; usar `next_free_id` / `list_allocated_ids` antes de criar switches, variáveis ou eventos comuns.

@@ -21,7 +21,7 @@
 | `Aethelis_Outside_D.png` (+ `.txt`) | `D` (Tileset `2`, slot 7) | `768×768` | Gotcha Gotcha Games / Equipe Aethelis (composto de `Outside_B/C`, `Vehicle.png` + pixel art) | RPG Maker MZ RTP | RPG Maker MZ EULA | sim | Objetos Ato I Regalia: pranchas de píer/doca, navios/barcos decorativos, cargas de porto, cercas, pontes, tendas de mercado, árvores variadas, pilares, altar e pedestal do Selo Oni |
 
 ### 2.2 Characters & Faces (`img/characters/*`, `img/faces/*`)
-> **Nota:** Stock `img/characters/Actor1.png` e `img/faces/Actor1.png` foram mantidos **100% intactos** para o Protagonista (`#4`).
+> **Nota:** Stock `img/characters/Actor1.png` e `img/faces/Actor1.png` seguem intactos. O Protagonista (Ator `#1`) usa o wrapper `Aethelis_Protagonist.png` (cópia de `Actor1` em `characters/`, `faces/` e `sv_actors/`), conforme §4.
 
 | Arquivo | Dimensões (Chars / Faces) | Autor | Fonte / URL | Licença | Placeholder |
 | :--- | :---: | :--- | :--- | :--- | :---: |
@@ -75,3 +75,20 @@
 | **Rainha Celestial (Celestia)** | `Aethelis_Sovereigns` (alt: `Nature`) | `4` (`6`) | `Aethelis_Sovereigns` (alt: `Nature`) | `4` (`6`) | — | Asas emplumadas (`Wing1_p01` + asas no retrato) |
 | **Matriarca Oni (Terras Oni)** | `Aethelis_Sovereigns` | `5` | `Aethelis_Sovereigns` | `5` | — | **Pele vermelha carmesim** (`grad_skin` row 22) + **chifres curvos visíveis** no sprite e na face |
 | **Cavaleiro Mágico (Boss Regalia)** | `Evil` (alt: `People3`) | `6` (`6`) | `Evil` (alt: `People3`) | `6` (`6`) | `CavaleiroMagico` (ou `Blackknight`) | Par idêntico em `enemies/` (`418×284`) e `sv_enemies/` (`334×226`) |
+
+---
+
+## 4. Plano de Substituição Futura (Asset Swap — alvo: packs Winlu)
+
+> Diretriz ativa (`systemPatterns.md` §3.1). Sem compra agora: esta tabela indica **onde** cada asset é trocado quando o investimento acontecer. Confirmar licença (+18) de cada pack antes da compra e fazer piloto com 1 pack pequeno.
+
+| Asset / Grupo | Status | Substituição alvo | Ponto único de troca |
+| :--- | :---: | :--- | :--- |
+| `Aethelis_World_A2` / `Aethelis_World_D` (Tileset 1 — Overworld) | placeholder | Winlu (world/overworld, se houver) | Novo tileset `5+` + remapeamento de tileIds do `Map001` por script (catálogo §3.2) |
+| `Aethelis_Outside_D` + `Outside_*` (Tileset 2 — Exterior Ato I) | placeholder | Winlu Exterior/Village | Novo tileset `5+` + remapeamento por mapa (catálogo §3.3) |
+| `Aethelis_Protagonist` (characters / faces / sv_actors) | placeholder (cópia de `Actor1`) | Sprite do protagonista definitivo | Substituir os 3 PNGs mantendo nome e layout |
+| `Aethelis_Sovereigns`, `Aethelis_Cultists` | placeholder | Sprites/faces definitivos | Substituir PNG mantendo nome e layout (índices §3.4) |
+| `Soldiers`, `People_ex1` (DLC) | placeholder | Sprites definitivos | Migrar para wrapper `Aethelis_*` ao virar papel fixo em Épico futuro |
+| Battlers (`CavaleiroMagico`, `Soldier_*`, `Scholar`) | placeholder | Battlers definitivos | Substituir PNG mantendo nome |
+| Animações dos Selos/Boss (IDs `51`, `28`, `41`, `96`, `45`, `102`) | RTP | Animações definitivas | Editar entradas em `data/Animations.json` (skills `#236–#242` não mudam) |
+| Efeitos repetidos (SE/avisos) | RTP | Áudio/efeitos definitivos | Eventos Comuns utilitários `#5–#10` |
