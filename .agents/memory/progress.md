@@ -3,14 +3,13 @@
 > Meta: ≤ 50 linhas. Agrupe entregas antigas em marcos curtos para não inflar leitura.
 
 ## Concluído
-- [x] Pipeline Tiled ↔ RMMZ validado (`Map001` exportado com parallax `!map1.png`).
-- [x] Upgrade de MCPs concluído: `Redseb/rpgmaker-mz-mcp` (128 tools) e `sitapix/tiled-mcp-pro` (52 tools + `tmxrasterizer.exe`).
-- [x] Skill `kingdom-lead` e Memory Bank enxuto estruturados em `.agents/`.
+- [x] Pipeline de mapas migrado para **RPG Maker MZ nativo** (Tiled arquivado em `archive/tiled-pipeline/`, `VisuMZ_5_TiledMZ: false`).
+- [x] MCP `rpgmaker-mz` (`Redseb/rpgmaker-mz-mcp` — 128 tools), plugin `kingdom-lead` e Memory Bank estruturados em `.agents/`.
 - [x] Bíblia base de **Aethelis** arquivada em `docs/story/aethelis-base.md` e indexada em `docs/story/lore-index.md`.
-- [x] Varredura obrigatória de **Plugins & Assets** adicionada à skill `kingdom-lead` e aos templates de Épico/Issue/QA.
-- [x] Pipeline de mapas migrado para **RPG Maker MZ nativo** (Tiled arquivado, plugin TiledMZ desativado).
-- [x] Épico `#1` — Fundação (**The Only Kingdom: Aethelis**) criado no GitHub com 7 sub-issues vinculadas (`#2`..`#8`).
+- [x] Épico `#1` — Fundação (**The Only Kingdom: Aethelis**) estruturado no GitHub (`#1`, sub-issues `#2`..`#8`).
+- [x] **Épico `#1` — Wave 1 concluída (`#2`, `#3`, `#4`, `#5`):** 11 plugins ativos (`Aethelis_QuestLog`, `Aethelis_SealSkills`, `Aethelis_TextLogCompat` + stack VN/CG), acervo base de tilesets/sprites/battlers (`docs/assets-credits.md`), DB base (título, Protagonista, Switches `#1–#18`, Variáveis `#1–#5`, Item `#31`), 6 Skills + 4 States dos Selos + Boss/Tropa `#6` Cavaleiro Mágico.
+- [x] **Épico `#1` — Wave 2 concluída (`#6`):** Overworld macro `Map001` (`120×90`, nativo RMMZ) com 6 biomas, Region IDs `1–6` e 4 marcadores de Regalia, validado visualmente e 100% navegável a pé.
 
 ## Backlog Macro (Fundação & Ato I)
-- [ ] Executar Épico `#1` (Wave 1: `#2`, `#3`, `#4` desbloqueadas → Wave 4: `#8`).
-- [ ] Receber roteiro do Prólogo + Ato I (Vilarejo 1 → Rio → Vilarejo 2 → Capital de Regalia) para Story Pack e Épico #2.
+- [ ] Concluir Épico `#1`: `#7` (`[W3-SCENE]` Overworld) → `#8` (`[W4-QA]` validação integral + playtest headless).
+- [ ] Receber roteiro do Prólogo + Ato I (Vilarejo 1 → Rio → Vilarejo 2 → Capital de Regalia) para Story Pack e Épico `#2`.

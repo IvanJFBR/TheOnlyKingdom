@@ -6,12 +6,14 @@
 ## Épicos Ativos
 | Épico (GitHub) | Nome / Arco | Status | Wave Atual | Especificação | Observações |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `#1` | Fundação — The Only Kingdom: Aethelis | Em andamento | Wave 1 | `docs/epics/01-fundacao.md` | Sub-issues `#2`..`#8` criadas e vinculadas (`#2`, `#3`, `#4` desbloqueadas) |
+| `#1` | Fundação — The Only Kingdom: Aethelis | Em andamento | Wave 3 | `docs/epics/01-fundacao.md` | `#2`..`#6` fechadas; `#7` (`[W3-SCENE]`) desbloqueada; `#8` (`[W4-QA]`) aguarda `#7` |
 
 ## Épicos Concluídos (Resumo Compacto)
 - *(nenhum ainda)*
 
 ## Mapa de Alocação Rápida (Anti-Colisão)
-- **Mapas:** `Map001` = Overworld "Aethelis" (120×90, tileset 1; reconstrução do mapa legado Tiled). Ato I a partir de `Map002`.
-- **Switches:** `#1–#20` Campanha Global (Épico #1). **Variáveis:** `#1–#10` Campanha Global (Épico #1). **Eventos Comuns:** `#1–#4` habilidades dos selos.
+- **Mapas:** `Map001` = Overworld "Aethelis (Overworld)" (120×90, tileset 1; pronto em `#6`). Ato I a partir de `Map002`.
+- **Switches:** `#1–#20` Campanha Global (`#1–#18` nomeadas em `#4`). **Variáveis:** `#1–#10` (`#1–#5` nomeadas em `#4`).
+- **Eventos Comuns:** `#1` `SELO_CELESTIA_BUFF_AGI`, `#2` `SELO_ONI_PURIFICACAO`, `#3–#4` reservados para Selos.
+- **DB Selos & Boss (`#5`):** States `#31–#34`, Skills `#236–#242`, Enemy/Troop `#6` (`Cavaleiro Mágico`), Item `#31` (`Carta de Acesso à Capital`).
 - **Regiões Overworld:** 1 Regalia · 2 Feralis · 3 Sylvanel · 4 Celestia · 5 Eldorath · 6 Terras Oni.
