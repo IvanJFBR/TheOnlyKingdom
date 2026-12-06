@@ -6,7 +6,7 @@
 ## Épicos Ativos
 | Épico (GitHub) | Nome / Arco | Status | Wave Atual | Especificação | Observações |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| *(nenhum)* | — | — | — | — | Aguardando roteiro Prólogo + Ato I → Story Pack → Épico `#2` |
+| `#9` | Sustentação — Correções e Ajustes Pós-Épico | Contínuo (`In Progress`) | Sob demanda | Issue `#9` | Recebe sub-issues `[FIX]`/`[AJUSTE]` de bugs encontrados após fechamento de Épicos |
 
 ## Épicos Concluídos (Resumo Compacto)
 - **`#1` Fundação — The Only Kingdom: Aethelis** (2026-12-05, `#2`–`#8`, aprovado nos testes manuais): 11 plugins ativos, acervo base + plano de troca futura, DB base + 6 Selos + Cavaleiro Mágico (esboço provisório), Overworld `Map001` (`120×90`, nativo RMMZ, Blueprint em `docs/story/fundacao-aethelis/regions.md`) + eventos `Player Touch` de Regalia, QA integral e playtest aprovados.

@@ -5,7 +5,7 @@
 ## Estado Atual
 - **Título Oficial:** **The Only Kingdom: Aethelis** (pipeline 100% nativo RMMZ; `VisuMZ_5_TiledMZ: false`).
 - **GitHub:** `gh` em `C:\Program Files\GitHub CLI\gh.exe` (`IvanJFBR`). **Project `#1`** `The Only Kingdom: Aethelis` (`PVT_kwHOAjQF9c4BuwRt`) — Épico `#1` e sub-issues `#2`–`#8` todos em `Done`.
-- **Épico Ativo:** *(nenhum — Épico `#1` Fundação concluído e aprovado nos testes manuais do usuário em 2026-12-05)*.
+- **Épico de Desenvolvimento Ativo:** *(nenhum — Épico `#1` Fundação concluído em 2026-12-05; **Épico `#9` Sustentação** aberto continuamente para bugs/ajustes pós-épico)*.
 
 ## Base Pronta no Repositório
 - **Plugins (11 ativos):** `Aethelis_QuestLog`, `Aethelis_SealSkills`, `Aethelis_TextLogCompat`, `McKathlin_MessageControl`, `DarkPlasma_TextLog`, `MessageSkip`, `MessageWindowHidden`, `PictureAnimation`, `ButtonPicture`, `TextPicture`, `PluginCommonBase` (`docs/plugins-manifest.md`).
