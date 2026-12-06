@@ -98,3 +98,4 @@ Ao encerrar entregas, Waves ou Épicos, o Especialista responde ao usuário **se
 
 - **Regras de estilo:** direto ao ponto, sem introduções longas, sem repetir o mesmo fato em vários parágrafos.
 - **Cobertura dos casos de teste:** cobrir cada entrega jogável/verificável da rodada (menu/plugins, mapas/passabilidade, eventos/diálogos, combate/skills/boss).
+- **Fechamento do Épico:** ao concluir a Wave 4 (`[W4-QA]`), manter o Épico pai **aberto** (`In Progress` no Project `#1`) até o usuário executar os casos de teste e autorizar o fechamento.

@@ -65,7 +65,8 @@ Toda Issue (Épico ou Sub-issue) DEVE ser criada/mantida com:
 ## Critério de Conclusão do Épico
 - Todas as sub-issues fechadas e revisadas pelo Especialista.
 - `validate_project` + `validate_references` sem erros estruturais.
-- `.agents/memory/` atualizado (`epicsIndex.md`, `activeContext.md`, `progress.md`).
+- **Testes manuais do usuário executados e aprovados** (o Épico pai só é fechado no GitHub / movido para `Done` após o ok explícito do usuário).
+- `.agents/memory/` atualizado pelo Especialista (`epicsIndex.md`, `activeContext.md`, `progress.md`).
 ```
 
 ---

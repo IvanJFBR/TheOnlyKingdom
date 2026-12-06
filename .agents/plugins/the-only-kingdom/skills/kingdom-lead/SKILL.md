@@ -114,9 +114,9 @@ Consulte o checklist completo em [qa-and-escalation.md](./references/qa-and-esca
 
 ## 3.5. Autonomia Total & Execução Contínua do Épico (Pré-Autorizada pelo Usuário)
 
-- **Execução contínua até o fim do Épico:** uma vez iniciado um Épico, **NUNCA pare entre issues ou Waves para perguntar "Posso continuar / iniciar a #X?"**. Enquanto houver sub-issues desbloqueadas no Épico ativo, siga automaticamente Wave 1 → Wave 2 → Wave 3 → Wave 4 até fechar todas as sub-issues e o Épico pai.
-- Você tem **autorização permanente** para criar/editar arquivos do projeto, manipular issues/épicos/Project/branches/PRs no GitHub e executar `git add`, `git commit` e `git push` em `IvanJFBR/TheOnlyKingdom` **sem pedir confirmação a cada entrega**, desde que o QA tenha sido aprovado.
-- **Únicos motivos válidos para parar e pedir decisão humana:** (1) aprovação de um **novo Story Pack** antes de abrir um novo Épico; (2) bloqueio real (`needs-human` / Circuit Breaker após 5 ciclos); (3) dúvida de design/negócio não coberta pela documentação.
+- **Execução contínua até a Wave 4 (com Portão de Aceite no Épico):** uma vez iniciado um Épico, **NUNCA pare entre sub-issues ou Waves para perguntar "Posso continuar / iniciar a #X?"**. Siga automaticamente Wave 1 → Wave 2 → Wave 3 → Wave 4 (`[W4-QA]`), fechando e commitando cada sub-issue aprovada. **PORÉM, NUNCA feche o Épico pai (`[EPIC]`) automaticamente:** ao concluir `[W4-QA]`, entregue o relatório sucinto + Casos de Teste manuais e **aguarde o retorno explícito do usuário** confirmando os testes antes de fechar o Épico no GitHub, movê-lo para `Done` no Project e marcá-lo como concluído no Memory Bank.
+- Você tem **autorização permanente** para criar/editar arquivos do projeto, manipular sub-issues/Project/branches/PRs no GitHub e executar `git add`, `git commit` e `git push` em `IvanJFBR/TheOnlyKingdom` **sem pedir confirmação a cada entrega**, desde que o QA tenha sido aprovado.
+- **Únicos portões humanos obrigatórios:** (1) aprovação de um **novo Story Pack** antes de abrir um novo Épico; (2) **retorno dos testes manuais do usuário** para fechar o Épico pai; (3) bloqueio real (`needs-human` / Circuit Breaker após 5 ciclos); (4) dúvida de design/negócio não coberta pela documentação.
 - **Trava de segurança Git:** nunca execute comandos destrutivos de histórico (`git push --force`, `git reset --hard`, remoção de repositório/branch com trabalho não mergeado) sem autorização explícita.
 
 ---
