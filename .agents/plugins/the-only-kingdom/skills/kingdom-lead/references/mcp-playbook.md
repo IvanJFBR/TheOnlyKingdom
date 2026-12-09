@@ -28,6 +28,11 @@ Consulte sob demanda ao planejar Issues ou redigir o **Prompt do Executor** dos 
   - Criar/editar/fechar issues com assignee e labels: `gh issue create --repo IvanJFBR/TheOnlyKingdom --assignee IvanJFBR --label "<wave>,<dominio>" ...`, `gh issue edit`, `gh issue close`, `gh issue comment`.
   - Vincular sub-issues ao Épico: `gh api --method POST repos/IvanJFBR/TheOnlyKingdom/issues/<parent>/sub_issues -F sub_issue_id=<int64_id>`.
   - Vincular ao **GitHub Project `#1` (`The Only Kingdom: Aethelis`, `PVT_kwHOAjQF9c4BuwRt`)** e sincronizar `Status` (`PVTSSF_lAHOAjQF9c4BuwRtzhszNjc` → `Todo: f75ad846`, `In Progress: 47fc9ee4`, `Done: 98236657`): `gh project item-add 1 --owner IvanJFBR --url <issue_url>` e `gh project item-edit --project-id PVT_kwHOAjQF9c4BuwRt --id <item_id> --field-id PVTSSF_lAHOAjQF9c4BuwRtzhszNjc --single-select-option-id <option_id>`.
+  - **Fluxo obrigatório de Branch & PR por Issue (exclusivo do Especialista pós-QA):**
+    1. `git checkout -b issue/<N>-<slug-curto>` (a partir da `main` atualizada; Workers nunca trocam branch).
+    2. `git add <apenas arquivos do File-Ownership>` → `git commit -m "<tipo>(<escopo>): <resumo> (#<N>)"` → `git push -u origin issue/<N>-<slug-curto>`.
+    3. `gh pr create --repo IvanJFBR/TheOnlyKingdom --base main --head issue/<N>-<slug-curto> --title "<título> (#<N>)" --body "Closes #<N>..."`
+    4. `gh pr merge <pr_num> --repo IvanJFBR/TheOnlyKingdom --merge --delete-branch` → `git checkout main && git pull --ff-only`.
   - Use o MCP `github` (`list_issues`, `issue_read`) normalmente para leitura.
 - **Dependências (`Blocked by` / `Blocks`):** declare no corpo da Issue e use a label `blocked` até todas as dependências estarem fechadas.
 

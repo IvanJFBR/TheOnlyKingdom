@@ -50,4 +50,5 @@
   - Mapas: `check_passability` (entradas, pontes, portas) + `render_map` (inspecionar PNG) + `validate_project`.
   - DB/Eventos: `validate_event` / `validate_project` + `validate_references` (+ `run_playtest` quando aplicável).
 - **Lock de arquivos em paralelo:** nunca 2 agentes editando o mesmo `MapXXX.json`, `MapInfos.json` (criação de mapas = sequencial) ou mesmo arquivo de DB (`System.json`, `Tilesets.json`, `Skills.json`, etc.) simultaneamente.
+- **Versionamento Git (1 Branch + 1 PR por Issue):** Workers nunca operam Git. Pós-QA, o Especialista cria `issue/<N>-<slug>`, commita apenas o `File-Ownership` da issue, abre PR (`Closes #<N>`) e faz merge (`--merge --delete-branch`) na `main` mantendo histórico rastreável e reversível por issue.
 - **Eventos:** diálogos sempre com `wrap: true`; todo `Autorun` precisa de condição de saída (Self-Switch/Switch).
