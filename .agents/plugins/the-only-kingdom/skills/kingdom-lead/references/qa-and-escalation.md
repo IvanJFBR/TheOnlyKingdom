@@ -20,6 +20,13 @@
 - [ ] `validate_project` e `validate_references` passaram sem erros estruturais (0 referências quebradas).
 - [ ] Transferências conferidas nos dois sentidos (origem e destino em tiles passáveis).
 
+### Checklist — Pesquisa, Curadoria de Assets & PDFs/Relatórios (Anti-Carimbo)
+- [ ] **Modelo adequado:** pesquisa curada e geração de PDFs/relatórios executados com `pro` ou `inherit` (nunca `flash` ou `flash_lite`).
+- [ ] **Aderência estética & técnica rigorosa:** todas as opções recomendadas combinam visualmente com a referência do projeto (JRPG 2D top-down pixel art detalhado estilo Winlu, nativo RMMZ `48×48`). **ZERO** opções 2.5D/3D pré-renderizadas, isométricas ou dependentes de parallax.
+- [ ] **Anti-Cota / Anti-Enchimento de Linguiça:** nenhuma opção fraca/fora do escopo foi incluída só para "fazer número"; se só 1–2 produtores têm nível equivalente, isso está explícito e honesto.
+- [ ] **Preços reais e comparáveis:** preços verificados sem estimativas vagas, com comparação limpa em USD e BRL (quando aplicável) e filtro estrito de packs que realmente servem aos biomas de Aethelis.
+- [ ] **Inspeção visual direta do PDF pelo Especialista:** páginas do PDF abertas e verificadas visualmente (layout legível em tela de celular — formato vertical/mobile-friendly de verdade, sem texto minúsculo nem tabelas apertadas de 9 colunas esmagadas em A4!).
+
 ### Checklist — Escopo, Plugins/Assets, CGs & Higiene
 - [ ] Varredura de plugins e assets respeitada: nenhum plugin ou asset inexistente foi referenciado (se faltou algum recurso, foi aberta issue bloqueante `[W1-PLUGIN]`/`[W1-ASSET]`/`[W1-CG]`).
 - [ ] **CGs / Imagens Estáticas:** arquivos em `img/pictures/` com resolução `816×624` e nomenclatura ordenada (`<ARCO>_<ORDEM>_<slug>.png`); cenas `+18` manuais ou não geráveis com placeholder limpo; `docs/guides/cg-pictures-guide.md` atualizado para troca *drop-in*.

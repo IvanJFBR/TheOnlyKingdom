@@ -104,8 +104,8 @@ Após aprovação do Story Pack (ou quando o usuário pedir para estruturar Épi
    - **PROIBIDO** usar modelos fracos (`flash_lite`, `low` effort ou equivalentes).
    - **Acesso obrigatório aos MCPs:** ao despachar via `invoke_subagent`, use **`TypeName: "self"`** (herda escrita + todos os MCPs); se usar `define_subagent`, ative **`EnableMCPTools: true`** e **`EnableWriteTools: true`**.
    - **Padrão inicial dos Workers:**
-     - Via `invoke_subagent` / `run_workflow`: mínimo `flash` (Gemini médio/rápido) para execução padrão; `pro` quando a issue envolver lógica complexa de eventos/cenas ou geração complexa de mapa.
-     - Via `/teamwork` (`/swarm`): consulte `swarm(action="models")` e fixe um modelo mediano-para-cima com effort médio+ (ex.: Gemini Pro / Gemini Flash / Sonnet Medium — nunca `low`/`lite`).
+     - Via `invoke_subagent` / `run_workflow`: `flash` **apenas** para tarefas mecânicas/determinísticas simples (esqueletos de mapa, DB simples); **`pro` ou `inherit` OBRIGATÓRIO** para mapas detalhados, cenas/eventos complexos, **pesquisas curadas**, **avaliação estética/financeira de assets** e **diagramação de PDFs/relatórios voltados ao usuário**.
+     - Via `/teamwork` (`/swarm`): consulte `swarm(action="models")` e fixe um modelo mediano-para-cima com effort médio+ (ex.: Gemini Pro / Sonnet Medium — nunca `low`/`lite`).
    - **Playbook dos MCPs:** consulte [mcp-playbook.md](./references/mcp-playbook.md) para os comandos exatos e sequências obrigatórias de `github` e `rpgmaker-mz` (incluindo a sequência nativa de mapeamento com autotile, objetos e regiões), incluindo no Prompt da Issue apenas o trecho necessário para aquele Worker.
    - Cada Worker recebe **apenas** o Prompt da Issue + referências estritas (contexto limpo, sem Memory Bank completo).
 
@@ -117,8 +117,12 @@ Consulte o checklist completo em [qa-and-escalation.md](./references/qa-and-esca
 
 1. **Portão Determinístico Primeiro (0 tokens de revisão desperdiçados):**
    - Exija que o próprio Worker rode as validações dos MCPs (`check_passability`, `render_map`, `validate_event` / `validate_project`, `validate_references`, `run_playtest` quando aplicável) e corrija erros técnicos antes de reportar conclusão.
-2. **Auditoria do Especialista:**
-   - Ao receber a entrega do Worker, você verifica: (a) relatório de validação limpo, (b) escopo de arquivos respeitado, (c) evidência visual (PNG/diff quando for mapa/cena) e (d) 100% dos critérios de aceite da Issue.
+2. **Auditoria Crítica do Especialista (PROIBIDO "Carimbar" Entrega):**
+   - Ao receber a entrega do Worker, você **NUNCA** aprova apenas por checklist burocrático ("tem tabela/links/sem erro de sintaxe"). Você audita **qualidade real, aderência estética e utilidade prática**:
+     - **(a) Validação determinística limpa** e **(b) escopo de arquivos respeitado**;
+     - **(c) Inspeção visual direta obrigatória pelo Especialista:** para **mapas, sprites, CGs e PDFs/relatórios**, você **DEVE abrir e inspecionar visualmente** o arquivo final antes de aprovar — nunca confiar apenas no relato do Worker;
+     - **(d) Aderência estética e técnica ao projeto (Anti-Lixo / Anti-Cota):** em pesquisas/curadorias de assets ou soluções, **REPROVE imediatamente** qualquer proposta incompatível com o estilo do jogo (ex.: 2.5D/3D pré-renderizado, isométrico, dependente de parallax, packs desconexos da proposta de fantasia JRPG 2D top-down estilo Winlu). **NUNCA encha linguiça com opções ruins** só para cumprir "3 alternativas": se apenas 1 ou 2 opções são realmente boas, seja transparente e reprove o resto;
+     - **(e) 100% dos critérios de aceite da Issue** atendidos com rigor.
 3. **Regra dos 3 Retornos → Escalonamento:**
    - Se reprovar, devolva ao **mesmo Worker** com lista cirúrgica de ajustes (nunca genérico).
    - **Máximo de 3 retornos** no modelo padrão (Tentativas 1, 2 e 3).
