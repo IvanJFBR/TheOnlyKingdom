@@ -29,6 +29,7 @@
 | `People_ex1.png` | `576×384` / `576×288` | おーぜろ (Ozero) | RPG Maker MZ Steam DLC `NpcResourcePack` | RPG Maker MZ DLC EULA | sim |
 | `Aethelis_Sovereigns.png` | `576×384` / `576×288` | Gotcha Gotcha Games (composto via RMMZ Generator + chifres/asas em pixel art) | RPG Maker MZ Character Generator | RPG Maker MZ EULA | sim |
 | `Aethelis_Cultists.png` | `576×384` / `576×288` | Gotcha Gotcha Games (composto via RMMZ Generator) | RPG Maker MZ Character Generator | RPG Maker MZ EULA | sim |
+| `Aethelis_Prologo_Moderno.png` | `576×384` / `576×288` | Gotcha Gotcha Games (recortado/derivado de `SF_Actor1.png`, slot `4`) | RPG Maker MZ RTP | RPG Maker MZ EULA | sim |
 
 ### 2.3 Battlers (`img/enemies/*`, `img/sv_enemies/*`)
 | Arquivo | Dimensões (`enemies` / `sv_enemies`) | Autor | Fonte / URL | Licença | Placeholder | Uso |
@@ -65,6 +66,8 @@
 | Papel Narrativo | Character (`img/characters/`) | Char Idx | Face (`img/faces/`) | Face Idx | Battler (`enemies/` & `sv_enemies/`) | Observações |
 | :--- | :--- | :-: | :--- | :-: | :--- | :--- |
 | **Protagonista** | `Actor1` (intacto p/ `#4`) / alt: `People_ex1` | `0` / `2` | `Actor1` / `People_ex1` | `0` / `2` | — | `Actor1.png` preservado intacto |
+| **Protagonista (Mundo Real — Cenas 2, 5 e 7a)** | `Aethelis_Prologo_Moderno` | `0` | `Aethelis_Prologo_Moderno` | `0` | — | Homem adulto moderno em terno azul-marinho e gravata (wrapper slot `0`, derivado de `SF_Actor1` idx `4`) |
+| **Carro Urbano Moderno (Prólogo `Map003`)** | `SF_Vehicle` | `0` | — | — | — | Carro urbano compacto amarelo (`SF_Vehicle.png`, índice `0` dentre `0..7`, 4 direções) |
 | **Aldeões / NPCs Vila 1 & 2** | `People1`, `People2`, `People4`, `People_ex1` | `0–7` (`0–3` em `People_ex1`) | mesmos | `0–7` (`0–3` em `People_ex1`) | — | Chefe da vila: `People1` idx `6` ou `People2` idx `0` |
 | **Guardas de Regalia** | `Soldiers` / `People3` | `0, 1` / `7` | `Soldiers` / `People3` | **`0, 2`** / `7` | `Soldier_male`, `Soldier_female`, `Gatekeeper` | **Atenção:** `faces/Soldiers.png` usa 2 slots por personagem (`char 0 -> face 0`, `char 1 -> face 2`, `char 2 -> face 4`) |
 | **Cultistas do Arauto** | `Aethelis_Cultists` / `Evil` / `Soldiers` | `0–3` / `7` / `2` | `Aethelis_Cultists` / `Evil` / `Soldiers` | `0–3` / `7` / **`4`** | `Scholar`, `Sorcerer`, `Witch` | 4 variantes encapuzadas (roxo, carmesim, obsidiana, executor) + `Evil` idx `7` |
@@ -87,6 +90,7 @@
 | `Aethelis_World_A2` / `Aethelis_World_D` (Tileset 1 — Overworld) | placeholder | Winlu (world/overworld, se houver) | Novo tileset `5+` + remapeamento de tileIds do `Map001` por script (catálogo §3.2) |
 | `Aethelis_Outside_D` + `Outside_*` (Tileset 2 — Exterior Ato I) | placeholder | Winlu Exterior/Village | Novo tileset `5+` + remapeamento por mapa (catálogo §3.3) |
 | `Aethelis_Protagonist` (characters / faces / sv_actors) | placeholder (cópia de `Actor1`) | Sprite do protagonista definitivo | Substituir os 3 PNGs mantendo nome e layout |
+| `Aethelis_Prologo_Moderno` (characters / faces) | placeholder (derivado de `SF_Actor1` idx `4`) | Sprite e face modernos definitivos do protagonista | Substituir os 2 PNGs mantendo nome, dimensões (`576×384` / `576×288`) e slot `0` |
 | `Aethelis_Sovereigns`, `Aethelis_Cultists` | placeholder | Sprites/faces definitivos | Substituir PNG mantendo nome e layout (índices §3.4) |
 | `Soldiers`, `People_ex1` (DLC) | placeholder | Sprites definitivos | Migrar para wrapper `Aethelis_*` ao virar papel fixo em Épico futuro |
 | Battlers (`CavaleiroMagico`, `Soldier_*`, `Scholar`) | placeholder | Battlers definitivos | Substituir PNG mantendo nome |
