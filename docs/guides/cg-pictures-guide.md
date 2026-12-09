@@ -16,22 +16,22 @@
 
 ## 2. Lista Ordenada de Imagens — Prólogo (12 Slots)
 
-> *Status inicial será atualizado automaticamente após a conclusão da sub-issue `[W1-CG]` do Épico A.*
+> *Todos os 12 slots do Prólogo (`816×624 px`) foram gerados e validados na sub-issue `[W1-CG]` do Épico A.*
 
 | Ordem | Arquivo exato em `img/pictures/` | Cena | Descrição da Cena (Resumo) | Status |
 | :---: | :--- | :---: | :--- | :---: |
-| **01** | `PRO_01_despedida.png` | Cena 1 | Entrada da casa, manhã cinzenta; protagonista de terno com pasta, esposa desfocada/de costas ao fundo (rostos ocultos). | *Planejado (gerar anime VN)* |
-| **02** | `PRO_02_demissao.png` | Cena 3 | Escritório corporativo escuro; protagonista sentado diante da mesa; chefe virando cadeira executiva (rostos sombreados). | *Planejado (gerar anime VN)* |
-| **03** | `PRO_03_expulso_predio.png` | Cena 4a | Protagonista jogado para fora da entrada do prédio pelos seguranças, caixa de pertences caída no chão. | *Planejado (gerar anime VN)* |
-| **04** | `PRO_04_carro_flores.png` | Cena 4b | Interior do carro; foco no banco do passageiro com buquê de flores e caixa de chocolates. | *Planejado (gerar anime VN)* |
-| **05** | `PRO_05_hall_roupas.png` | Cena 6 | Hall de entrada da casa em penumbra; peças de roupa masculina e feminina espalhadas levando ao quarto. | *Planejado (gerar anime VN)* |
-| **06** | **`PRO_06A_ntr_01.png`** | **Cena 6A (+18)** | **`[ESPAÇO RESERVADO +18 — PREENCHIMENTO MANUAL]`** — Cena opcional NTR (se o jogador escolheu *Sim*). | **Placeholder limpo (manual)** |
-| **07** | `PRO_06B_flagra.png` | Cena 6B | Visão pelas costas do protagonista na porta; à frente apenas silhuetas/formatos sem rostos da esposa e do chefe. | *Planejado (gerar anime VN)* |
-| **08** | `PRO_07_bar_bebado.png` | Cena 7b | Homem sentado sozinho em mesa de bar escura, cercado de garrafas e copos vazios. | *Planejado (gerar anime VN)* |
-| **09** | `PRO_08A_faixa_pedestres.png` | Cena 7c-1 | Noite escura; protagonista cambaleando no meio de uma faixa de pedestres vazia. | *Planejado (gerar anime VN)* |
-| **10** | `PRO_08B_faixa_farois.png` | Cena 7c-2 | Mesma faixa à noite, agora tomada por dois faróis fortíssimos de caminhão vindo em alta velocidade. | *Planejado (gerar anime VN)* |
-| **11** | `PRO_09_rosto_lagrimas.png` | Cena 7d | Fundo escuro; esboço sombreado do rosto do protagonista de olhos fechados, com lágrimas escorrendo. | *Planejado (gerar anime VN)* |
-| **12** | `PRO_10_elaria_holograma.png` | Cena 8 | Espaço completamente branco; Deusa **Elaria** (cabelos dourados, vestido-armadura branco/dourado/carmesim, espada e escudo) translúcida/falhando como holograma. | *Planejado (gerar anime VN)* |
+| **01** | `PRO_01_despedida.png` | Cena 1 | Entrada da casa, manhã cinzenta; protagonista de terno com pasta, esposa desfocada/de costas ao fundo (rostos ocultos). | Gerada (Anime VN 816×624) |
+| **02** | `PRO_02_demissao.png` | Cena 3 | Escritório corporativo escuro; protagonista sentado diante da mesa; chefe virando cadeira executiva (rostos sombreados). | Gerada (Anime VN 816×624) |
+| **03** | `PRO_03_expulso_predio.png` | Cena 4a | Protagonista jogado para fora da entrada do prédio pelos seguranças, caixa de pertences caída no chão. | Gerada (Anime VN 816×624) |
+| **04** | `PRO_04_carro_flores.png` | Cena 4b | Interior do carro; foco no banco do passageiro com buquê de flores e caixa de chocolates. | Gerada (Anime VN 816×624) |
+| **05** | `PRO_05_hall_roupas.png` | Cena 6 | Hall de entrada da casa em penumbra; peças de roupa masculina e feminina espalhadas levando ao quarto. | Gerada (Anime VN 816×624) |
+| **06** | **`PRO_06A_ntr_01.png`** | **Cena 6A (+18)** | **`[ESPAÇO RESERVADO +18 — PREENCHIMENTO MANUAL]`** — Cena opcional NTR (se o jogador escolheu *Sim*). | **Placeholder limpo (816×624)** |
+| **07** | `PRO_06B_flagra.png` | Cena 6B | Visão pelas costas do protagonista na porta; à frente apenas silhuetas/formatos sem rostos da esposa e do chefe. | Gerada (Anime VN 816×624) |
+| **08** | `PRO_07_bar_bebado.png` | Cena 7b | Homem sentado sozinho em mesa de bar escura, cercado de garrafas e copos vazios. | Gerada (Anime VN 816×624) |
+| **09** | `PRO_08A_faixa_pedestres.png` | Cena 7c-1 | Noite escura; protagonista cambaleando no meio de uma faixa de pedestres vazia. | Gerada (Anime VN 816×624) |
+| **10** | `PRO_08B_faixa_farois.png` | Cena 7c-2 | Mesma faixa à noite, agora tomada por dois faróis fortíssimos de caminhão vindo em alta velocidade. | Gerada (Anime VN 816×624) |
+| **11** | `PRO_09_rosto_lagrimas.png` | Cena 7d | Fundo escuro; esboço sombreado do rosto do protagonista de olhos fechados, com lágrimas escorrendo. | Gerada (Anime VN 816×624) |
+| **12** | `PRO_10_elaria_holograma.png` | Cena 8 | Espaço completamente branco; Deusa **Elaria** (cabelos dourados, vestido-armadura branco/dourado/carmesim, espada e escudo) translúcida/falhando como holograma. | Gerada (Anime VN 816×624) |
 
 ---
 
