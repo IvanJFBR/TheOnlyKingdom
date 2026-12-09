@@ -13,7 +13,8 @@
 - **DB & Overworld:** Switches `#1–#18`, Variáveis `#1–#5`, Item `#31`, States `#31–#34`, Skills `#236–#242`, CE `#1–#2` (Selos) e `#5` (`UTIL_AVISO_EM_CONSTRUCAO`), Boss/Troop `#6 Cavaleiro Mágico` (provisório/esboço), `Map001` (`120×90`, início `(12,63)`, BGM `Field1`, EV1–EV4 `Player Touch` em Regalia).
 
 ## Governança Ativa (`kingdom-lead`)
-- Delegação estrita (Especialista nunca edita arquivos de jogo diretamente); execução contínua até Wave 4; Épico pai só fecha após retorno dos testes manuais do usuário; relatório sucinto + casos de teste passo a passo; Memory Bank exclusivo do Especialista; `regions.md` como Blueprint permanente.
+- Delegação estrita (jogo + pesquisas extensas via Issue/Worker); **Vertical Slicing** em múltiplos Épicos coesos; **Orquestração DAG (Priority Ready Queue + Caminho Crítico + até 5 Workers)** sem barreira de Wave; padrão CG `img/pictures/<ARCO>_<ORDEM>_<slug>.png` (`816×624`) + `docs/guides/cg-pictures-guide.md`; Épico pai só fecha pós-testes manuais; Memory Bank exclusivo do Especialista.
 
 ## Próximo Passo Imediato
-- Aguardando o roteiro do **Prólogo + Ato I** (Vilarejo 1 → Rio → Vilarejo 2 → Capital de Regalia) para gerar o Story Pack, aprovar e abrir o **Épico `#2`**.
+- **Issue `#10` concluída** (`docs/guides/asset-packs-research.md`: Winlu, Kokoro Reflections 7/7 e PVGames, licença `+18` verificada e carrinho cirúrgico).
+- **Story Pack do Prólogo + Cânone Era Antiga prontos** (`docs/story/prologo/`, `era-antiga-canon.md`, `visual-bible.md`, `docs/guides/cg-pictures-guide.md`). Aguardando **aprovação do usuário** para abrir os **2 Épicos do Prólogo** no GitHub e iniciar execução DAG (até 5 workers).

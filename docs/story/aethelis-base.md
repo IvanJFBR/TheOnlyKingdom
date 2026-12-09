@@ -17,17 +17,21 @@
 
 ## 2. Mitologia e História Canônica
 
-### 2.1 Era Primordial — As Estrelas do Amanhã
-Antes da vida florescer, Aethelis era dominado por trevas, miasma e monstros, com as Veias de Aethelis contaminadas. Em seu último esforço para sobreviver, a Terra liberou um pulso de magia ao firmamento que originou duas deusas irmãs: **Elaria** e **Velaria**.
-* **A Ruptura:** Ambas combateram o caos juntas por eras, até **Velaria** concluir que a liberdade era a raiz do sofrimento e defender dominar os monstros para impor uma **ordem absoluta**. **Elaria** recusou a tirania.
-* **O Selamento:** Já contaminada pelo miasma, Velaria enfrentou a irmã. Elaria gastou quase toda sua essência para dividir a essência corrompida de Velaria em **quatro fragmentos**, selando-os em regiões distintas da superfície. Criou **Guardiões Primordiais** para vigiar os selos, e ao redor deles surgiram as quatro civilizações originais da superfície.
+> *Cânone consolidado com a **Crônica da Era Antiga** ([era-antiga-canon.md](./era-antiga-canon.md)) e o **Anexo Visual** ([visual-bible.md](./visual-bible.md)). A verdade completa da Era Antiga só é revelada ao jogador nos Atos III–V.*
+
+### 2.1 Era Primordial — As Estrelas do Amanhã e as Cinco Calamidades
+Antes dos povos florescerem, Aethelis era um santuário isolado além dos três mares, sustentado pelas **Veias de Aethelis**. Quando a **Doença de Aethelis** (miasma e hordas de monstros) invadiu o continente, a terra disparou um pilar de luz aos céus que gerou duas deusas irmãs — **As Estrelas do Amanhã**: **Elaria** (luz/fogo) e **Velaria** (gelo).
+* **As Cinco Calamidades:** Durante a Guerra das Décadas, surgiram cinco feras imortais. Elaria e Velaria selaram suas essências dentro de **cinco Cristais Primordiais**: *Cavaleiro do Abismo* (Regalia), *Quimera Voraz* (Feralis), *Cervo da Praga* (Sylvanel), *Dragão da Ruína* (Celestia) e *Centauro Infernal* (Terras Oni).
+* **A Ruptura:** Um fragmento invisível do miasma contaminara Velaria desde seu nascimento. Ao fim da guerra, ela propôs usar os cristais e monstros para subjugar o mundo além dos mares. Elaria recusou a tirania.
+* **O Selamento e o Plano dos Deuses:** No combate divino, Elaria derrotou Velaria, mas por amor à irmã não a destruiu — **selou Velaria** inteira. Usando o restante de sua energia criadora, moldou os **cinco povos** para cuidar de Aethelis e vigiar os cinco Cristais Primordiais. Em seguida ergueu o **Plano dos Deuses** acima do mundo e partiu levando Velaria selada para tentar purificá-la pela eternidade.
 
 ### 2.2 Os Cinco Povos de Aethelis
-1. **Regalia (Humanos):** Civilização de expansão, comércio, diplomacia e técnica. Manipulam as Veias por estudo e artefatos.
-2. **Feralis (Bestiais):** Sociedade plural de linhagens humanoides com traços animais e afinidade física/instintiva com as Veias. Co-governada por **duas rainhas** (uma felina e uma canina).
-3. **Sylvanel (Elfos):** Civilização antiga ligada à natureza, à magia e à sintonia intuitiva com as Veias.
-4. **Celestia (Guardiões dos Céus):** Criados por Elaria na Era Primordial para viver acima das nuvens guardando o **Selo da Luz** e a **Voz da Deusa**. Quando Elaria enfraqueceu, Velaria corrompeu a frequência da Voz da Deusa e enganou os Celestiais, convencendo-os de que os Oni estavam envenenando o mundo. Acreditando cumprir uma cruzada sagrada, desceram à superfície, lideraram a Guerra da Purificação e fundaram Celestia.
-5. **Reino Oni (A Civilização Esquecida):** Nativos de pele avermelhada e chifres (não são demônios). Possuem a **Essência Primordial**, tornando suas almas imunes à reescrita mental de Velaria. Foram dizimados na Guerra da Purificação e apagados dos livros oficiais. Sobreviventes vivem escondidos sob a liderança de uma **Matriarca Oni** que ainda protege o selo de seu povo — sem que Velaria saiba de sua existência.
+1. **Regalia (Humanos):** Peles branca, parda e negra; civilização medieval de expansão, comércio, diplomacia e técnica. Guardiões do Cristal do *Cavaleiro do Abismo*.
+2. **Feralis (Bestiais / Ferais):** Demi-humanos de traços animais e pelagens em tons naturais, vestes leves/reveladoras no cotidiano, afinidade instintiva com as Veias. Co-governados por **duas rainhas** (uma felina e uma canina). Guardiões do Cristal da *Quimera Voraz*.
+3. **Sylvanel (Elfos):** Peles branca e marrom clara; civilização refinada ligada à natureza e à magia (nunca selvagens). Guardiões do Cristal do *Cervo da Praga*.
+4. **Celestia (Celestiais):** Pele branca como a neve, grandes asas alvas e postura altiva; guardiões do Cristal do *Dragão da Ruína* e da **Voz da Deusa**. Enganados pela interferência de Velaria na Voz da Deusa, lideraram a Guerra da Purificação contra os Oni.
+5. **Reino Oni (A Civilização Esquecida):** Cultura tribal articulada, honrada e lúcida, com marcas tribais naturais e sempre 2 chifres (linhagem vermelho-amarronzada de marcas/chifres pretos e linhagem negra de marcas vermelho-escuro/chifres cinzentos). Guardiões do Cristal do *Centauro Infernal* e portadores da **Essência Primordial** (imune à manipulação mental de Velaria). Sobreviventes escondidos sob a **Matriarca Oni** protegem o selo oculto sem que Velaria saiba.
+* *Regra de descendência:* uniões entre duas raças geram filhos pertencentes claramente a uma das duas linhagens (sem híbridos disformes).
 
 ### 2.3 Eldorath e o Primeiro Grande Rei
 O **primeiro Grande Rei** descobriu a mentira sobre os Oni e fundou **Eldorath** no centro do continente, sobre a convergência das Veias, como um selo unificador e capital neutra. Velaria sabotou a confiança entre os reinos, fazendo o selo central ruir sob ataques de monstros. A propaganda oficial espalhou que o Grande Rei foi punido pela deusa por tentar dominar o continente. Na verdade, ele **sobreviveu** e permaneceu nas ruínas segurando Velaria no limite de suas forças.
@@ -49,14 +53,14 @@ O **primeiro Grande Rei** descobriu a mentira sobre os Oni e fundou **Eldorath**
 3. **Provação do Selo (Boss Fight):** A conexão íntima libera o acesso ao selo; para dominar o poder de fato, o protagonista enfrenta e derrota em combate a **criatura Guardiã** daquele selo.
 4. **Recompensa:** Derrotado, o Guardião reconhece a força do protagonista e concede uma habilidade mágica exclusiva.
 
-### 4.2 Tabela de Reinos, Guardiões e Habilidades
-| Ordem | Reino | Soberana(s) | Guardião do Selo (Boss) | Habilidade Desbloqueada |
+### 4.2 Tabela de Reinos, Calamidades/Bosses dos Cristais e Habilidades
+| Ordem | Reino | Soberana(s) | Calamidade / Boss do Cristal | Habilidade Desbloqueada |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | **Regalia** | Rainha Humana | Cavaleiro Mágico (definido) | **Escudo Anti-Hit-Kill:** Impede morte instantânea por 4 rodadas. |
-| 2 | **Feralis** | 2 Rainhas (Felina e Canina) | Fera Primordial Gêmea *(sugestão base)* | **Golpe + Sangramento:** Causa dano X e aplica sangramento por 5 rodadas. |
-| 3 | **Sylvanel** | Rainha Elfa | Guardião Espiritual da Floresta *(sugestão base)* | **Regeneração:** Cura contínua por 3 rodadas. |
-| 4 | **Celestia** | Rainha Celestial | Serafim de Armadura Dourada *(sugestão base)* | **Buff Sagrado + Velocidade:** Dano sagrado + aumento de AGI por 4 rodadas. |
-| 5 | **Terras Oni** | Matriarca Oni | Colosso/Shogun Oni Ancestral *(sugestão base)* | **Purificação + Escudo:** Remove instantaneamente qualquer efeito negativo + buff de escudo por 4 rodadas. |
+| 1 | **Regalia** | Rainha Humana | **O Cavaleiro do Abismo** *(esboço atual no DB: Cavaleiro Mágico `#6`)* | **Escudo Anti-Hit-Kill:** Impede morte instantânea por 4 rodadas. |
+| 2 | **Feralis** | 2 Rainhas (Felina e Canina) | **A Quimera Voraz** | **Golpe + Sangramento:** Causa dano X e aplica sangramento por 5 rodadas. |
+| 3 | **Sylvanel** | Rainha Elfa | **O Cervo da Praga** | **Regeneração:** Cura contínua por 3 rodadas. |
+| 4 | **Celestia** | Rainha Celestial | **O Dragão da Ruína** | **Buff Sagrado + Velocidade:** Dano sagrado + aumento de AGI por 4 rodadas. |
+| 5 | **Terras Oni** | Matriarca Oni | **O Centauro Infernal** | **Purificação + Escudo:** Remove instantaneamente qualquer efeito negativo + buff de escudo por 4 rodadas. |
 | Clímax | **Eldorath** | Legado do 1º Grande Rei | Evento narrativo (o Rei morre ao transferir seu poder) | **Passiva — Vontade do Rei:** 1x por batalha, ao morrer, revive automaticamente com 100% de HP. |
 
 ---

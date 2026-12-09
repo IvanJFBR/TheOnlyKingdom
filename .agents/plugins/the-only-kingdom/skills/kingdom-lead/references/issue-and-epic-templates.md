@@ -5,14 +5,29 @@ Use sempre `issue_write` para criar o Épico e as Sub-issues, e `sub_issue_write
 
 ---
 
-## 1. Convenção de Waves e Bloqueios (Anti-Conflito)
+## 1. Critérios de Fatiamento de Épicos (Vertical Slicing)
 
-| Wave | Tipo de Trabalho | Dependência (`Blocked by`) | Pode rodar em paralelo? |
+**Regra de ouro:** um documento narrativo ou arco **NÃO** precisa virar um único Épico monolítico. Divida em múltiplos Épicos coesos seguindo **Vertical Slicing (INVEST)**:
+- **Fatia jogável e testável ponta a ponta:** cada Épico deve entregar uma sequência clara que o usuário consegue abrir e validar no jogo (ex.: *Prólogo Parte 1: Mundo Real & Elaria* separado de *Prólogo Parte 2: Reencarnação, Floresta & Vilarejo 1*).
+- **Tamanho saudável:** alvo de **4 a 10 sub-issues** por Épico. Se passar de ~10–12 sub-issues ou misturar cenários/domínios distintos (ex.: cidade moderna + vila medieval; exploração + dungeon/boss), divida em 2+ Épicos sequenciais.
+- **Lore futuro separado:** cânones e referências de atos futuros vão para `docs/story/` — nunca inflam Épicos imediatos.
+
+---
+
+## 1.1 Convenção de Waves Lógicas & Agendamento DAG (Até 5 Workers)
+
+> **REGRA CRÍTICA:** As **Waves** são **taxonomia organizacional**, **NUNCA uma barreira global de espera**.
+> O despacho segue um **DAG (Grafo Acíclico Dirigido) com Priority Ready Queue** (até **`MAX_CONCURRENT_AGENTS = 5`**):
+> - Se a Issue `#3` espera a `#2`, mas a `#7` não tem `Blocked by` aberto e não conflita em `File-Ownership` com os Workers ativos, **puxe a `#7` imediatamente**!
+> - **Prioridade na Ready Queue:** (1) maior impacto no **Caminho Crítico** (mais issues downstream em `Blocks`), (2) micro-issues que liberam gargalos (`System.json`, `MapInfos.json`), (3) ordem de Wave.
+> - **Desacoplamento de Gargalos:** quando um Épico tiver 2+ mapas, crie os esqueletos vazios (`create_map`) numa micro-issue rápida `[W1-MAPS-INIT]` no início do caminho crítico para liberar até **5 pinturas de `MapXXX.json` em paralelo**.
+
+| Wave (Rótulo) | Tipo de Trabalho | Dependência Cirúrgica (`Blocked by`) | Paralelismo Real (DAG) |
 | :--- | :--- | :--- | :--- |
-| **Wave 1** | Fundação: Plugins necessários, Assets/Placeholders faltantes, DB RMMZ (atores, itens, skills, inimigos, switches/variáveis) + Tilesets/Terrenos base | Nenhuma | Sim, **apenas** se arquivos forem disjuntos (agrupe edições em `System.json` numa única issue!) |
-| **Wave 2** | Mapas nativos no RMMZ (`data/MapXXX.json`: `create_map` → autotile/objetos/regiões) | Wave 1 (tilesets/assets) | Criação (`MapInfos.json`) sequencial; pintura de mapas distintos em paralelo (até 5) |
-| **Wave 3** | Cenas, NPCs, diálogos, baús, transferências no RMMZ (`data/MapXXX.json`) | Respectivo Mapa da Wave 2 + DB da Wave 1 | Sim — máximo **1 Worker por `MapXXX.json`** |
-| **Wave 4** | Integração, `validate_project`, `validate_references`, playtest headless, atualização de docs/Memory Bank | Todas as issues da Wave 3 | Sequencial (1 Worker ou revisão direta do Líder) |
+| **Wave 1** | Fundação: Plugins, Assets/CGs/Placeholders, DB RMMZ (`System.json`, atores, itens, skills, CE) e esqueletos de mapas (`[W1-MAPS-INIT]`) | Apenas quando houver dependência real (ex.: skills dependem do plugin) | Sim — até 5 em paralelo se `File-Ownership` for disjunto (agrupe `System.json` em 1 issue; `MapInfos.json` em 1 issue) |
+| **Wave 2** | Pintura nativa de mapas RMMZ (`data/MapXXX.json`: autotile, objetos, regiões) | Apenas `[W1-MAPS-INIT]` + eventual `[W1-ASSET]` daquele tileset específico | Sim — até 5 mapas distintos simultâneos (1 Worker por `MapXXX.json`) |
+| **Wave 3** | Cenas, NPCs, diálogos, CGs (`Show Picture`), baús, transferências (`data/MapXXX.json`) | Apenas o respectivo Mapa da Wave 2 + DB/CGs efetivamente usados naquela cena | Sim — pode iniciar assim que **seu** mapa + DB/CGs estiverem prontos (sem esperar outros mapas!) |
+| **Wave 4** | Integração, `validate_project`, `validate_references`, playtest headless, guia de CGs/docs | Todas as sub-issues funcionais do Épico | Sequencial (1 Worker + auditoria do Especialista) |
 
 ---
 
@@ -73,14 +88,15 @@ Toda Issue (Épico ou Sub-issue) DEVE ser criada/mantida com:
 
 ## 4. Template de Sub-issue (Com Prompt Pronto do Executor)
 
-**Título:** `[W2-MAP] Criar mapa <Nome> (MapXXX)` *(use prefixos `[W1-PLUGIN]`, `[W1-ASSET]`, `[W1-DB]`, `[W1-TILES]`, `[W2-MAP]`, `[W3-SCENE]`, `[W4-QA]`)*
+**Título:** `[W2-MAP] Pintar mapa <Nome> (MapXXX)` *(use prefixos `[W1-PLUGIN]`, `[W1-ASSET]`, `[W1-CG]`, `[W1-DB]`, `[W1-MAPS-INIT]`, `[W1-TILES]`, `[W2-MAP]`, `[W3-SCENE]`, `[W4-QA]`)*
 
 ```markdown
 ## Contexto & Hierarquia
 - **Épico:** #<epic_id>
-- **Wave:** Wave <1|2|3|4>
+- **Wave (rótulo):** Wave <1|2|3|4> *(execução orientada a DAG — não aguarda Wave inteira)*
 - **Blocked by:** <#id1, #id2 ou "Nenhum">
 - **Blocks:** <#id3, #id4 ou "Nenhum">
+- **Prioridade no Caminho Crítico:** `<Alta (gargalo/fan-out) | Média | Folha>`
 - **Modelo sugerido para o Worker:** `<flash | pro>` (nunca `flash_lite` / `low`)
 
 ## Varredura de Plugins & Assets

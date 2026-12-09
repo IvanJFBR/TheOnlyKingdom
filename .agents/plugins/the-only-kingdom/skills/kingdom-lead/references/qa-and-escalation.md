@@ -20,8 +20,9 @@
 - [ ] `validate_project` e `validate_references` passaram sem erros estruturais (0 referências quebradas).
 - [ ] Transferências conferidas nos dois sentidos (origem e destino em tiles passáveis).
 
-### Checklist — Escopo, Plugins/Assets & Higiene
-- [ ] Varredura de plugins e assets respeitada: nenhum plugin ou asset inexistente foi referenciado (se faltou algum recurso, foi aberta issue bloqueante `[W1-PLUGIN]`/`[W1-ASSET]`).
+### Checklist — Escopo, Plugins/Assets, CGs & Higiene
+- [ ] Varredura de plugins e assets respeitada: nenhum plugin ou asset inexistente foi referenciado (se faltou algum recurso, foi aberta issue bloqueante `[W1-PLUGIN]`/`[W1-ASSET]`/`[W1-CG]`).
+- [ ] **CGs / Imagens Estáticas:** arquivos em `img/pictures/` com resolução `816×624` e nomenclatura ordenada (`<ARCO>_<ORDEM>_<slug>.png`); cenas `+18` manuais ou não geráveis com placeholder limpo; `docs/guides/cg-pictures-guide.md` atualizado para troca *drop-in*.
 - [ ] **Prontidão para troca de assets:** papéis fixos usam sprites/faces `Aethelis_*` (nunca `Actor*`/`People*` direto); skills usam animações documentadas; efeitos repetidos passam por Evento Comum utilitário (`#5–#10`); issue com asset provisório tem label `placeholder`.
 - [ ] Apenas arquivos declarados no **File-Ownership** da issue foram alterados.
 - [ ] Nenhum arquivo temporário ou lixo foi deixado na raiz do repositório.

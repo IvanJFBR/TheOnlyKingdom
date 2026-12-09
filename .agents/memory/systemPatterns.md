@@ -38,6 +38,11 @@
 - **Mapas (não blindável 100%):** manter catálogo semântico nome→tileId em `docs/assets-credits.md` §3; na migração criar tilesets novos (`5+`) e remapear por script, sem sobrescrever os atuais.
 - **Rastreio:** label `placeholder` nas issues que usam asset provisório + tabela "Substituição alvo" em `docs/assets-credits.md` §4. Épico de migração só é aberto quando o usuário decidir comprar (antes: piloto com 1 pack pequeno e confirmação da licença +18).
 
+## 3.2 Padrão de CGs & Imagens Estáticas (`img/pictures/`)
+- **Pasta & Formato:** sempre `img/pictures/<PREFIXO>_<ORDEM>_<slug>.png` em **`816×624 px`** (resolução nativa do jogo — exibição em `(0,0)` sem escala), permitindo substituição *drop-in* sem editar eventos.
+- **Orquestração:** usar Picture ID `1` para fundo/CG principal (e ID `2` para sobreposição/crossfade) com transição limpa (`Fadeout`/`Show Picture`/`Fadein` ou Evento Comum utilitário).
+- **Placeholders & `+18` Manual:** cenas `[ESPAÇO RESERVADO +18]` ou não geráveis recebem PNG placeholder `816×624` limpo (tela escura/preta) + entrada no catálogo permanente `docs/guides/cg-pictures-guide.md`.
+
 ## 4. Operação Segura dos MCPs
 - **Editor RMMZ fechado:** nunca rodar escritas do MCP `rpgmaker-mz` com o editor do RPG Maker MZ aberto (evita sobrescrita). Se o usuário estiver editando um mapa no editor, aquele mapa fica travado para agentes.
 - **Economia de tokens:** usar `list_names` / `get_map(..., includeData: false)` / `get_map_region` antes de leituras completas; usar `next_free_id` / `list_allocated_ids` antes de criar switches, variáveis ou eventos comuns.
