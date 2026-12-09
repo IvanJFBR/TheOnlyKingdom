@@ -74,10 +74,10 @@
 - **Não colocar:** NPCs interativos ou lojas — mapa exclusivo de cutscenes automáticas.
 
 ### Parte B — As-Built
-- **Tileset:** `3` (`Interior`, tile `1536` `Darkness` na camada 0 — zero void) · **Construído em:** Issues `#13`, `#17`
-- **Coordenadas reais dos POIs:** Spawn inicial `(8, 6)` (`startMapId: 2`); `EV001` Controlador `(0, 0)` (Wave 3 `#27`).
-- **Desvios em relação à Parte A:** nenhum.
-- **Evidências:** `render_map` (`816×624`, fundo preto sólido uniforme), `validate_project` `ok: true`.
+- **Tileset:** `5` (`Ficção Científica Exterior`) · **Construído em:** Issues `#13`, `#18`
+- **Coordenadas reais dos POIs:** Porta da Casa `(7, 9)` · Carro na casa `(11, 12)` · Faixa de Pedestres `x 18–19, y 12–15` · Carro na empresa `(29, 12)` · Entrada da Empresa `(29, 9)` · Saída leste `(35, 12–13)`.
+- **Desvios em relação à Parte A:** adicionado parque urbano central com fonte entre a casa e a empresa para compor o enquadramento.
+- **Evidências:** `render_map` (`1728×1056`, inspecionado visualmente pelo Especialista — sem void, autotiles limpos), `check_passability` verde em todos os trajetos, `validate_project` `ok: true`.
 
 ---
 
