@@ -30,8 +30,11 @@
 - Chão 100% sólido/não-transparente (evitar "void" na camada 0). Jogador nunca caminha livremente aqui.
 - Regiões (camada 5): nenhuma obrigatória.
 
-### Parte B — As-Built *(preencher pós-QA)*
-- *(Pendente construção na Wave 2 do Épico A.)*
+### Parte B — As-Built
+- **Tileset:** `3` (`Interior`, tile `1536` `Darkness` na camada 0 — zero void) · **Construído em:** Issues `#13`, `#17`
+- **Coordenadas reais dos POIs:** Spawn inicial `(8, 6)` (`startMapId: 2`); `EV001` Controlador `(0, 0)` (Wave 3 `#27`).
+- **Desvios em relação à Parte A:** nenhum.
+- **Evidências:** `render_map` (`816×624`, fundo preto sólido uniforme), `validate_project` `ok: true`.
 
 ---
 
@@ -70,8 +73,11 @@
 - **Regiões (camada 5):** `20` = bloqueio decorativo de bordas `[inferido]`.
 - **Não colocar:** NPCs interativos ou lojas — mapa exclusivo de cutscenes automáticas.
 
-### Parte B — As-Built *(preencher pós-QA)*
-- *(Pendente construção na Wave 2 do Épico A.)*
+### Parte B — As-Built
+- **Tileset:** `3` (`Interior`, tile `1536` `Darkness` na camada 0 — zero void) · **Construído em:** Issues `#13`, `#17`
+- **Coordenadas reais dos POIs:** Spawn inicial `(8, 6)` (`startMapId: 2`); `EV001` Controlador `(0, 0)` (Wave 3 `#27`).
+- **Desvios em relação à Parte A:** nenhum.
+- **Evidências:** `render_map` (`816×624`, fundo preto sólido uniforme), `validate_project` `ok: true`.
 
 ---
 
