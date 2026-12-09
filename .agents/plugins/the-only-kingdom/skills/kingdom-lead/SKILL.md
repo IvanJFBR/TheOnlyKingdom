@@ -131,10 +131,17 @@ Consulte o checklist completo em [qa-and-escalation.md](./references/qa-and-esca
 4. **Circuit Breaker (Trava Absoluta Anti-Loop):**
    - O Worker escalonado tem **no máximo 2 tentativas** (teto absoluto: **5 ciclos** por issue).
    - Se ainda falhar: **PARE imediatamente**. Comente o diagnóstico completo na Issue no GitHub, aplique/sinalize `needs-human`, salve o estado em `.agents/memory/activeContext.md` e peça decisão ao usuário.
-5. **Fechamento da Issue, Git Automático & Relatório Final:**
-   - Somente após **sua aprovação de QA**, comente o resumo da entrega + evidências na Issue, feche-a no GitHub, mova-a para `Done` no Project `#1`, atualize `.agents/memory/` (autoridade exclusiva sua) e faça **`git add`, `git commit` (referenciando `#<issue>`) e `git push` automaticamente** — **não** pare para pedir autorização de commit ou push.
+5. **Fechamento da Issue, Branch & PR por Issue (Git Automático) & Relatório Final:**
+   - **Autoridade Exclusiva de Git no Especialista:** Workers **NUNCA** executam `git checkout`, `git commit`, `git push` ou operações de branch (para não colidir com outros Workers paralelos no workspace).
+   - **Regra Obrigatória de Versionamento (1 Branch + 1 PR por Issue):** somente após **sua aprovação de QA**, para cada issue `#<N>` aprovada:
+     1. Crie uma branch dedicada a partir da `main` atualizada: `issue/<N>-<slug-curto>` (ex.: `issue/29-som-carro-map003`).
+     2. Faça `git add` **exclusivamente** dos arquivos do `File-Ownership` da issue `#<N>`, `git commit` referenciando `#<N>` e `git push -u origin issue/<N>-<slug-curto>`.
+     3. Abra um **Pull Request** no GitHub (`gh pr create --base main --head issue/<N>-<slug-curto>`) vinculando `Closes #<N>` e registrando o resumo do QA.
+     4. Execute o merge do PR na `main` preservando rastreabilidade (`gh pr merge --merge --delete-branch`), volte à `main` (`git checkout main && git pull --ff-only`), confirme a issue fechada e movida para `Done` no Project `#1` e atualize `.agents/memory/`.
+     - *Nota de segurança em paralelo:* se outros Workers ainda estiverem editando arquivos no workspace, faça o merge remoto via `gh pr merge` e sincronize a `main` local apenas quando o working tree não conflitar (ou use `git worktree` temporário quando precisar isolar o checkout).
+     - **Não** pare para pedir autorização de branch/PR/merge após QA aprovado (já pré-autorizado na Seção 3.5).
    - Ao finalizar entregas/waves/épicos, responda ao usuário com:
-     1. **Relatório sucinto e objetivo** (sem floreio, organizado em tópicos curtos/tabela: o que foi feito, IDs/commits e status no GitHub).
+     1. **Relatório sucinto e objetivo** (sem floreio, organizado em tópicos curtos/tabela: o que foi feito, IDs/PRs/commits e status no GitHub).
      2. **Casos de Teste Manuais (Playtest Checklist)** objetivos (passo curto → resultado esperado) para o usuário executar o jogo e validar tudo (formato em `references/qa-and-escalation.md` Seção 4).
 
 ---
