@@ -30,6 +30,7 @@
 | `Aethelis_Sovereigns.png` | `576×384` / `576×288` | Gotcha Gotcha Games (composto via RMMZ Generator + chifres/asas em pixel art) | RPG Maker MZ Character Generator | RPG Maker MZ EULA | sim |
 | `Aethelis_Cultists.png` | `576×384` / `576×288` | Gotcha Gotcha Games (composto via RMMZ Generator) | RPG Maker MZ Character Generator | RPG Maker MZ EULA | sim |
 | `Aethelis_Prologo_Moderno.png` | `576×384` / `576×288` | Gotcha Gotcha Games (recortado/derivado de `SF_Actor1.png`, slot `4`) | RPG Maker MZ RTP | RPG Maker MZ EULA | sim |
+| `Aethelis_Prologo_Vila.png` | `576×384` / `576×288` | Gotcha Gotcha Games (composto de `People1.png`, `People2.png`, `People4.png`) | RPG Maker MZ RTP | RPG Maker MZ EULA | sim |
 
 ### 2.3 Battlers (`img/enemies/*`, `img/sv_enemies/*`)
 | Arquivo | Dimensões (`enemies` / `sv_enemies`) | Autor | Fonte / URL | Licença | Placeholder | Uso |
@@ -68,6 +69,14 @@
 | **Protagonista** | `Actor1` (intacto p/ `#4`) / alt: `People_ex1` | `0` / `2` | `Actor1` / `People_ex1` | `0` / `2` | — | `Actor1.png` preservado intacto |
 | **Protagonista (Mundo Real — Cenas 2, 5 e 7a)** | `Aethelis_Prologo_Moderno` | `0` | `Aethelis_Prologo_Moderno` | `0` | — | Homem adulto moderno em terno azul-marinho e gravata (wrapper slot `0`, derivado de `SF_Actor1` idx `4`) |
 | **Carro Urbano Moderno (Prólogo `Map003`)** | `SF_Vehicle` | `0` | — | — | — | Carro urbano compacto amarelo (`SF_Vehicle.png`, índice `0` dentre `0..7`, 4 direções) |
+| **Pai (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `0` | `Aethelis_Prologo_Vila` | `0` | — | Homem adulto/lenhador rústico (`People1` idx `4`) |
+| **Mãe (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `1` | `Aethelis_Prologo_Vila` | `1` | — | Mulher adulta camponesa (`People1` idx `5`) |
+| **Irmã (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `2` | `Aethelis_Prologo_Vila` | `2` | — | Jovem camponesa (`People1` idx `3`) |
+| **Padre (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `3` | `Aethelis_Prologo_Vila` | `3` | — | Sacerdote/clérigo (`People2` idx `0`) |
+| **Aldeão 1 — Ancião (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `4` | `Aethelis_Prologo_Vila` | `4` | — | Ancião da vila para funeral e praça (`People1` idx `6`) |
+| **Aldeã 2 — Anciã (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `5` | `Aethelis_Prologo_Vila` | `5` | — | Senhora idosa da vila para funeral e praça (`People1` idx `7`) |
+| **Aldeão 3 — Homem da Vila (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `6` | `Aethelis_Prologo_Vila` | `6` | — | Homem adulto medieval para funeral e praça (`People4` idx `6`) |
+| **Aldeã 4 — Mulher da Vila (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `7` | `Aethelis_Prologo_Vila` | `7` | — | Mulher adulta de lenço para funeral e praça (`People4` idx `5`) |
 | **Aldeões / NPCs Vila 1 & 2** | `People1`, `People2`, `People4`, `People_ex1` | `0–7` (`0–3` em `People_ex1`) | mesmos | `0–7` (`0–3` em `People_ex1`) | — | Chefe da vila: `People1` idx `6` ou `People2` idx `0` |
 | **Guardas de Regalia** | `Soldiers` / `People3` | `0, 1` / `7` | `Soldiers` / `People3` | **`0, 2`** / `7` | `Soldier_male`, `Soldier_female`, `Gatekeeper` | **Atenção:** `faces/Soldiers.png` usa 2 slots por personagem (`char 0 -> face 0`, `char 1 -> face 2`, `char 2 -> face 4`) |
 | **Cultistas do Arauto** | `Aethelis_Cultists` / `Evil` / `Soldiers` | `0–3` / `7` / `2` | `Aethelis_Cultists` / `Evil` / `Soldiers` | `0–3` / `7` / **`4`** | `Scholar`, `Sorcerer`, `Witch` | 4 variantes encapuzadas (roxo, carmesim, obsidiana, executor) + `Evil` idx `7` |
@@ -91,6 +100,7 @@
 | `Aethelis_Outside_D` + `Outside_*` (Tileset 2 — Exterior Ato I) | placeholder | Winlu Exterior/Village | Novo tileset `5+` + remapeamento por mapa (catálogo §3.3) |
 | `Aethelis_Protagonist` (characters / faces / sv_actors) | placeholder (cópia de `Actor1`) | Sprite do protagonista definitivo | Substituir os 3 PNGs mantendo nome e layout |
 | `Aethelis_Prologo_Moderno` (characters / faces) | placeholder (derivado de `SF_Actor1` idx `4`) | Sprite e face modernos definitivos do protagonista | Substituir os 2 PNGs mantendo nome, dimensões (`576×384` / `576×288`) e slot `0` |
+| `Aethelis_Prologo_Vila` (characters / faces) | placeholder (composto de `People1`, `People2`, `People4`) | Sprites e faces definitivos da família, padre e aldeões da Vila 1 | Substituir os 2 PNGs mantendo nome, dimensões (`576×384` / `576×288`) e índices `0..7` (§3.4) |
 | `Aethelis_Sovereigns`, `Aethelis_Cultists` | placeholder | Sprites/faces definitivos | Substituir PNG mantendo nome e layout (índices §3.4) |
 | `Soldiers`, `People_ex1` (DLC) | placeholder | Sprites definitivos | Migrar para wrapper `Aethelis_*` ao virar papel fixo em Épico futuro |
 | Battlers (`CavaleiroMagico`, `Soldier_*`, `Scholar`) | placeholder | Battlers definitivos | Substituir PNG mantendo nome |
