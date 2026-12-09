@@ -6,12 +6,12 @@
 ## Épicos Ativos
 | Épico (GitHub) | Nome / Arco | Status | Wave Atual | Especificação | Observações |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `#9` | Sustentação — Correções e Ajustes Pós-Épico | Contínuo (`In Progress`) | Sob demanda | Issue `#9` | Recebe sub-issues `[FIX]`/`[AJUSTE]` pós-épico |
-| `#11` | Prólogo Parte 1 — Mundo Real & Chamado de Elaria (Cenas 0–8) | Aguardando Playtest (`In Progress`) | Wave 4 concluída | `docs/story/prologo/` | 9/9 sub-issues fechadas (`#13–#20`, `#27`); fechar após retorno manual |
-| `#12` | Prólogo Parte 2 — Reencarnação, Floresta & Vilarejo 1 (Cenas 9–10) | Aguardando Playtest (`In Progress`) | Wave 4 concluída | `docs/story/prologo/` | 7/7 sub-issues fechadas (`#21–#26`, `#28`); fechar após retorno manual |
+| `#9` | Sustentação — Correções e Ajustes Pós-Épico | Contínuo (`In Progress`) | Sob demanda | Issue `#9` | `#29` som característico de carro no `Map003` (`Todo`) |
+| `#11` | Prólogo Parte 1 — Mundo Real & Chamado de Elaria (Cenas 0–8) | Aguardando `#30` (`In Progress`) | Polimento CG | `docs/story/prologo/` | 9/9 funcionais aprovadas no playtest; `#30` bloqueada por cota `image-generator` (reset ~3h49m) |
 
 ## Épicos Concluídos (Resumo Compacto)
-- **`#1` Fundação — The Only Kingdom: Aethelis** (2026-12-05, `#2`–`#8`, aprovado nos testes manuais): 11 plugins ativos, acervo base + wrapper `Aethelis_Protagonist`, DB base + 6 Selos + Boss `#6` Cavaleiro Mágico, Overworld `Map001` (`120×90`, Blueprint em `docs/story/fundacao-aethelis/regions.md`), QA e playtest aprovados.
+- **`#1` Fundação — The Only Kingdom: Aethelis** (2026-12-05, `#2`–`#8`): 11 plugins, acervo base + `Aethelis_Protagonist`, DB/Selos + Boss `#6`, Overworld `Map001` (`120×90`).
+- **`#12` Prólogo Parte 2 — Reencarnação, Floresta & Vilarejo 1** (2026-12-09, `#21`–`#26`, `#28`, aprovado no playtest manual): `Map004` Floresta (Cena 9), `Map005` Vilarejo 1 mediano provisório (Cena 10 Funeral + `[INÍCIO DA JOGABILIDADE]` + Quest Log), wrapper `Aethelis_Prologo_Vila` e conexões bidirecionais `Map005 ↔ Map004` e `Map005 ↔ Map001`.
 
 ## Mapa de Alocação Rápida (Anti-Colisão)
 - **Mapas:** `Map001` Overworld (120×90, ts 1) · `Map002` Palco CG (17×13, ts 3, Start `(8,6)`) · `Map003` Mundo Real (36×22, ts 5) · `Map004` Floresta de Regalia (28×22, ts 2) · `Map005` Vilarejo 1 (40×32, ts 2). Ato I a partir de `Map006`.
