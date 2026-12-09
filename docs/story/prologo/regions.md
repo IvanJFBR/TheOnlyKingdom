@@ -109,8 +109,11 @@
 - Regiões (camada 5): `10` = clareira dos lenhadores; `20` = borda fechada de mata.
 - **Não colocar:** inimigos aleatórios ainda (combate entra no Ato I após o documento do Vilarejo 1).
 
-### Parte B — As-Built *(preencher pós-QA)*
-- *(Pendente construção na Wave 2 do Épico B.)*
+### Parte B — As-Built
+- **Tileset:** `2` (`Exterior` + `Aethelis_Outside_D`) · **Construído em:** Issues `#21`, `#28`
+- **Coordenadas reais dos POIs:** Encosta rochosa norte `y 0–5` com árvore morta `(15, 2–3)` e pedras na base `(13–17, 6–7)` · Clareira dos Lenhadores `(13–15, 10)` livres com tocos/lenha ao redor · Saída Sul `(13–14, 21)`.
+- **Desvios em relação à Parte A:** nenhum (evitados tiles `544–545` de `Aethelis_Outside_D` por artefato na folha; usadas árvores padrão + cipreste `546/554`).
+- **Evidências:** `render_map` (`1344×1056`, inspecionado visualmente pelo Especialista — encosta, clareira e mata limpas), `check_passability` verde em toda a rota, `validate_project` `ok: true`.
 
 ---
 
