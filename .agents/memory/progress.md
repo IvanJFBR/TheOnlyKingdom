@@ -8,11 +8,11 @@
 - [x] Cânone consolidado (`docs/story/aethelis-base.md`, `era-antiga-canon.md`, `visual-bible.md`, `lore-index.md`).
 - [x] **Épico `#1` — Fundação (`#1`–`#8`, concluído 2026-12-05):** 11 plugins, acervo base, DB/Selos, Overworld `Map001` (`120×90`) e QA/playtest aprovados.
 - [x] **Issue `#10` — Pesquisa de Asset Packs Pagos `+18` (2026-12-09):** `docs/guides/asset-packs-research.md` + PDF A5 mobile (`5` págs., `34/34` links HTTP 200; radar: **Winlu** e **Kokoro Reflections**).
-- [x] **Épico `#12` — Prólogo Parte 2 (`#21–#26`, `#28`, concluído 2026-12-09):** `Map004` Floresta (Cena 9), `Map005` Vilarejo 1 provisório (Cena 10 Funeral + `[INÍCIO DA JOGABILIDADE]` + Quest Log + conexão bidirecional `Map005 ↔ Map004` e `Map005 ↔ Map001`), aprovado nos testes manuais.
+- [x] **Épico `#11` — Prólogo Parte 1 (`#13–#20`, `#27`, concluído 2026-12-09):** DB/CEs `#6–#8`, 11 CGs anime VN + placeholder Cena 6A (`816×624`), `Map002` (Cenas 0–8 + Name Input) e `Map003` (Cenas 2/5/7a), aprovado nos testes manuais.
+- [x] **Épico `#12` — Prólogo Parte 2 (`#21–#26`, `#28`, concluído 2026-12-09):** `Map004` Floresta (Cena 9), `Map005` Vilarejo 1 provisório (Cena 10 Funeral + `[INÍCIO DA JOGABILIDADE]` + Quest Log + conexões bidirecionais `Map005 ↔ Map004` e `Map005 ↔ Map001`), aprovado nos testes manuais.
 
-## Em Andamento / Backlog Macro
-- [ ] **Épico `#11` — Prólogo Parte 1:** gameplay/diálogos aprovados; resta apenas `#30` (polimento de 3 CGs, bloqueada por cota `HTTP 429` ~3h49m) — decidir se move `#30` p/ Sustentação `#9` e fecha `#11`.
-- [ ] **Épico `#9` — Sustentação:** `#29` som característico de carro no `Map003` (`Todo`).
+## Backlog Macro
+- [ ] **Épico `#9` — Sustentação:** executar `#29` (som de carro `Map003`) e `#30` (polimento de 3 CGs: `PRO_01`, `PRO_06B`, `PRO_10` após reset de cota).
 - [ ] Receber descrição definitiva do **Vilarejo 1 + Ato I (Regalia)** (`Vilarejo 1 → Rio → Vilarejo 2 → Capital`).
 - [ ] Atos II–V (Feralis, Sylvanel, Celestia, Eldorath, Terras Oni, Clímax e Epílogo).
 - [ ] Migração visual futura (Winlu ou Kokoro Reflections — no radar, somente quando o usuário decidir comprar).
