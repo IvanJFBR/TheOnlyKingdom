@@ -150,5 +150,14 @@
 - **Regiões (camada 5):** `11` = Cemitério/Igreja; `12` = Praça Central; `20` = bordas bloqueadas.
 - **Não colocar:** lojas funcionais, quests complexas ou interiores detalhados ainda (chegam no próximo documento do Ato I).
 
-### Parte B — As-Built *(preencher pós-QA)*
-- *(Pendente construção na Wave 2 do Épico B.)*
+### Parte B — As-Built
+- **Tileset:** `2` (`Exterior` + `Aethelis_Outside_D`) · **Construído em:** Issues `#21`, `#23`
+- **Coordenadas reais dos POIs:**
+  - Saída Norte (`Map004`): `(18–19, 0)` · Saída Sul (`Map001`): `(19–20, 31)`
+  - Estalagem (Inn): porta `(7, 10)`, frente `(7, 11)` · Igreja: porta `(27, 8)`, frente `(27, 9)`
+  - Cemitério: portão `(33–34, 11)`, lápide do pai `(34, 6)`, posições Cena 10 livres em `(34, 5)`, `(33–35, 8)` e `(32–36, 9–10)`
+  - Praça Central: poço `(19, 15)`, mural `(17, 13)`, centro `(19, 16)`
+  - Casa da Família de Klegor: porta `(7, 22)`, frente `(7, 23)`
+  - Casas Aldeões: Casa A porta `(28, 20)` / frente `(28, 21)` · Casa B porta `(34, 20)` / frente `(34, 21)` · Casa C porta `(30, 27)` / frente `(30, 28)` + horta cercada `x 34–37, y 23–27`
+- **Desvios em relação à Parte A:** usados troncos (`164`) como assentos externos (tileset `Exterior` não possui banco dedicado); evitado `545` de `Aethelis_Outside_D` por artefato.
+- **Evidências:** `render_map` (`1920×1536`, inspecionado visualmente pelo Especialista — vila limpa, simétrica e acolhedora), `check_passability` verde em todos os setores, `validate_project` `ok: true`.
