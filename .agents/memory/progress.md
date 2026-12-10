@@ -4,15 +4,16 @@
 
 ## Concluído
 - [x] Pipeline de mapas migrado para **RPG Maker MZ nativo** (`VisuMZ_5_TiledMZ: false`; Tiled arquivado em `archive/tiled-pipeline/`).
-- [x] Governança completa (`kingdom-lead` v2: Vertical Slicing, DAG Ready Queue até 5 Workers, delegação estrita incl. pesquisas, QA crítico + inspeção visual obrigatória de mapas/PDFs, padrão CG `816×624` drop-in, GitHub Project `#1`).
+- [x] Governança completa (`kingdom-lead` v2: Vertical Slicing, DAG Ready Queue até 5 Workers, delegação estrita, QA crítico + inspeção visual obrigatória, 1 Branch + 1 PR por Issue, padrão CG `816×624` drop-in, GitHub Project `#1`).
 - [x] Cânone consolidado (`docs/story/aethelis-base.md`, `era-antiga-canon.md`, `visual-bible.md`, `lore-index.md`).
 - [x] **Épico `#1` — Fundação (`#1`–`#8`, concluído 2026-12-05):** 11 plugins, acervo base, DB/Selos, Overworld `Map001` (`120×90`) e QA/playtest aprovados.
 - [x] **Issue `#10` — Pesquisa de Asset Packs Pagos `+18` (2026-12-09):** `docs/guides/asset-packs-research.md` + PDF A5 mobile (`5` págs., `34/34` links HTTP 200; radar: **Winlu** e **Kokoro Reflections**).
-- [x] **Épico `#11` — Prólogo Parte 1 (`#13–#20`, `#27`, concluído 2026-12-09):** DB/CEs `#6–#8`, 11 CGs anime VN + placeholder Cena 6A (`816×624`), `Map002` (Cenas 0–8 + Name Input) e `Map003` (Cenas 2/5/7a), aprovado nos testes manuais.
+- [x] **Épico `#11` — Prólogo Parte 1 (`#13–#20`, `#27`, concluído 2026-12-09):** DB/CEs `#6–#8`, 12 CGs (`816×624`), `Map002` (Cenas 0–8 + Name Input) e Mundo Real (`Map003`), aprovado nos testes manuais.
 - [x] **Épico `#12` — Prólogo Parte 2 (`#21–#26`, `#28`, concluído 2026-12-09):** `Map004` Floresta (Cena 9), `Map005` Vilarejo 1 provisório (Cena 10 Funeral + `[INÍCIO DA JOGABILIDADE]` + Quest Log + conexões bidirecionais `Map005 ↔ Map004` e `Map005 ↔ Map001`), aprovado nos testes manuais.
+- [x] **Sustentação Prólogo (`#29`, `#30`, `#32` em `#9`, 2026-12-10, PRs `#33`–`#35`):** refinamento das 3 CGs (`PRO_01`, `PRO_06B`, `PRO_10`), SE automotivo CC0 `Aethelis_CarEngine.ogg` e separação de Casa (`Map003`) e Distrito Corporativo (`Map006`) nas cutscenes de carro.
 
 ## Backlog Macro
-- [ ] **Épico `#9` — Sustentação:** executar `#29` (som de carro `Map003`) e `#30` (polimento de 3 CGs: `PRO_01`, `PRO_06B`, `PRO_10` após reset de cota).
-- [ ] Receber descrição definitiva do **Vilarejo 1 + Ato I (Regalia)** (`Vilarejo 1 → Rio → Vilarejo 2 → Capital`).
+- [ ] **Épico `#9` — Sustentação:** contínuo sob demanda (0 sub-issues abertas no momento).
+- [ ] Receber descrição definitiva do **Vilarejo 1 + Ato I (Regalia)** (`Vilarejo 1 → Rio → Vilarejo 2 → Capital`, mapas a partir de `Map007`).
 - [ ] Atos II–V (Feralis, Sylvanel, Celestia, Eldorath, Terras Oni, Clímax e Epílogo).
 - [ ] Migração visual futura (Winlu ou Kokoro Reflections — no radar, somente quando o usuário decidir comprar).

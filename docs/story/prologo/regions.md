@@ -38,46 +38,60 @@
 
 ---
 
-## Mapa 2: Mundo Real — Avenida e Empresa (`Map003`)
+## Mapa 2: Mundo Real — Bairro Residencial (`Map003`)
 
 ### Parte A — Blueprint Agnóstico (fonte para recriar)
-- **Propósito narrativo:** Palco das 3 cutscenes automáticas do Mundo Real: **Cena 2** (manhã cinzenta — protagonista sai da casa, entra no carro e dirige até o prédio da empresa), **Cena 5** (entardecer alaranjado — retorna de carro, estaciona e entra na casa com flores/chocolates) e **Cena 7a** (fim de tarde/noite — sai da casa abalado, entra no carro e arranca para fora da borda do mapa).
-- **Fonte no texto:** Cenas 2, 5 e 7 (`[CENA RPG MAKER - AUTOMÁTICA]`). · **Itens inferidos:** layout urbano completo, calçadas, faixa de pedestres, postes, jardins e fachada do prédio corporativo `[inferido]`.
-- **Dimensões:** `36×22` tiles · **Tipo:** exterior urbano moderno.
+- **Propósito narrativo:** Bairro residencial do protagonista, palco de saída/chegada das 3 cutscenes automáticas do Mundo Real: **Cena 2 (saída)** (manhã cinzenta — protagonista sai da casa, entra no carro e dirige saindo pela borda leste rumo ao `Map006`), **Cena 5 (chegada)** (entardecer alaranjado — carro entra pela borda leste vindo do `Map006`, estaciona em frente à casa e o protagonista entra com flores/chocolates) e **Cena 7a** (noite — sai abalado, entra no carro e arranca para fora da borda leste).
+- **Fonte no texto:** Cenas 2, 5 e 7 (`[CENA RPG MAKER - AUTOMÁTICA]`) + ajuste pós-playtest `#32` (separação Casa vs. Empresa em mapas distintos). · **Itens inferidos:** layout residencial completo, parque central, casa vizinha, calçadas, faixa de pedestres e postes `[inferido]`.
+- **Dimensões:** `36×22` tiles · **Tipo:** exterior urbano residencial moderno.
 - **Clima / atmosfera / iluminação / BGM:**
-  - Cena 2: manhã cinzenta/fria (`Tint` levemente frio `(-18, -12, 0, 25)`), `BGS City` suave.
-  - Cena 5: entardecer/pôr do sol (`Tint` alaranjado `(42, -12, -42, 0)`), melancólico.
-  - Cena 7a: anoitecer sombrio (`Tint` azul-escuro `(-55, -55, -20, 45)`), tenso.
+  - Cena 2: manhã cinzenta/fria (`Tint (-18, -12, 0, 25)`), `BGS City (35)`.
+  - Cena 5: entardecer/pôr do sol (`Tint (42, -12, -42, 0)`), `BGS City (30)`.
+  - Cena 7a: anoitecer sombrio (`Tint (-55, -55, -20, 45)`), `BGS Night (40)`.
 
-#### Zonas (coordenadas aproximadas em tiles)
+#### Zonas (coordenadas em tiles)
 | Zona | Área `(x1–x2, y1–y2)` | Terreno / vegetação | Elementos marcantes |
 | :--- | :---: | :--- | :--- |
-| Bairro Residencial (Casa) | `(2–12, 3–10)` | Gramado urbano + muro/cerca baixa `[inferido]` | **Casa do Protagonista** (`x 4–10, y 4–9`) com porta de entrada em `(7, 9)` e pequeno caminho até a calçada |
-| Calçada Norte | `(0–35, 10–11)` | Calçada de concreto com postes e árvores ornamentais `[inferido]` | Vaga de estacionamento da casa em `(11, 11)`; entrada da empresa em `(29, 10)` |
-| Avenida Principal (2 faixas) | `(0–35, 12–15)` | Asfalto escuro com faixa central tracejada `[inferido]` | Faixa de pedestres em `x 18–19`; tráfego livre para o trajeto horizontal do carro entre `x 11` e `x 29` (e saída em `x 35` na Cena 7a) |
-| Calçada Sul & Parque/Fundo | `(0–35, 16–21)` | Calçada sul + canteiro verde, árvores e fachadas secundárias `[inferido]` | Borda visual limpa para enquadramento cinematográfico |
-| Distrito Corporativo (Empresa) | `(24–34, 2–10)` | Praça cimentada corporativa `[inferido]` | **Prédio da Empresa** moderno/alto em vidro e concreto (`x 25–33, y 2–9`), entrada envidraçada em `(29, 9)` |
+| Casa do Protagonista (Oeste) | `(2–12, 3–10)` | Gramado urbano + cerca baixa `[inferido]` | **Casa do Protagonista** (`x 4–10, y 4–9`), porta em `(7, 9)`, caminho até a calçada `(7, 11)` |
+| Parque Central | `(14–23, 4–9)` | Piso pavimentado com fonte central e jardins `[inferido]` | Fonte `(18–19, 4–5)`, bancos, floreiras e faixa de pedestres `x 18–19` |
+| Casa Residencial Vizinha (Leste) | `(24–34, 3–10)` | Gramado cercado + jardim lateral `[inferido]` | **Casa Vizinha** (`x 26–32, y 4–9`), porta `(29, 9)`, caixa de correio e telhado residencial sul |
+| Avenida Principal (2 faixas) | `(0–35, 12–15)` | Asfalto escuro com faixa central tracejada `[inferido]` | Tráfego 100% livre de `x 0` até `x 35` para entrada/saída pela borda leste |
+| Calçada Sul & Fundos | `(0–35, 16–21)` | Calçada sul, bancos, canteiros e fachadas residenciais `[inferido]` | Enquadramento residencial contínuo |
 
 #### Pontos de Interesse & Conexões
 | Ponto | Coordenada | Descrição semântica | Função / Destino |
 | :--- | :---: | :--- | :--- |
 | Porta da Casa | `(7, 9)` | Entrada residencial | Saída na Cena 2 e 7a; entrada na Cena 5 |
-| Ponto do Carro (Casa) | `(11, 12)` | Faixa superior da avenida em frente à casa | Onde o carro aguarda estacionado e onde o protagonista embarca/desembarca |
-| Ponto do Carro (Empresa) | `(29, 12)` | Faixa em frente ao prédio corporativo | Desembarque na Cena 2 / retorno na Cena 5 |
-| Entrada da Empresa | `(29, 9)` | Portas automáticas corporativas | Destino da Cena 2 → transfere para `Map002` (Cena 3) |
-| Saída Leste da Avenida | `(35, 13)` | Extremidade leste da pista | Fuga do carro na Cena 7a → transfere para `Map002` (Cena 7b) |
-
-#### Passabilidade & Regras
-- **Caminho obrigatório 1 (a pé):** `(7, 9) → (7, 11) → (11, 11) → (11, 12)` e `(29, 12) → (29, 10) → (29, 9)` 100% passáveis.
-- **Caminho obrigatório 2 (carro):** pista horizontal completa `y = 12..14` de `x = 1` até `x = 35` 100% desobstruída (sem postes ou colisões sobre o asfalto).
-- **Regiões (camada 5):** `20` = bloqueio decorativo de bordas `[inferido]`.
-- **Não colocar:** NPCs interativos ou lojas — mapa exclusivo de cutscenes automáticas.
+| Ponto do Carro (Casa) | `(11, 12)` | Faixa superior da avenida em frente à casa | Embarque (Cena 2/7a) e desembarque (Cena 5) |
+| Borda Leste da Avenida | `(35, 12)` | Saída/entrada leste do bairro | Cena 2 → transfere `Map006 (0, 12)`; Cena 5 ← chega de `Map006`; Cena 7a → fuga `Map002` |
 
 ### Parte B — As-Built
-- **Tileset:** `5` (`Ficção Científica Exterior`) · **Construído em:** Issues `#13`, `#18`
-- **Coordenadas reais dos POIs:** Porta da Casa `(7, 9)` · Carro na casa `(11, 12)` · Faixa de Pedestres `x 18–19, y 12–15` · Carro na empresa `(29, 12)` · Entrada da Empresa `(29, 9)` · Saída leste `(35, 12–13)`.
-- **Desvios em relação à Parte A:** adicionado parque urbano central com fonte entre a casa e a empresa para compor o enquadramento.
-- **Evidências:** `render_map` (`1728×1056`, inspecionado visualmente pelo Especialista — sem void, autotiles limpos), `check_passability` verde em todos os trajetos, `validate_project` `ok: true`.
+- **Tileset:** `5` (`Ficção Científica Exterior`) · **Construído/Atualizado em:** Issues `#13`, `#18`, `#29`, `#32`
+- **Coordenadas reais dos POIs:** Porta da Casa `(7, 9)` · Carro na casa `(11, 12)` · Faixa de Pedestres `x 18–19, y 12–15` · Casa Vizinha `x 26–32, y 4–9` · Borda leste `(35, 12)`.
+- **Áudio:** `SE: Aethelis_CarEngine` (CC0) nas Cenas 2, 5 e 7a (`#29`).
+- **Evidências:** `render_map` (`1728×1056`, inspecionado visualmente — zero void, prédio corporativo removido), `check_passability`, `validate_project` e `run_playtest` 100% verdes.
+
+---
+
+## Mapa 2B: Mundo Real — Distrito Corporativo (`Map006`)
+
+### Parte A — Blueprint Agnóstico (fonte para recriar)
+- **Propósito narrativo:** Centro comercial/corporativo separado do bairro residencial (`#32`), justificando o deslocamento de carro nas Cenas 2 e 5: na **Cena 2 (chegada)** o carro entra pela borda oeste, estaciona diante do prédio da empresa e o protagonista entra; na **Cena 5 (saída)** o carro parte da frente da empresa ao entardecer saindo pela borda oeste rumo ao `Map003`.
+- **Fonte no texto:** Cenas 2 e 5 (`[CENA RPG MAKER - AUTOMÁTICA]`) + ajuste `#32`. · **Itens inferidos:** layout do distrito corporativo, torres vizinhas e praças `[inferido]`.
+- **Dimensões:** `36×22` tiles · **Tipo:** exterior urbano corporativo moderno.
+
+#### Zonas & POIs
+| Zona / Ponto | Coordenadas | Descrição semântica | Função / Destino |
+| :--- | :---: | :--- | :--- |
+| Prédio Principal da Empresa | `x 17–25, y 2–9` (porta `(21, 9)`) | Prédio moderno branco e vidro azul | Destino da Cena 2 → `Map002 (8, 6)` (`VAR #11 = 2`) |
+| Ponto do Carro (Empresa) | `(21, 12)` | Faixa em frente à empresa | Desembarque Cena 2 / partida Cena 5 (`Map002` transfere para cá) |
+| Borda Oeste da Avenida | `(0, 12)` | Entrada/saída oeste do distrito | Cena 2 ← chega de `Map003`; Cena 5 → transfere `Map003 (35, 12)` |
+| Torres Secundárias & Praças | Oeste `x 2–16`, Leste `x 26–34`, Sul `y 16–21` | Torres de vidro/pedra, fonte globo, máquina de vendas, faixa `x 14–15` | Ambientação comercial distinta do bairro residencial |
+
+### Parte B — As-Built
+- **Tileset:** `5` (`Ficção Científica Exterior`) · **Construído em:** Issue `#32` (PR `#35`)
+- **Eventos:** `EV001 CTRL_DISTRITO_CORPORATIVO` (`Autorun`: Pág. 1 `VAR #11 == 1`, Pág. 2 `VAR #11 == 3`, Pág. 3 saída `>= 4`) + `EV002 CARRO_PROTAGONISTA` (`SF_Vehicle[0]`), usando `SE: Aethelis_CarEngine`.
+- **Evidências:** `render_map` (`1728×1056`, inspecionado visualmente — zero void), `check_passability` (porta `(21,9)` e avenida `x 0–35` 100% passáveis), `validate_project` e `run_playtest` 100% verdes.
 
 ---
 

@@ -41,14 +41,13 @@
 ---
 
 ### Cena 2: Caminho para o Escritório `[CENA RPG MAKER - AUTOMÁTICA]`
-- **Mapa:** `Map003` (`Mundo Real — Avenida e Empresa`) | **Trigger:** `EV001` Página 1 (`Autorun`, condição `VAR #11 == 1`)
-- **Clima/Iluminação:** Manhã cinzenta (`Tint Screen (-18, -12, 0, 25)` instantâneo antes do `Fadein`).
-- **Participantes:** Jogador temporariamente com gráfico `Aethelis_Prologo_Moderno[0]` (terno) + `EV002` Carro estacionado em `(11, 12)`.
+- **Mapas:** `Map003` (`Mundo Real — Bairro Residencial`) → `Map006` (`Mundo Real — Distrito Corporativo`) | **Trigger:** `EV001` Página 1 (`Autorun`, condição `VAR #11 == 1`)
+- **Clima/Iluminação:** Manhã cinzenta (`Tint Screen (-18, -12, 0, 25)` instantâneo antes do `Fadein`), `BGS City (35)`.
+- **Participantes:** Jogador com gráfico `Aethelis_Prologo_Moderno[0]` (terno) + `EV002` Carro (`SF_Vehicle[0]`).
 - **Fluxo:**
-  1. `Change Actor Images` (ou `Set Movement Route` / gráfico moderno do protagonista em terno), `Change Transparency: OFF`, `Fadein Screen`.
-  2. `Play SE: Door1`. Protagonista caminha da porta `(7, 9)` → calçada `(7, 11)` → até o carro `(11, 11)` → entra no carro (protagonista fica transparente, `EV002` carro liga motor `SE: Machine` baixo e dirige pela avenida de `(11, 12)` até `(29, 12)` enquanto a câmera acompanha via jogador `Through ON` sincronizado).
-  3. Em `(29, 12)`, protagonista sai do carro (`Transparency OFF`), caminha até a entrada do prédio `(29, 9)`, `Play SE: Door5` (porta automática) e entra.
-  4. **Transição:** `Fadeout Screen` → `Change Transparency: ON` → `VAR #11 = 2` → `Transfer Player` para `Map002 (8, 6)`.
+  1. **`Map003` (Saída de casa):** `Play SE: Door1`. Protagonista caminha da porta `(7, 9)` → calçada `(7, 11)` → entra no carro em `(11, 12)` (`Transparency ON`) → `Play SE: Aethelis_CarEngine` → carro + câmera dirigem até a borda leste `(35, 12)` → `Fadeout Screen` → `Transfer Player` para `Map006 (0, 12)` (mantendo `VAR #11 == 1`).
+  2. **`Map006` (Chegada à empresa):** `Fadein Screen` → `Play SE: Aethelis_CarEngine` → carro entra pela borda oeste `(0, 12)` e estaciona em frente ao prédio da empresa `(21, 12)` → protagonista sai do carro (`Transparency OFF`), caminha até a entrada `(21, 9)`, `Play SE: Door5` e entra.
+  3. **Transição:** `Fadeout Screen` → `Change Transparency: ON` → `VAR #11 = 2` → `Transfer Player` para `Map002 (8, 6)`.
 
 ---
 
@@ -84,18 +83,17 @@
   2. **Corte seco (`Fadeout Screen`):** `Show Picture 1: PRO_04_carro_flores` → `Fadein Screen` (`BGM` calma/triste baixa).
   3. **`\N[1]` *(respirando fundo, tentando manter a calma)*:**
      > "Que se dane aquele lugar… Não tem problema. Eu tenho economias, arrumo outra coisa depois. Pelo menos agora… eu finalmente vou poder me dedicar à minha esposa."
-  4. **Transição:** `Fadeout Screen` → `Call Common Event #6 (UTIL_CLEAR_CG)` → `VAR #11 = 3` → `Transfer Player` para `Map003 (29, 12)`.
+  4. **Transição:** `Fadeout Screen` → `Call Common Event #6 (UTIL_CLEAR_CG)` → `VAR #11 = 3` → `Transfer Player` para `Map006 (21, 12)`.
 
 ---
 
 ### Cena 5: A Volta para Casa `[CENA RPG MAKER - AUTOMÁTICA]`
-- **Mapa:** `Map003` | **Trigger:** `EV001` Página 2 (`Autorun`, condição `VAR #11 == 3`)
-- **Clima/Iluminação:** Entardecer / pôr do sol (`Tint Screen (42, -12, -42, 0)` antes do `Fadein`).
+- **Mapas:** `Map006` (`Mundo Real — Distrito Corporativo`) → `Map003` (`Mundo Real — Bairro Residencial`) | **Trigger:** `EV001` Página 2 (`Autorun`, condição `VAR #11 == 3`)
+- **Clima/Iluminação:** Entardecer / pôr do sol (`Tint Screen (42, -12, -42, 0)` antes do `Fadein`), `BGS City (30)`.
 - **Fluxo:**
-  1. `EV002` Carro posicionado em `(29, 12)`, protagonista oculto dentro do carro; `Fadein Screen`.
-  2. Carro percorre o trajeto de volta pela avenida `(29, 12) → (11, 12)` e estaciona em frente à casa.
-  3. Protagonista desce (`Transparency OFF`, sprite moderno), caminha até a porta da casa `(11, 11) → (7, 11) → (7, 9)`, `Play SE: Door1` e entra.
-  4. **Transição:** `Fadeout Screen` → `Change Transparency: ON` → `VAR #11 = 4` → `Transfer Player` para `Map002 (8, 6)`.
+  1. **`Map006` (Saída da empresa):** `EV002` Carro posicionado em `(21, 12)` voltado à esquerda, protagonista oculto no carro → `Fadein Screen` → `Play SE: Aethelis_CarEngine` → carro dirige até sair pela borda oeste `(0, 12)` → `Fadeout Screen` → `Transfer Player` para `Map003 (35, 12)` (mantendo `VAR #11 == 3`).
+  2. **`Map003` (Chegada em casa):** `Fadein Screen` → `Play SE: Aethelis_CarEngine` → carro entra vindo da borda leste `(35, 12)` até estacionar em frente à casa `(11, 12)` → protagonista desce (`Transparency OFF`), caminha até a porta `(7, 9)`, `Play SE: Door1` e entra.
+  3. **Transição:** `Fadeout Screen` → `Change Transparency: ON` → `VAR #11 = 4` → `Transfer Player` para `Map002 (8, 6)`.
 
 ---
 
