@@ -40,6 +40,11 @@
 | `Scholar.png` | `220×300` / `200×260` | Yutaro Tsuyuki (露木佑太郎) | `FantasyResourcePack` (`https://www.freem.ne.jp/brand/5002`) | RPG Maker MZ DLC EULA | sim | Erudito / Cultista do Arauto |
 | `CavaleiroMagico.png` | `418×284` / `334×226` | Gotcha Gotcha Games (variante arcana de `Blackknight.png`) | RPG Maker MZ RTP | RPG Maker MZ EULA | sim | Boss Guardião do Selo de Regalia (`#5`) |
 
+### 2.4 Áudio (`audio/se/*`)
+| Arquivo | Formato / Duração | Autor | Fonte / URL | Licença & Conformidade (+18 / Comercial) | Placeholder | Uso |
+| :--- | :---: | :--- | :--- | :--- | :---: | :--- |
+| `Aethelis_CarEngine.ogg` | OGG Vorbis, `44100 Hz`, mono, `~96 kbps` (`3.34 s`) | `kbnevel` (recorte/crossfade e normalização por Equipe Aethelis) | Freesound `#119829` — `Car_StartDriveAway.aif` (`https://freesound.org/people/kbnevel/sounds/119829/`) | **CC0 1.0 Universal** (`https://creativecommons.org/publicdomain/zero/1.0/`) — compatível com uso comercial e conteúdo +18 sem restrições | não | Partida + aceleração do carro nas cutscenes do Mundo Real (`Map003`, `EV001` págs. 1–3: Cenas 2, 5 e 7a) |
+
 ---
 
 ## 3. Mapeamento Exato para Implementação (Wave 1 `#5`, Wave 2 `#6`, Wave 3 `#7`)
