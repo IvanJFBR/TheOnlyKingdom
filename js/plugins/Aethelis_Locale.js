@@ -475,14 +475,6 @@
         return copy;
     }
 
-    function resolveActorEscapeCodes(text) {
-        if (typeof text !== "string" || !$gameActors) return text;
-        return text.replace(/\\?N\[(\d+)\]/g, (_, idStr) => {
-            const actor = $gameActors.actor(Number(idStr));
-            return actor ? actor.name() : _;
-        });
-    }
-
     ConfigManager.aethelisLanguage = DEFAULT_LANG;
 
     const _ConfigManager_makeData = ConfigManager.makeData;
@@ -629,25 +621,25 @@
     }
 
     if (window.Window_AethelisQuestList) {
-        const _QL_drawEmpty = window.Window_AethelisQuestList.prototype.drawEmpty;
-        window.Window_AethelisQuestList.prototype.drawEmpty = function() {
+        const _QL_drawEmptyMessage = window.Window_AethelisQuestList.prototype.drawEmptyMessage;
+        window.Window_AethelisQuestList.prototype.drawEmptyMessage = function() {
             if (!isEnglish()) {
-                _QL_drawEmpty.call(this);
+                _QL_drawEmptyMessage.call(this);
                 return;
             }
-            this.resetTextColor();
+            const rect = this.itemLineRect(0);
             this.changePaintOpacity(false);
-            const rect = this.baseTextRect();
+            this.resetTextColor();
             this.drawText(t("ui.questLog.emptyList", "No quests."), rect.x, rect.y, rect.width, "center");
             this.changePaintOpacity(true);
         };
 
-        const _QL_categoryTag = window.Window_AethelisQuestList.prototype.categoryTag;
-        window.Window_AethelisQuestList.prototype.categoryTag = function(category) {
+        const _QL_categoryShortTag = window.Window_AethelisQuestList.prototype.categoryShortTag;
+        window.Window_AethelisQuestList.prototype.categoryShortTag = function(category) {
             if (!isEnglish()) {
-                return _QL_categoryTag.call(this, category);
+                return _QL_categoryShortTag.call(this, category);
             }
-            return t("ui.questLog.categoryTags." + category, _QL_categoryTag.call(this, category));
+            return t("ui.questLog.categoryTags." + category, _QL_categoryShortTag.call(this, category));
         };
 
         const _QL_drawItem = window.Window_AethelisQuestList.prototype.drawItem;
@@ -668,39 +660,55 @@
     }
 
     if (window.Window_AethelisQuestDetail) {
-        const _QD_buildRows = window.Window_AethelisQuestDetail.prototype.buildRows;
-        window.Window_AethelisQuestDetail.prototype.buildRows = function() {
-            if (!isEnglish()) {
-                return _QD_buildRows.call(this);
-            }
+        const _QD_rebuildLayout = window.Window_AethelisQuestDetail.prototype.rebuildLayout;
+        window.Window_AethelisQuestDetail.prototype.rebuildLayout = function() {
             const orig = this._quest;
-            if (orig) {
-                const tr = translateQuest(orig);
-                tr.requester = resolveActorEscapeCodes(tr.requester || "");
-                if (Array.isArray(tr.objectives)) {
-                    tr.objectives = tr.objectives.map(o =>
-                        Object.assign({}, o, { text: resolveActorEscapeCodes(o.text || "") })
-                    );
-                }
-                this._quest = tr;
+            if (isEnglish() && orig) {
+                this._quest = translateQuest(orig);
             }
-            let rows;
             try {
-                rows = _QD_buildRows.call(this);
+                _QD_rebuildLayout.call(this);
             } finally {
                 this._quest = orig;
             }
-            if (!Array.isArray(rows)) return rows;
+            if (!isEnglish() || !Array.isArray(this._layoutRows)) return;
+
+            const rows = this._layoutRows;
+            if (!orig) {
+                const allCount = $gameSystem ? $gameSystem.getAethelisQuests().length : 0;
+                const joined = rows
+                    .filter(row => row && row.type === "text")
+                    .map(row => row.text)
+                    .join(" ");
+                const key = joined.indexOf("Seu Diário de Missões está vazio") === 0
+                    ? "emptyJournal"
+                    : joined === "Nenhuma missão encontrada nesta aba de filtro."
+                    ? "emptyFilter"
+                    : null;
+                if (!key || rows.length === 0) return;
+                const template = rows[0];
+                const text = t(
+                    "ui.questLog." + key,
+                    allCount === 0
+                        ? "Your Quest Journal is currently empty. Explore Aethelis and talk to inhabitants to record new quests."
+                        : "No quests found in this filter tab."
+                );
+                const lines = this.wrapParagraphLines(text, template.width, template.fontSize);
+                const lineH = template.height;
+                this._layoutRows = lines.map((line, i) => Object.assign({}, template, {
+                    text: line,
+                    y: template.y + i * lineH
+                }));
+                this._totalContentHeight = template.y + lines.length * lineH + 8;
+                return;
+            }
+
             for (let i = 0; i < rows.length; i++) {
                 const row = rows[i];
                 if (!row || row.type !== "text" || typeof row.text !== "string") continue;
-                if (row.text.indexOf("Seu Diário de Missões está vazio") === 0) {
-                    row.text = t("ui.questLog.emptyJournal", row.text);
-                } else if (row.text === "Nenhuma missão encontrada nesta aba de filtro.") {
-                    row.text = t("ui.questLog.emptyFilter", row.text);
-                } else if (row.text.indexOf("Categoria: ") === 0) {
-                    const cat = orig ? (orig.category || "Principal") : "Principal";
-                    const st = orig ? (orig.status || "active") : "active";
+                if (row.text.indexOf("Categoria: ") === 0) {
+                    const cat = orig.category || "Principal";
+                    const st = orig.status || "active";
                     const catEn = t("ui.questLog.categories." + cat, cat);
                     const stEn = t("ui.questLog.status." + st, st);
                     row.text = t("ui.questLog.categoryLabel", "Category") + ": " + catEn + "   |   " + t("ui.questLog.statusLabel", "Status") + ": " + stEn;
@@ -714,7 +722,6 @@
                     row.text = t("ui.questLog.objectivesLabel", row.text);
                 }
             }
-            return rows;
         };
     }
 
