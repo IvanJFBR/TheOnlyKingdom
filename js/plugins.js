@@ -16,5 +16,7 @@ var $plugins =
 {"name":"Aethelis_TextLogCompat","status":true,"description":"Compatibilidade entre McKathlin_MessageControl (<br> e word-wrap) e DarkPlasma_TextLog.","parameters":{}},
 {"name":"Aethelis_QuestLog","status":true,"description":"Diário de Missões (Quest Log) nativo para The Only Kingdom: Aethelis.","parameters":{"menuCommandName":"Diário","enableSwitchId":"0","hideWhenEmpty":"false","showInMenu":"true"}},
 {"name":"Aethelis_SealSkills","status":true,"description":"Suporte de combate aos Selos de Aethelis: Vontade do Rei (Auto-Revive 1x/batalha) e Escudo Anti-Hit-Kill.","parameters":{"autoReviveSwitchId":"18","autoReviveSkillId":"0","autoReviveRestorePercent":"100","autoReviveMessage":"Vontade do Rei ativada! %1 revive com 100% de PV!","autoReviveAnimationId":"0","antiHitKillBehavior":"surviveAt1Hp","antiHitKillBlockMessage":"%1 resistiu ao golpe mortal com o Escudo!"}},
-{"name":"AdjustPictureGraphical","status":false,"description":"Plugin that adjust picture to graphical","parameters":{"GridSize":"48","TestMapId":"-1"}}
+{"name":"AdjustPictureGraphical","status":false,"description":"Plugin that adjust picture to graphical","parameters":{"GridSize":"48","TestMapId":"-1"}},
+{"name":"Aethelis_Options","status":true,"description":"Adiciona toggles de Cenas +18 e Conteúdo familiar ao menu de Opções.","parameters":{"adultScenesLabel":"Cenas +18","adultScenesSwitchId":"35","familyContentLabel":"Conteúdo familiar","familyContentSwitchId":"36"}},
+{"name":"Aethelis_Affection","status":true,"description":"Sistema de Afeição da party (-100 a +100) com bônus de combate.","parameters":{"minValue":"-100","maxValue":"100","actorVariables":"[\"{\\\"actorId\\\":\\\"2\\\",\\\"variableId\\\":\\\"13\\\",\\\"name\\\":\\\"Liora\\\"}\"]"}}
 ];

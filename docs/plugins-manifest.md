@@ -109,3 +109,11 @@ Os hooks de `Aethelis_SealSkills.js` permitem configurar as habilidades e estado
 - **`PictureAnimation.js`:** Use comandos `INIT` → `Show Picture` → `START` / `SET_CELL` / `LINK_VARIABLE` → `STOP` para busts expressivos e CGs animados.
 - **`ButtonPicture.js` / `TextPicture.js`:** Comandos `set` para hotspots clicáveis e texto dinâmico em CGs.
 - **`AdjustPictureGraphical.js` (`status: false`):** Ative temporariamente apenas durante Event Tests (`Ctrl+R`) para alinhar coordenadas de CGs/busts e desative antes de commitar.
+
+
+## Adições — Épico #37 (Opções & Afeição)
+
+| Arquivo (`js/plugins/`) | Status | Versão | Autor | Licença | Propósito |
+| :--- | :---: | :---: | :--- | :--- | :--- |
+| `Aethelis_Options.js` | **`true`** | `1.0.0` | Projeto Aethelis | MIT | Toggles **Cenas +18** (`SW #35`) e **Conteúdo familiar** (`SW #36`) no menu de Opções (padrão OFF). |
+| `Aethelis_Affection.js` | **`true`** | `1.0.0` | Projeto Aethelis | MIT | Sistema de Afeição da party (`-100` a `+100`, iniciando com Liora em `VAR #13`) com bônus em ataques, curas e buffs. |
