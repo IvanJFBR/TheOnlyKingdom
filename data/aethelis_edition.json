@@ -1,0 +1,7 @@
+{
+  "edition": "full",
+  "features": {
+    "adultScenes": true,
+    "familyContent": true
+  }
+}

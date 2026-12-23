@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "defaultEdition": "full",
+  "editions": {
+    "full": {
+      "id": "full",
+      "label": "Completa (itch.io / F95zone)",
+      "outputSubdir": "Full",
+      "packageName": "TheOnlyKingdom_Aethelis_Full_Win",
+      "runtimeDescriptor": {
+        "edition": "full",
+        "features": {
+          "adultScenes": true,
+          "familyContent": true
+        }
+      },
+      "stripFamilyContent": false
+    },
+    "steam": {
+      "id": "steam",
+      "label": "Steam Limpa",
+      "outputSubdir": "Steam",
+      "packageName": "TheOnlyKingdom_Aethelis_Steam_Win",
+      "runtimeDescriptor": {
+        "edition": "steam",
+        "features": {
+          "adultScenes": true
+        }
+      },
+      "stripFamilyContent": true
+    }
+  },
+  "inventory": {
+    "description": "Inventario de todos os elementos exclusivos de Conteudo familiar a serem removidos fisicamente na edicao Steam.",
+    "switches": [
+      {
+        "id": 36,
+        "name": "OPT_CONTEUDO_FAMILIAR",
+        "steamAction": "clear_name_and_strip_branches",
+        "note": "Switch que controla o toggle de Conteudo familiar. Na build Steam o nome e limpo em System.json e qualquer branch condicional dessa switch e substituida pelo ramo neutro (else)."
+      }
+    ],
+    "plugins": [
+      {
+        "name": "Aethelis_Options",
+        "file": "js/plugins/Aethelis_Options.js",
+        "steamDescription": "Adiciona toggle de Cenas +18 ao menu de Opções.",
+        "removeParams": [
+          "familyContentLabel",
+          "familyContentSwitchId"
+        ],
+        "steamAction": "rewrite_steam_plugin"
+      }
+    ],
+    "localeKeys": [
+      {
+        "file": "data/aethelis_locale/en.json",
+        "path": "ui.options.familyContent",
+        "steamAction": "delete_key"
+      }
+    ],
+    "commonEvents": [],
+    "mapEvents": [],
+    "mapEventBranches": [],
+    "assets": []
+  },
+  "steamAudit": {
+    "forbiddenSwitchIds": [
+      36
+    ],
+    "forbiddenLocalePaths": [
+      "ui.options.familyContent"
+    ],
+    "forbiddenPluginParams": {
+      "Aethelis_Options": [
+        "familyContentLabel",
+        "familyContentSwitchId"
+      ]
+    },
+    "forbiddenTextPatterns": [
+      "conte[uú]do\\s*familiar",
+      "family\\s*content",
+      "familyContent",
+      "aethelisFamilyContent",
+      "OPT_CONTEUDO_FAMILIAR",
+      "isFamilyEnabled",
+      "familyContentLabel",
+      "familyContentSwitchId",
+      "hasFamilyContent",
+      "incest"
+    ],
+    "forbiddenFilenamePatterns": [
+      "conteudo[_\\-\\s]?familiar",
+      "family[_\\-\\s]?content",
+      "incest"
+    ]
+  },
+  "packaging": {
+    "defaultNwjsDir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RPG Maker MZ\\nwjs-win",
+    "defaultOutputDir": "C:\\Users\\Ivan\\Projects\\Builds",
+    "nwjsInclude": [
+      "locales",
+      "swiftshader",
+      "credits.html",
+      "d3dcompiler_47.dll",
+      "ffmpeg.dll",
+      "icudtl.dat",
+      "libEGL.dll",
+      "libGLESv2.dll",
+      "node.dll",
+      "notification_helper.exe",
+      "nw.dll",
+      "nw_100_percent.pak",
+      "nw_200_percent.pak",
+      "nw_elf.dll",
+      "resources.pak",
+      "v8_context_snapshot.bin"
+    ],
+    "gameInclude": [
+      "audio",
+      "css",
+      "data",
+      "effects",
+      "fonts",
+      "icon",
+      "img",
+      "js",
+      "index.html",
+      "package.json"
+    ]
+  }
+}

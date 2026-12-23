@@ -36,13 +36,17 @@
  * ============================================================================
  * Aethelis_Options.js
  * ============================================================================
- * Adiciona exatamente dois toggles ao menu de Opções do RPG Maker MZ:
+ * Adiciona os toggles de conteúdo ao menu de Opções do RPG Maker MZ:
  *   1. Cenas +18          -> sincronizado com a Switch #35 (OPT_CENAS_ADULTAS)
  *   2. Conteúdo familiar  -> sincronizado com a Switch #36 (OPT_CONTEUDO_FAMILIAR)
  *
  * Ambos começam desativados (OFF) por padrão, são salvos no ConfigManager
  * e sincronizados com $gameSwitches ao iniciar novo jogo, carregar save ou
  * alterar o valor no menu de Opções.
+ *
+ * Lê data/aethelis_edition.json para identificar a edição ativa ("full" ou
+ * "steam"). Quando a edição não habilita Conteúdo familiar, apenas Cenas +18
+ * é exibido e sincronizado.
  * ============================================================================
  */
 
@@ -57,6 +61,41 @@
     const FAMILY_LABEL = String(params.familyContentLabel || "Conteúdo familiar");
     const FAMILY_SWITCH_ID = Number(params.familyContentSwitchId || 36);
 
+    window.$dataAethelisEdition = null;
+
+    function getEdition() {
+        const desc = window.$dataAethelisEdition;
+        if (desc && typeof desc.edition === "string" && desc.edition.length > 0) {
+            return desc.edition;
+        }
+        return "full";
+    }
+
+    function hasFamilyContent() {
+        const desc = window.$dataAethelisEdition;
+        if (desc && desc.edition === "steam") {
+            return false;
+        }
+        if (desc && desc.features && desc.features.familyContent === false) {
+            return false;
+        }
+        return true;
+    }
+
+    const _DataManager_loadDatabase = DataManager.loadDatabase;
+    DataManager.loadDatabase = function() {
+        _DataManager_loadDatabase.call(this);
+        this.loadDataFile("$dataAethelisEdition", "aethelis_edition.json");
+    };
+
+    const _DataManager_isDatabaseLoaded = DataManager.isDatabaseLoaded;
+    DataManager.isDatabaseLoaded = function() {
+        if (!_DataManager_isDatabaseLoaded.call(this)) {
+            return false;
+        }
+        return window.$dataAethelisEdition !== null;
+    };
+
     ConfigManager.aethelisAdultScenes = false;
     ConfigManager.aethelisFamilyContent = false;
 
@@ -67,7 +106,7 @@
         if (ADULT_SWITCH_ID > 0) {
             $gameSwitches.setValue(ADULT_SWITCH_ID, Boolean(ConfigManager.aethelisAdultScenes));
         }
-        if (FAMILY_SWITCH_ID > 0) {
+        if (hasFamilyContent() && FAMILY_SWITCH_ID > 0) {
             $gameSwitches.setValue(FAMILY_SWITCH_ID, Boolean(ConfigManager.aethelisFamilyContent));
         }
     }
@@ -76,7 +115,9 @@
     ConfigManager.makeData = function() {
         const config = _ConfigManager_makeData.call(this);
         config.aethelisAdultScenes = Boolean(this.aethelisAdultScenes);
-        config.aethelisFamilyContent = Boolean(this.aethelisFamilyContent);
+        if (hasFamilyContent()) {
+            config.aethelisFamilyContent = Boolean(this.aethelisFamilyContent);
+        }
         return config;
     };
 
@@ -84,7 +125,11 @@
     ConfigManager.applyData = function(config) {
         _ConfigManager_applyData.call(this, config);
         this.aethelisAdultScenes = this.readFlag(config, "aethelisAdultScenes", false);
-        this.aethelisFamilyContent = this.readFlag(config, "aethelisFamilyContent", false);
+        if (hasFamilyContent()) {
+            this.aethelisFamilyContent = this.readFlag(config, "aethelisFamilyContent", false);
+        } else {
+            this.aethelisFamilyContent = false;
+        }
     };
 
     const _DataManager_setupNewGame = DataManager.setupNewGame;
@@ -105,11 +150,13 @@
         const adultLabel = window.AethelisLocale
             ? window.AethelisLocale.t("ui.options.adultScenes", ADULT_LABEL)
             : ADULT_LABEL;
-        const familyLabel = window.AethelisLocale
-            ? window.AethelisLocale.t("ui.options.familyContent", FAMILY_LABEL)
-            : FAMILY_LABEL;
         this.addCommand(adultLabel, "aethelisAdultScenes");
-        this.addCommand(familyLabel, "aethelisFamilyContent");
+        if (hasFamilyContent()) {
+            const familyLabel = window.AethelisLocale
+                ? window.AethelisLocale.t("ui.options.familyContent", FAMILY_LABEL)
+                : FAMILY_LABEL;
+            this.addCommand(familyLabel, "aethelisFamilyContent");
+        }
     };
 
     const _Window_Options_changeValue = Window_Options.prototype.changeValue;
@@ -122,12 +169,13 @@
 
     const _Scene_Options_maxCommands = Scene_Options.prototype.maxCommands;
     Scene_Options.prototype.maxCommands = function() {
-        return _Scene_Options_maxCommands.call(this) + 2;
+        return _Scene_Options_maxCommands.call(this) + (hasFamilyContent() ? 2 : 1);
     };
 
     window.AethelisOptions = {
+        getEdition,
         sync: syncSwitchesFromConfig,
         isAdultEnabled: () => Boolean(ConfigManager.aethelisAdultScenes),
-        isFamilyEnabled: () => Boolean(ConfigManager.aethelisFamilyContent)
+        isFamilyEnabled: () => hasFamilyContent() && Boolean(ConfigManager.aethelisFamilyContent)
     };
 })();
