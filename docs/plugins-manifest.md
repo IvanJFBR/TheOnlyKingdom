@@ -117,3 +117,18 @@ Os hooks de `Aethelis_SealSkills.js` permitem configurar as habilidades e estado
 | :--- | :---: | :---: | :--- | :--- | :--- |
 | `Aethelis_Options.js` | **`true`** | `1.0.0` | Projeto Aethelis | MIT | Toggles **Cenas +18** (`SW #35`) e **Conteúdo familiar** (`SW #36`) no menu de Opções (padrão OFF). |
 | `Aethelis_Affection.js` | **`true`** | `1.0.0` | Projeto Aethelis | MIT | Sistema de Afeição da party (`-100` a `+100`, iniciando com Liora em `VAR #13`) com bônus em ataques, curas e buffs. |
+
+## Adições — Épico #69 (Multi-Idioma PT-BR / EN)
+
+| Arquivo (`js/plugins/`) | Status | Versão | Autor | Licença | Propósito |
+| :--- | :---: | :---: | :--- | :---: | :--- |
+| `Aethelis_Locale.js` | **`true`** | `1.0.0` | Projeto Aethelis | MIT | Suporte multi-idioma (`Português` / `English`) com seletor no menu de Opções, persistido em `ConfigManager.aethelisLanguage`, carregando `data/aethelis_locale/en.json` sem alterar os textos originais em PT-BR nem quebrar saves. |
+
+### Convenção de Chaves (`data/aethelis_locale/en.json`)
+- `ui.*`: rótulos do menu de Opções, `Aethelis_QuestLog`, `Aethelis_Affection`, `Aethelis_SealSkills` e `DarkPlasma_TextLog`.
+- `system.*`: campos e termos de `data/System.json`.
+- `database.<tipo>.<id>`: entradas de `Actors`, `Classes`, `Skills`, `Items`, `Weapons`, `Armors`, `Enemies`, `States` e `MapInfos`.
+- `speakers.<nomePT>`: nomes de falantes usados em comandos `101`.
+- `quests.<questId>`: títulos, descrições, locais, solicitantes e objetivos (`objectives.<objectiveId>`) do Diário.
+- `maps.MapNNN`: `displayName` e eventos (`events.ev<id>.p<page>.c<cmdIdx>`) para diálogos (`101`/`401`), escolhas (`102`) e texto rolante (`105`/`405`).
+- `commonEvents.CE<id>.c<cmdIdx>`: comandos de Eventos Comuns (mantendo espaços reservados `[ESPAÇO RESERVADO ...]` intactos).

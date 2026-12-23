@@ -1,0 +1,4862 @@
+{
+  "meta": {
+    "locale": "en",
+    "name": "English",
+    "version": "1.0.0"
+  },
+  "ui": {
+    "options": {
+      "language": "Language",
+      "languagePt": "Português",
+      "languageEn": "English",
+      "adultScenes": "18+ Scenes",
+      "familyContent": "Family Content"
+    },
+    "questLog": {
+      "menuCommand": "Journal",
+      "tabs": {
+        "active": "Active",
+        "completed": "Completed",
+        "failed": "Failed",
+        "all": "All"
+      },
+      "status": {
+        "active": "Active",
+        "completed": "Completed",
+        "failed": "Failed"
+      },
+      "categories": {
+        "Principal": "Main",
+        "Reinos": "Kingdoms",
+        "Secundária": "Side"
+      },
+      "categoryTags": {
+        "Principal": "[M]",
+        "Reinos": "[K]",
+        "Secundária": "[S]"
+      },
+      "emptyList": "No quests.",
+      "emptyJournal": "Your Quest Journal is currently empty. Explore Aethelis and talk to inhabitants to record new quests.",
+      "emptyFilter": "No quests found in this filter tab.",
+      "categoryLabel": "Category",
+      "statusLabel": "Status",
+      "locationLabel": "Location",
+      "requesterLabel": "Requester",
+      "noDescription": "No description recorded.",
+      "objectivesLabel": "Objectives:"
+    },
+    "affection": {
+      "label": "Affection",
+      "tiers": {
+        "Hostil": "Hostile",
+        "Desconfiada": "Wary",
+        "Neutra": "Neutral",
+        "Amigável": "Friendly",
+        "Próxima": "Close",
+        "Devota": "Devoted"
+      }
+    },
+    "sealSkills": {
+      "autoReviveMessage": "King's Will activated! %1 revives with 100% HP!",
+      "antiHitKillBlockMessage": "%1 withstood the fatal blow with the Shield!"
+    },
+    "textLog": {
+      "choiceFormat": "Choice: {choice}",
+      "choiceCancelText": "Cancel"
+    }
+  },
+  "system": {
+    "gameTitle": "The Only Kingdom: Aethelis",
+    "currencyUnit": "G",
+    "armorTypes": [
+      "",
+      "General Armor",
+      "Magic Armor",
+      "Light Armor",
+      "Heavy Armor",
+      "Small Shield",
+      "Large Shield"
+    ],
+    "elements": [
+      "",
+      "Physical",
+      "Fire",
+      "Ice",
+      "Thunder",
+      "Water",
+      "Earth",
+      "Wind",
+      "Light",
+      "Darkness"
+    ],
+    "equipTypes": [
+      "",
+      "Weapon",
+      "Shield",
+      "Head",
+      "Body",
+      "Accessory"
+    ],
+    "skillTypes": [
+      "",
+      "Magic",
+      "Special"
+    ],
+    "weaponTypes": [
+      "",
+      "Dagger",
+      "Sword",
+      "Flail",
+      "Axe",
+      "Whip",
+      "Staff",
+      "Bow",
+      "Crossbow",
+      "Gun",
+      "Claw",
+      "Glove",
+      "Spear"
+    ],
+    "terms": {
+      "basic": [
+        "Level",
+        "Lv",
+        "HP",
+        "HP",
+        "MP",
+        "MP",
+        "TP",
+        "TP",
+        "EXP",
+        "EXP"
+      ],
+      "commands": [
+        "Fight",
+        "Escape",
+        "Attack",
+        "Guard",
+        "Item",
+        "Skill",
+        "Equip",
+        "Status",
+        "Formation",
+        "Save",
+        "Game End",
+        "Options",
+        "Weapon",
+        "Armor",
+        "Key Item",
+        "Equip",
+        "Optimize",
+        "Clear",
+        "New Game",
+        "Continue",
+        null,
+        "To Title",
+        "Cancel",
+        null,
+        "Buy",
+        "Sell"
+      ],
+      "params": [
+        "Max HP",
+        "Max MP",
+        "Attack",
+        "Defense",
+        "M.Attack",
+        "M.Defense",
+        "Agility",
+        "Luck",
+        "Hit",
+        "Evasion"
+      ],
+      "messages": {
+        "alwaysDash": "Always Dash",
+        "commandRemember": "Command Remember",
+        "touchUI": "Touch UI",
+        "bgmVolume": "BGM Volume",
+        "bgsVolume": "BGS Volume",
+        "meVolume": "ME Volume",
+        "seVolume": "SE Volume",
+        "possession": "Possession",
+        "expTotal": "Current %1",
+        "expNext": "To Next %1",
+        "saveMessage": "Which file would you like to save to?",
+        "loadMessage": "Which file would you like to load?",
+        "file": "File",
+        "autosave": "Autosave",
+        "partyName": "%1's Party",
+        "emerge": "%1 emerged!",
+        "preemptive": "%1 got the upper hand!",
+        "surprise": "%1 was surprised!",
+        "escapeStart": "%1 has started to escape!",
+        "escapeFailure": "However, it was unable to escape!",
+        "victory": "%1 was victorious!",
+        "defeat": "%1 was defeated.",
+        "obtainExp": "%1 received %2 EXP!",
+        "obtainGold": "%1\\G found!",
+        "obtainItem": "%1 found!",
+        "levelUp": "%1 is now %2 %3!",
+        "obtainSkill": "%1 learned!",
+        "useItem": "%1 uses %2!",
+        "criticalToEnemy": "An excellent hit!",
+        "criticalToActor": "A painful blow!",
+        "actorDamage": "%1 took %2 damage!",
+        "actorRecovery": "%1 recovered %2 %3!",
+        "actorGain": "%1 gained %2 %3!",
+        "actorLoss": "%1 lost %2 %3!",
+        "actorDrain": "%1 was drained of %2 %3!",
+        "actorNoDamage": "%1 took no damage!",
+        "actorNoHit": "Miss! %1 took no damage!",
+        "enemyDamage": "%1 took %2 damage!",
+        "enemyRecovery": "%1 recovered %2 %3!",
+        "enemyGain": "%1 gained %2 %3!",
+        "enemyLoss": "%1 lost %2 %3!",
+        "enemyDrain": "%1 was drained of %2 %3!",
+        "enemyNoDamage": "%1 took no damage!",
+        "enemyNoHit": "Miss! %1 took no damage!",
+        "evasion": "%1 evaded the attack!",
+        "magicEvasion": "%1 nullified the magic!",
+        "magicReflection": "%1 reflected the magic!",
+        "counterAttack": "%1 made a counterattack!",
+        "substitute": "%1 protected %2!",
+        "buffAdd": "%1's %2 went up!",
+        "debuffAdd": "%1's %2 went down!",
+        "buffRemove": "%1's %2 returned to normal!",
+        "actionFailure": "There was no effect on %1!"
+      }
+    }
+  },
+  "speakers": {
+    "Esposa": "Wife",
+    "\\N[1]": "\\N[1]",
+    "N[1]": "\\N[1]",
+    "Chefe": "Boss",
+    "Elaria": "Elaria",
+    "\\N[9]": "\\N[9]",
+    "N[9]": "\\N[9]",
+    "\\N[10]": "\\N[10]",
+    "N[10]": "\\N[10]",
+    "Brutamontes": "Brute",
+    "Padre": "Priest",
+    "Mãe": "Mother",
+    "Irmã": "Sister",
+    "Aldeão": "Villager",
+    "Marido": "Husband",
+    "Ravena": "Ravena",
+    "Liora": "Liora",
+    "Líder dos Bandidos": "Bandit Leader",
+    "Clarice": "Clarice",
+    "Ferreiro": "Blacksmith"
+  },
+  "quests": {
+    "irma_vila1": {
+      "title": "Sister's Footsteps",
+      "description": "Help your sister with her chores and accompany her along the firewood road.",
+      "location": "Village 1 / Inn / Forest",
+      "requester": "\\N[10]",
+      "objectives": {
+        "q1": "Bring a Bundle of Supplies from the Inn.",
+        "q2": "Bring Field Herbs for compresses.",
+        "q3": "Accompany \\N[10] on the firewood road (southern forest entrance)."
+      }
+    },
+    "ato1_nova_vida": {
+      "title": "A New Life in Regalia",
+      "description": "The funeral is over. Explore Village 1 and prepare to seek the truth Elaria mentioned in Regalia.",
+      "location": "Village 1",
+      "requester": "Elaria",
+      "objectives": {}
+    },
+    "heranca_pai": {
+      "title": "Father's Legacy",
+      "description": "Speak with your mother on the ground floor of the family home.",
+      "location": "Family Home",
+      "requester": "\\N[9]",
+      "objectives": {
+        "falar_mae_1": "Speak with your mother on the ground floor.",
+        "bau_porao": "Go to the basement and find your father's chest.",
+        "limpar_ratos": "Clear the rats out of the basement.",
+        "voltar_mae": "Return and speak with your mother."
+      }
+    },
+    "vida_na_vila": {
+      "title": "Village Life",
+      "description": "Help your family and the residents of Village 1.",
+      "location": "Village 1",
+      "requester": "\\N[9]",
+      "objectives": {}
+    },
+    "mae_vila1": {
+      "title": "Tending the Home",
+      "description": "Help your mother with household chores in Village 1.",
+      "location": "Family Home / Forest",
+      "requester": "\\N[9]",
+      "objectives": {
+        "q1": "Bring Dry Firewood from the edge of the Forest.",
+        "q2": "Bring Field Herbs for the stew.",
+        "q3": "Visit the Priest at the Church and return with news."
+      }
+    },
+    "ravena_vila1": {
+      "title": "Work at the Inn",
+      "description": "Help Ravena run the village inn.",
+      "location": "Inn — Village 1",
+      "requester": "Ravena",
+      "objectives": {
+        "q1": "Deliver the Bundle of Supplies to Ravena.",
+        "q2": "Bring Dry Firewood for the inn's fireplace.",
+        "q3": "Bring Field Herbs for the kitchen seasoning.",
+        "q4": "Bring a Consecrated Candle for the inn room."
+      }
+    },
+    "padre_vila1": {
+      "title": "Church Duties",
+      "description": "Help the Priest and meet the priestess Liora.",
+      "location": "Church — Village 1",
+      "requester": "Priest",
+      "objectives": {
+        "q1": "Bring Field Herbs for the sick.",
+        "q2": "Deliver the Consecrated Candle to the Priest.",
+        "q3": "Deliver Dry Firewood to the parish."
+      }
+    },
+    "clarice_side": {
+      "title": "The Kind Neighbor",
+      "description": "Help Clarice, your mother's neighbor and friend, with her chores.",
+      "location": "Clarice's House — Village 1",
+      "requester": "Clarice",
+      "objectives": {
+        "q1": "Bring Field Herbs for Clarice's tea.",
+        "q2": "Deliver the Invigorating Tonic to Clarice.",
+        "q3": "Bring Dry Firewood for Clarice (Scene 1).",
+        "q4": "Deliver the Bundle of Supplies to Clarice.",
+        "q5": "Deliver aromatic herbs (Scene 2 — Bath).",
+        "q6": "Deliver the Consecrated Candle to Clarice (Final Scene)."
+      }
+    },
+    "ferreiro_side": {
+      "title": "The Village Forge",
+      "description": "Help the blacksmith with materials to earn supplies and a better sword.",
+      "location": "Blacksmith — Village 1",
+      "requester": "Blacksmith",
+      "objectives": {
+        "q1": "Bring Dry Firewood for the furnace.",
+        "q2": "Deliver the first batch of Raw Iron Ore.",
+        "q3": "Bring Raw Iron Ore and receive the Longsword."
+      }
+    }
+  },
+  "database": {
+    "actors": {
+      "1": {
+        "name": "Klegor",
+        "nickname": "",
+        "profile": "A reborn soul destined to journey across Aethelis and unite the kingdoms."
+      },
+      "2": {
+        "name": "Liora",
+        "nickname": "Priestess",
+        "profile": "A devoted priestess of the Goddess, blessed with divine healing magic and attacks of light."
+      },
+      "9": {
+        "name": "Mother",
+        "nickname": "",
+        "profile": "The protagonist's mother."
+      },
+      "10": {
+        "name": "Sister",
+        "nickname": "",
+        "profile": "The protagonist's adult sister."
+      }
+    },
+    "classes": {
+      "1": {
+        "name": "Swordsman"
+      },
+      "2": {
+        "name": "Mage"
+      },
+      "3": {
+        "name": "Priest"
+      },
+      "4": {
+        "name": "Knight"
+      },
+      "5": {
+        "name": "Martial Artist"
+      },
+      "6": {
+        "name": "Spellblade"
+      },
+      "7": {
+        "name": "Archer"
+      },
+      "8": {
+        "name": "Rogue"
+      },
+      "9": {
+        "name": "Priestess"
+      }
+    },
+    "enemies": {
+      "1": {
+        "name": "Goblin"
+      },
+      "2": {
+        "name": "Gnome"
+      },
+      "3": {
+        "name": "Crow"
+      },
+      "4": {
+        "name": "Treant"
+      },
+      "5": {
+        "name": "Hi_Monster"
+      },
+      "6": {
+        "name": "Magic Knight"
+      },
+      "7": {
+        "name": "Rat"
+      },
+      "8": {
+        "name": "Brute"
+      },
+      "9": {
+        "name": "Boar"
+      },
+      "10": {
+        "name": "Wolf"
+      },
+      "11": {
+        "name": "Bear"
+      },
+      "12": {
+        "name": "Bandit"
+      },
+      "13": {
+        "name": "Bandit Leader"
+      }
+    },
+    "mapInfos": {
+      "1": "Aethelis (Overworld)",
+      "2": "Prologue — CG Stage",
+      "3": "Real World — Residential District",
+      "4": "Forest of Regalia",
+      "5": "Village 1 (Regalia)",
+      "6": "Real World — Corporate District",
+      "7": "Family Home — Ground Floor",
+      "8": "Family Home — Upper Floor",
+      "9": "Family Home — Basement",
+      "10": "Inn — Interior",
+      "11": "Church — Interior",
+      "12": "Bandits' Cave",
+      "13": "Hidden Temple",
+      "14": "Neighbor Clarice's House",
+      "15": "Blacksmith — Interior"
+    },
+    "items": {
+      "1": {
+        "name": "-----Reserved",
+        "description": "Space to insert something you want to display\nabove recovery items when opening the menu."
+      },
+      "6": {
+        "name": "-----Recovery Items",
+        "description": ""
+      },
+      "7": {
+        "name": "Potion",
+        "description": "Restores 500 HP."
+      },
+      "8": {
+        "name": "Hi-Potion",
+        "description": "Restores 1500 HP."
+      },
+      "9": {
+        "name": "Full Potion",
+        "description": "Fully restores HP."
+      },
+      "10": {
+        "name": "Magic Water",
+        "description": "Restores 300 MP."
+      },
+      "11": {
+        "name": "Stimulant",
+        "description": "Revives a fallen ally.\n(Restores half HP.)"
+      },
+      "12": {
+        "name": "Dispel Herb",
+        "description": "Cures all status ailments except Knockout."
+      },
+      "13": {
+        "name": "Antidote",
+        "description": "Cures Poison and Paralysis."
+      },
+      "14": {
+        "name": "Miracle Drop",
+        "description": "Restores half HP and MP."
+      },
+      "15": {
+        "name": "Elixir",
+        "description": "Fully restores HP and MP."
+      },
+      "17": {
+        "name": "-----Special Items",
+        "description": ""
+      },
+      "18": {
+        "name": "Encounter Half",
+        "description": "Halves the enemy encounter rate\nfor a period of time."
+      },
+      "19": {
+        "name": "Drop Booster",
+        "description": "Increases item drops and gold earned in battle\nfor a period of time."
+      },
+      "22": {
+        "name": "-----Enhancement Items",
+        "description": ""
+      },
+      "23": {
+        "name": "HP Up",
+        "description": "Increases Max HP by 50."
+      },
+      "24": {
+        "name": "MP Up",
+        "description": "Increases Max MP by 10."
+      },
+      "25": {
+        "name": "Attack Up",
+        "description": "Increases Attack by 3."
+      },
+      "26": {
+        "name": "Defense Up",
+        "description": "Increases Defense by 3."
+      },
+      "27": {
+        "name": "Magic Up",
+        "description": "Increases Magic Attack by 3."
+      },
+      "28": {
+        "name": "Resistance Up",
+        "description": "Increases Magic Defense by 3."
+      },
+      "29": {
+        "name": "Agility Up",
+        "description": "Increases Agility by 3."
+      },
+      "30": {
+        "name": "Luck Up",
+        "description": "Increases Luck by 3."
+      },
+      "31": {
+        "name": "Capital Access Letter",
+        "description": "Official letter granted by the chief of Village 2 authorizing passage to the Capital of Regalia."
+      },
+      "32": {
+        "name": "Invigorating Tonic",
+        "description": "A flask prepared to restore the vitality of Clarice's husband."
+      },
+      "33": {
+        "name": "Field Herbs",
+        "description": "Fresh aromatic herbs gathered on the outskirts of Village 1."
+      },
+      "34": {
+        "name": "Raw Iron Ore",
+        "description": "Chunks of raw iron used at the blacksmith's forge."
+      },
+      "35": {
+        "name": "Dry Firewood",
+        "description": "A bundle of dry firewood ready for the hearth and stove."
+      },
+      "36": {
+        "name": "Consecrated Candle",
+        "description": "A pure wax candle prepared for the church altar."
+      },
+      "37": {
+        "name": "Bundle of Supplies",
+        "description": "Provisions and spices destined for the inn's pantry."
+      }
+    },
+    "weapons": {
+      "1": {
+        "name": "Short Sword",
+        "description": "[Sword] A short-bladed sword that is light and\neasy to handle."
+      },
+      "2": {
+        "name": "Longsword",
+        "description": "[Sword] A long battle sword with\na razor-sharp edge."
+      },
+      "3": {
+        "name": "Falchion",
+        "description": "[Sword] A broad sword with a curved blade."
+      },
+      "4": {
+        "name": "Mithril Sword",
+        "description": "[Sword] A longsword forged from mithril."
+      },
+      "5": {
+        "name": "Dragon Blade",
+        "description": "[Sword] A sword forged from dragon fangs."
+      },
+      "7": {
+        "name": "Wooden Staff",
+        "description": "[Staff] An inexpensive and widely used\nwooden staff."
+      },
+      "8": {
+        "name": "Magic Wand",
+        "description": "[Staff] A wand that slightly increases\nthe wielder's magical power."
+      },
+      "9": {
+        "name": "Silver Wand",
+        "description": "[Staff] A silver wand that increases\nthe wielder's magical power."
+      },
+      "10": {
+        "name": "Mithril Rod",
+        "description": "[Staff] A mithril rod that increases\nthe wielder's magical power."
+      },
+      "11": {
+        "name": "Dragon Staff",
+        "description": "[Staff] A dragon staff that increases\nthe wielder's magical power."
+      },
+      "13": {
+        "name": "Stone Flail",
+        "description": "[Flail] A flail with a stone head attached\nto its handle by a chain."
+      },
+      "14": {
+        "name": "Bronze Flail",
+        "description": "[Flail] A flail with a bronze head attached\nto its handle by a chain."
+      },
+      "15": {
+        "name": "Morningstar",
+        "description": "[Flail] A flail reinforced with steel."
+      },
+      "16": {
+        "name": "Mithril Flail",
+        "description": "[Flail] A flail reinforced with mithril."
+      },
+      "17": {
+        "name": "Dragon Flail",
+        "description": "[Flail] A flail reinforced with dragon fangs."
+      },
+      "19": {
+        "name": "Hatchet",
+        "description": "[Axe] A small axe used for chopping wood."
+      },
+      "20": {
+        "name": "Battle Axe",
+        "description": "[Axe] A double-edged axe crafted for combat."
+      },
+      "21": {
+        "name": "Bardiche",
+        "description": "[Axe] A combat axe with a crescent-shaped\nblade."
+      },
+      "22": {
+        "name": "Mithril Axe",
+        "description": "[Axe] A combat axe forged from mithril."
+      },
+      "23": {
+        "name": "Dragon Axe",
+        "description": "[Axe] A combat axe forged from\ndragon fangs."
+      },
+      "25": {
+        "name": "Short Spear",
+        "description": "[Spear] A short spear designed specifically\nfor thrusting."
+      },
+      "26": {
+        "name": "Long Spear",
+        "description": "[Spear] A spear with an exceptionally long shaft."
+      },
+      "27": {
+        "name": "Halberd",
+        "description": "[Spear] A spear topped with an axe head."
+      },
+      "28": {
+        "name": "Mithril Spear",
+        "description": "[Spear] A spear forged from mithril."
+      },
+      "29": {
+        "name": "Dragon Spear",
+        "description": "[Spear] A spear forged from dragon fangs."
+      },
+      "31": {
+        "name": "Spiked Gloves",
+        "description": "[Glove] Combat gauntlets with spikes\nfitted to the knuckles."
+      },
+      "32": {
+        "name": "Bagh Naka",
+        "description": "[Claw] A combat weapon fitted with four\nshort claws."
+      },
+      "33": {
+        "name": "Iron Claw",
+        "description": "[Claw] A combat weapon fitted with iron claws."
+      },
+      "34": {
+        "name": "Mithril Claw",
+        "description": "[Claw] A combat weapon fitted with mithril claws."
+      },
+      "35": {
+        "name": "Dragon Claw",
+        "description": "[Claw] A combat weapon fitted with dragon claws."
+      },
+      "37": {
+        "name": "Short Bow",
+        "description": "[Bow] A short bow crafted for hunting."
+      },
+      "38": {
+        "name": "Longbow",
+        "description": "[Bow] A longbow with superior combat power."
+      },
+      "39": {
+        "name": "Crossbow",
+        "description": "[Bow] A crossbow that fires bolts using\npowerful springs."
+      },
+      "40": {
+        "name": "Mithril Bow",
+        "description": "[Bow] A crossbow that fires mithril bolts using\npowerful springs."
+      },
+      "41": {
+        "name": "Dragon Bow",
+        "description": "[Bow] A war longbow crafted from\ndragon sinew."
+      },
+      "43": {
+        "name": "Knife",
+        "description": "[Dagger] A knife used for everyday tasks."
+      },
+      "44": {
+        "name": "Dagger",
+        "description": "[Dagger] A short blade used in battle."
+      },
+      "45": {
+        "name": "Dirk",
+        "description": "[Dagger] A dagger with a sturdy, thick blade."
+      },
+      "46": {
+        "name": "Mithril Dagger",
+        "description": "[Dagger] A dagger forged from mithril."
+      },
+      "47": {
+        "name": "Dragon Dagger",
+        "description": "[Dagger] A dagger forged from dragon fangs."
+      }
+    },
+    "states": {
+      "1": {
+        "name": "Knockout",
+        "message1": "%1 has fallen!",
+        "message2": "%1 is slain!",
+        "message3": "",
+        "message4": "%1 revives!"
+      },
+      "2": {
+        "name": "Guard",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "3": {
+        "name": "Immortal",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "4": {
+        "name": "Poison",
+        "message1": "%1 is poisoned!",
+        "message2": "%1 is poisoned!",
+        "message3": "",
+        "message4": "%1 is no longer poisoned!"
+      },
+      "5": {
+        "name": "Blind",
+        "message1": "%1 is blinded!",
+        "message2": "%1 is blinded!",
+        "message3": "",
+        "message4": "%1 is no longer blinded!"
+      },
+      "6": {
+        "name": "Silence",
+        "message1": "%1 is silenced!",
+        "message2": "%1 is silenced!",
+        "message3": "",
+        "message4": "%1 is no longer silenced!"
+      },
+      "7": {
+        "name": "Rage",
+        "message1": "%1 is enraged!",
+        "message2": "%1 is enraged!",
+        "message3": "",
+        "message4": "%1 is no longer enraged!"
+      },
+      "8": {
+        "name": "Confusion",
+        "message1": "%1 is confused!",
+        "message2": "%1 is confused!",
+        "message3": "",
+        "message4": "%1 is no longer confused!"
+      },
+      "9": {
+        "name": "Fascination",
+        "message1": "%1 is charmed!",
+        "message2": "%1 is charmed!",
+        "message3": "",
+        "message4": "%1 is no longer charmed!"
+      },
+      "10": {
+        "name": "Sleep",
+        "message1": "%1 falls asleep!",
+        "message2": "%1 falls asleep!",
+        "message3": "%1 is sleeping.",
+        "message4": "%1 wakes up!"
+      },
+      "12": {
+        "name": "Paralysis",
+        "message1": "%1 is paralyzed and cannot move!",
+        "message2": "%1 is paralyzed!",
+        "message3": "%1 is paralyzed and cannot move!",
+        "message4": "%1 is no longer paralyzed!"
+      },
+      "13": {
+        "name": "Stun",
+        "message1": "%1 is stunned!",
+        "message2": "%1 is stunned!",
+        "message3": "%1 is still stunned!",
+        "message4": "%1 recovered!"
+      },
+      "15": {
+        "name": "HP Regen",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "16": {
+        "name": "MP Regen",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "17": {
+        "name": "TP Regen",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "18": {
+        "name": "Magic Reflection",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "19": {
+        "name": "Cover",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "20": {
+        "name": "Provoke",
+        "message1": "%1 became easier to target!",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "21": {
+        "name": "Hide",
+        "message1": "%1 became harder to target!",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "22": {
+        "name": "Counterattack",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "23": {
+        "name": "Iron Body",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "24": {
+        "name": "Half MP Cost",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "25": {
+        "name": "Fire Power",
+        "message1": "%1 is enveloped in flames!",
+        "message2": "%1 is enveloped in flames!",
+        "message3": "",
+        "message4": ""
+      },
+      "26": {
+        "name": "Ice Power",
+        "message1": "%1 is enveloped in ice.",
+        "message2": "%1 is enveloped in ice.",
+        "message3": "",
+        "message4": ""
+      },
+      "27": {
+        "name": "Thunder Power",
+        "message1": "%1 is enveloped in lightning.",
+        "message2": "%1 is enveloped in lightning.",
+        "message3": "",
+        "message4": ""
+      },
+      "29": {
+        "name": "Encounter Half",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "30": {
+        "name": "Double Drops",
+        "message1": "",
+        "message2": "",
+        "message3": "",
+        "message4": ""
+      },
+      "31": {
+        "name": "Anti-Hit-Kill Shield",
+        "message1": "%1 activated the Anti-Hit-Kill Shield!",
+        "message2": "%1 activated the Anti-Hit-Kill Shield!",
+        "message3": "",
+        "message4": "%1's Anti-Hit-Kill Shield faded."
+      },
+      "32": {
+        "name": "Bleed",
+        "message1": "%1 started bleeding!",
+        "message2": "%1 is bleeding!",
+        "message3": "",
+        "message4": "%1's bleeding stopped."
+      },
+      "33": {
+        "name": "Sylvanel Regeneration",
+        "message1": "%1 was enveloped by Sylvanel Regeneration!",
+        "message2": "%1 regenerates wounds!",
+        "message3": "",
+        "message4": "%1's Sylvanel Regeneration ended."
+      },
+      "34": {
+        "name": "Oni Shield",
+        "message1": "%1 was protected by the Oni Shield!",
+        "message2": "%1 was protected by the Oni Shield!",
+        "message3": "",
+        "message4": "%1's Oni Shield dissipated."
+      }
+    },
+    "armors": {
+      "1": {
+        "name": "-----Armor",
+        "description": ""
+      },
+      "2": {
+        "name": "Linen Clothes",
+        "description": "[General Armor] Light and breathable linen clothes."
+      },
+      "3": {
+        "name": "Leather Vest",
+        "description": "[General Armor] A vest made of tanned leather."
+      },
+      "4": {
+        "name": "Adventurer's Clothes",
+        "description": "[General Armor] Durable clothes capable of\nwithstanding arduous journeys."
+      },
+      "5": {
+        "name": "Hard Leather",
+        "description": "[General Armor] A vest made of leather stiffened\nwith resin."
+      },
+      "6": {
+        "name": "Brigandine",
+        "description": "[General Armor] Tanned leather armor\nreinforced with steel plates."
+      },
+      "8": {
+        "name": "Cloth Armor",
+        "description": "[Light Armor] Armor woven from thick, sturdy cloth."
+      },
+      "9": {
+        "name": "Leather Armor",
+        "description": "[Light Armor] Armor made from layered leather."
+      },
+      "10": {
+        "name": "Bronze Breastplate",
+        "description": "[Light Armor] A breastplate forged from bronze."
+      },
+      "11": {
+        "name": "Steel Breastplate",
+        "description": "[Light Armor] A breastplate forged from steel."
+      },
+      "12": {
+        "name": "Mithril Breastplate",
+        "description": "[Light Armor] A breastplate forged from mithril."
+      },
+      "13": {
+        "name": "Dragon Breastplate",
+        "description": "[Light Armor] A breastplate crafted from\ndragon scales."
+      },
+      "15": {
+        "name": "Bronze Armor",
+        "description": "[Heavy Armor] Armor forged from bronze."
+      },
+      "16": {
+        "name": "Steel Armor",
+        "description": "[Heavy Armor] Armor forged from steel."
+      },
+      "17": {
+        "name": "Mithril Armor",
+        "description": "[Heavy Armor] Armor forged from mithril."
+      },
+      "18": {
+        "name": "Dragon Armor",
+        "description": "[Heavy Armor] Armor forged from dragon scales."
+      },
+      "20": {
+        "name": "Cotton Robe",
+        "description": "[Magic Armor] Basic and widely used\ncotton robes."
+      },
+      "21": {
+        "name": "Silk Cloak",
+        "description": "[Magic Armor] A high-quality cloak\nwoven from silk."
+      },
+      "22": {
+        "name": "Tactician's Robe",
+        "description": "[Magic Armor] Robes inscribed with\nrunic sigils."
+      },
+      "23": {
+        "name": "Sage's Robe",
+        "description": "[Magic Armor] Robes interwoven with\nmagical power."
+      },
+      "24": {
+        "name": "Elemental Cloak",
+        "description": "[Magic Armor] A cloak imbued with\nthe power of spirits."
+      },
+      "26": {
+        "name": "-----Shields",
+        "description": ""
+      },
+      "27": {
+        "name": "Buckler",
+        "description": "[Small Shield] A small shield for deflecting\nattacks."
+      },
+      "28": {
+        "name": "Round Buckler",
+        "description": "[Small Shield] A round wooden shield\nreinforced with an iron rim."
+      },
+      "29": {
+        "name": "Spiked Buckler",
+        "description": "[Small Shield] A round shield fitted with\nspikes for offense."
+      },
+      "30": {
+        "name": "Mithril Buckler",
+        "description": "[Small Shield] A small shield forged from mithril."
+      },
+      "31": {
+        "name": "Dragon Buckler",
+        "description": "[Small Shield] A small shield crafted from\ndragon scales."
+      },
+      "33": {
+        "name": "Wooden Shield",
+        "description": "[Large Shield] A large, ordinary wooden shield."
+      },
+      "34": {
+        "name": "Bronze Shield",
+        "description": "[Large Shield] A large shield plated with bronze."
+      },
+      "35": {
+        "name": "Steel Shield",
+        "description": "[Large Shield] A large shield forged from steel."
+      },
+      "36": {
+        "name": "Mithril Shield",
+        "description": "[Large Shield] A large shield forged from mithril."
+      },
+      "37": {
+        "name": "Dragon Shield",
+        "description": "[Large Shield] A large shield crafted from\ndragon scales."
+      },
+      "39": {
+        "name": "Wooden Bracelet",
+        "description": "[Magic Armor] A bracelet enchanted\nwith protective magic."
+      },
+      "40": {
+        "name": "Bronze Bracelet",
+        "description": "[Magic Armor] A bracelet enchanted\nwith protective magic."
+      },
+      "41": {
+        "name": "Iron Bracelet",
+        "description": "[Magic Armor] A bracelet enchanted\nwith protective magic."
+      },
+      "42": {
+        "name": "Mithril Bracelet",
+        "description": "[Magic Armor] A bracelet enchanted\nwith protective magic."
+      },
+      "43": {
+        "name": "Dragon Bracelet",
+        "description": "[Magic Armor] A bracelet enchanted\nwith protective magic."
+      },
+      "45": {
+        "name": "-----Helms",
+        "description": ""
+      },
+      "46": {
+        "name": "Bandana",
+        "description": "[General Armor] A cloth headwear piece\nthat protects the brow."
+      },
+      "47": {
+        "name": "Leather Bandana",
+        "description": "[General Armor] A leather headwear piece\nthat protects the brow."
+      },
+      "48": {
+        "name": "Leather Hat",
+        "description": "[General Armor] A hat crafted from leather."
+      },
+      "49": {
+        "name": "Turban",
+        "description": "[General Armor] Thick cloth wrapped around\nthe head for protection."
+      },
+      "50": {
+        "name": "Feathered Hat",
+        "description": "[General Armor] A flamboyant hat adorned\nwith bird feathers."
+      },
+      "52": {
+        "name": "Leather Cap",
+        "description": "[Light Armor] Headgear crafted from\ntanned leather."
+      },
+      "53": {
+        "name": "Wooden Helm",
+        "description": "[Light Armor] A lightweight helm made of wood."
+      },
+      "54": {
+        "name": "Bronze Helm",
+        "description": "[Light Armor] A lightweight helm reinforced\nwith bronze plates."
+      },
+      "55": {
+        "name": "Iron Helm",
+        "description": "[Light Armor] A lightweight helm reinforced\nwith iron plates."
+      },
+      "56": {
+        "name": "Mithril Helm",
+        "description": "[Light Armor] A lightweight helm reinforced\nwith mithril."
+      },
+      "57": {
+        "name": "Dragon Helm",
+        "description": "[Light Armor] A lightweight helm reinforced\nwith dragon scales."
+      },
+      "59": {
+        "name": "Chain Coif",
+        "description": "[Heavy Armor] A hood woven from\ninterlocking metal rings."
+      },
+      "60": {
+        "name": "Bronze Greathelm",
+        "description": "[Heavy Armor] A helm forged from thick\nbronze plates."
+      },
+      "61": {
+        "name": "Iron Greathelm",
+        "description": "[Heavy Armor] A helm forged from thick\niron plates."
+      },
+      "62": {
+        "name": "Mithril Greathelm",
+        "description": "[Heavy Armor] A helm forged from mithril."
+      },
+      "63": {
+        "name": "Dragon Greathelm",
+        "description": "[Heavy Armor] A helm crafted from\ndragon scales."
+      },
+      "65": {
+        "name": "Pointed Hat",
+        "description": "[Magic Armor] A pointed tanned-leather hat\nwith a wide brim."
+      },
+      "66": {
+        "name": "Circlet",
+        "description": "[Magic Armor] A simple circlet enchanted\nwith protective magic."
+      },
+      "67": {
+        "name": "Silver Circlet",
+        "description": "[Magic Armor] A silver circlet enchanted\nwith protective magic."
+      },
+      "68": {
+        "name": "Gold Circlet",
+        "description": "[Magic Armor] A gold circlet enchanted\nwith protective magic."
+      },
+      "69": {
+        "name": "Mithril Circlet",
+        "description": "[Magic Armor] A mithril circlet enchanted\nwith protective magic."
+      },
+      "70": {
+        "name": "Master Circlet",
+        "description": "[Magic Armor] A sage's circlet enchanted\nwith protective magic."
+      },
+      "72": {
+        "name": "-----Accessories",
+        "description": ""
+      },
+      "73": {
+        "name": "Sacred Stone",
+        "description": "[Accessory] An amulet that increases Defense."
+      },
+      "74": {
+        "name": "Guard Ring",
+        "description": "[Accessory] A ring that increases Defense."
+      },
+      "75": {
+        "name": "Power Stone",
+        "description": "[Accessory] An amulet that increases Attack."
+      },
+      "76": {
+        "name": "Power Ring",
+        "description": "[Accessory] A ring that increases Attack."
+      },
+      "77": {
+        "name": "Speed Stone",
+        "description": "[Accessory] An amulet that increases Agility."
+      },
+      "78": {
+        "name": "Speed Ring",
+        "description": "[Accessory] A ring that increases Agility."
+      },
+      "79": {
+        "name": "Luck Stone",
+        "description": "[Accessory] An amulet that increases Luck."
+      },
+      "80": {
+        "name": "Luck Ring",
+        "description": "[Accessory] A ring that increases Luck."
+      },
+      "81": {
+        "name": "Magic Stone",
+        "description": "[Accessory] An amulet that increases M.Attack."
+      },
+      "82": {
+        "name": "Magic Ring",
+        "description": "[Accessory] A ring that increases M.Attack."
+      },
+      "83": {
+        "name": "Marksman Stone",
+        "description": "[Accessory] An amulet that increases\nHit Rate."
+      },
+      "84": {
+        "name": "Marksman Ring",
+        "description": "[Accessory] A ring that increases\nHit Rate."
+      },
+      "85": {
+        "name": "Master Stone",
+        "description": "[Accessory] An amulet that reduces MP consumption by 20%."
+      },
+      "86": {
+        "name": "Master Ring",
+        "description": "[Accessory] A ring that reduces MP consumption by 50%."
+      },
+      "88": {
+        "name": "Poison Ward",
+        "description": "[Accessory] A ring that helps prevent\nPoison and Paralysis."
+      },
+      "89": {
+        "name": "Super Poison Ward",
+        "description": "[Accessory] A ring that completely blocks\nPoison and Paralysis."
+      },
+      "91": {
+        "name": "Mind Ward",
+        "description": "[Accessory] A ring that helps prevent\nSleep, Silence, Confusion, Charm, and Rage."
+      },
+      "92": {
+        "name": "Super Mind Ward",
+        "description": "[Accessory] A ring that protects the wearer from\nSleep, Silence, Confusion, Charm, and Rage."
+      },
+      "94": {
+        "name": "Enemy Radar",
+        "description": "[Accessory] Increases the chance of landing\na preemptive strike."
+      },
+      "95": {
+        "name": "Warning Bell",
+        "description": "[Accessory] Prevents surprise attacks."
+      },
+      "96": {
+        "name": "TP Saver",
+        "description": "[Accessory] Allows you to carry over your TP\ninto the next battle."
+      },
+      "97": {
+        "name": "Spirit Ring",
+        "description": "[Accessory] Increases TP charge rate."
+      },
+      "98": {
+        "name": "MP Saver",
+        "description": "[Accessory] Reduces MP consumption rate."
+      },
+      "99": {
+        "name": "Elemental Ward",
+        "description": "[Accessory] Halves damage taken from Fire, Water,\nWind, and Earth attacks."
+      },
+      "100": {
+        "name": "Smart Glasses",
+        "description": "[Accessory] Sharpens vision and increases Hit Rate."
+      }
+    },
+    "skills": {
+      "1": {
+        "name": "Attack",
+        "description": "",
+        "message1": "%1 attacks!",
+        "message2": ""
+      },
+      "2": {
+        "name": "Guard",
+        "description": "",
+        "message1": "%1 guards.",
+        "message2": ""
+      },
+      "3": {
+        "name": "-----Reserved",
+        "description": "Space to insert something you want to display\nabove skills when opening the menu.",
+        "message1": "",
+        "message2": ""
+      },
+      "11": {
+        "name": "-----Enemy",
+        "description": "",
+        "message1": "",
+        "message2": ""
+      },
+      "12": {
+        "name": "Combo Attack",
+        "description": "Performs a series of attacks on one enemy.",
+        "message1": "%1 attacks!",
+        "message2": ""
+      },
+      "13": {
+        "name": "Dual Attack",
+        "description": "Performs a dual attack on a random enemy.",
+        "message1": "%1 attacks!",
+        "message2": ""
+      },
+      "14": {
+        "name": "Triple Attack",
+        "description": "Performs a triple attack on a random enemy.",
+        "message1": "%1 attacks!",
+        "message2": ""
+      },
+      "15": {
+        "name": "Escape",
+        "description": "The user flees from battle.",
+        "message1": "%1 flees.",
+        "message2": ""
+      },
+      "16": {
+        "name": "Wait and See",
+        "description": "Wait and see what happens.",
+        "message1": "%1 is waiting to see what happens.",
+        "message2": ""
+      },
+      "17": {
+        "name": "Drain Blood",
+        "description": "Absorbs HP from one enemy.",
+        "message1": "%1 drains blood!",
+        "message2": ""
+      },
+      "18": {
+        "name": "Meditate",
+        "description": "Restores the user's HP.",
+        "message1": "%1 meditates!",
+        "message2": ""
+      },
+      "19": {
+        "name": "Tranquilizer",
+        "description": "Pierces one enemy with paralyzing needles.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "20": {
+        "name": "Body Slam",
+        "description": "Deals damage and knocks the enemy off balance.",
+        "message1": "%1 uses Body Slam!",
+        "message2": ""
+      },
+      "21": {
+        "name": "Shock",
+        "description": "Deals Thunder damage and inflicts Paralysis.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "22": {
+        "name": "Slime",
+        "description": "Coats one enemy in slime and lowers their Agility.",
+        "message1": "%1 spits slime!",
+        "message2": ""
+      },
+      "23": {
+        "name": "Venom",
+        "description": "Sprays poison over one enemy and inflicts\nPoison.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "24": {
+        "name": "War Cry",
+        "description": "Rouses the user's fighting spirit and boosts\ntheir abilities.",
+        "message1": "%1 rouses their fighting spirit!",
+        "message2": ""
+      },
+      "25": {
+        "name": "Bizarre Dance",
+        "description": "Absorbs MP from one enemy.",
+        "message1": "%1 dances bizarrely!",
+        "message2": ""
+      },
+      "26": {
+        "name": "Petrify",
+        "description": "Glares at one enemy and paralyzes them.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "27": {
+        "name": "Eye Poke",
+        "description": "Blinds one enemy.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "28": {
+        "name": "Sandstorm",
+        "description": "Blinds all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "29": {
+        "name": "Flash",
+        "description": "Blinds all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "30": {
+        "name": "Toxic Fog",
+        "description": "Poisons all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "31": {
+        "name": "Lullaby",
+        "description": "Puts all enemies to Sleep.",
+        "message1": "%1 sings a Lullaby!",
+        "message2": ""
+      },
+      "32": {
+        "name": "Alluring Melody",
+        "description": "Charms all enemies.",
+        "message1": "%1 sings an Alluring Melody!",
+        "message2": ""
+      },
+      "33": {
+        "name": "Song of Silence",
+        "description": "Seals the magic of all enemies.",
+        "message1": "%1 sings a Song of Silence!",
+        "message2": ""
+      },
+      "34": {
+        "name": "Sonic Wave",
+        "description": "Confuses all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "35": {
+        "name": "Rock Throw",
+        "description": "Deals Earth damage to all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "36": {
+        "name": "Whirlwind",
+        "description": "Deals Wind damage to all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "37": {
+        "name": "Fire Breath",
+        "description": "Deals Fire damage to all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "38": {
+        "name": "Ice Breath",
+        "description": "Deals Ice damage to all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "39": {
+        "name": "Earthquake",
+        "description": "Deals Earth damage to all enemies.",
+        "message1": "%1 triggers an Earthquake!",
+        "message2": ""
+      },
+      "40": {
+        "name": "Tsunami",
+        "description": "Deals Water damage to all enemies.",
+        "message1": "%1 summons a Tsunami!",
+        "message2": ""
+      },
+      "41": {
+        "name": "Scratch",
+        "description": "Deals damage to one enemy.",
+        "message1": "%1 attacks!",
+        "message2": ""
+      },
+      "51": {
+        "name": "-----Basic Magic",
+        "description": "",
+        "message1": "",
+        "message2": ""
+      },
+      "52": {
+        "name": "Heal I",
+        "description": "Restores one ally's HP.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "53": {
+        "name": "Heal II",
+        "description": "Restores one ally's HP.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "54": {
+        "name": "Heal III",
+        "description": "Restores one ally's HP.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "56": {
+        "name": "Recover I",
+        "description": "Restores HP to all allies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "57": {
+        "name": "Recover II",
+        "description": "Restores HP to all allies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "58": {
+        "name": "Recover III",
+        "description": "Restores HP to all allies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "60": {
+        "name": "Cure I",
+        "description": "Cures Poison, Paralysis, or Sleep\non one ally.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "61": {
+        "name": "Cure II",
+        "description": "Cures all status ailments on one ally,\nexcept Knockout.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "62": {
+        "name": "Cure III",
+        "description": "Cures all status ailments on all allies,\nexcept Knockout.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "64": {
+        "name": "Revive I",
+        "description": "Revives a fallen ally.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "65": {
+        "name": "Revive II",
+        "description": "Revives a fallen ally and restores\na large amount of HP.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "71": {
+        "name": "Poison",
+        "description": "Poisons all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "72": {
+        "name": "Blind",
+        "description": "Blinds all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "73": {
+        "name": "Confuse",
+        "description": "Confuses all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "74": {
+        "name": "Silence",
+        "description": "Seals the magic of all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "75": {
+        "name": "Sleep",
+        "description": "Puts all enemies to Sleep.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "76": {
+        "name": "Paralyze",
+        "description": "Paralyzes all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "81": {
+        "name": "Bless Weapon",
+        "description": "Increases one ally's Attack.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "82": {
+        "name": "Curse Weapon",
+        "description": "Decreases all enemies' Attack.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "83": {
+        "name": "Bless Armor",
+        "description": "Increases one ally's Defense.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "84": {
+        "name": "Curse Armor",
+        "description": "Decreases all enemies' Defense.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "85": {
+        "name": "Bless Spirit",
+        "description": "Increases one ally's M.Attack.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "86": {
+        "name": "Curse Spirit",
+        "description": "Decreases all enemies' M.Attack.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "87": {
+        "name": "Divine Blessing",
+        "description": "Increases one ally's M.Defense.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "88": {
+        "name": "Divine Curse",
+        "description": "Decreases all enemies' M.Defense.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "89": {
+        "name": "Haste",
+        "description": "Increases one ally's Agility.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "90": {
+        "name": "Slow",
+        "description": "Decreases all enemies' Agility.\nCan stack up to 2 times.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "91": {
+        "name": "Life Drain",
+        "description": "Absorbs HP from one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "92": {
+        "name": "Mana Drain",
+        "description": "Absorbs MP from one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "99": {
+        "name": "Fire I",
+        "description": "Deals Fire damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "100": {
+        "name": "Fire II",
+        "description": "Deals Fire damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "101": {
+        "name": "Fire III",
+        "description": "Deals Fire damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "103": {
+        "name": "Flame I",
+        "description": "Deals Fire damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "104": {
+        "name": "Flame II",
+        "description": "Deals Fire damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "105": {
+        "name": "Flame III",
+        "description": "Deals Fire damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "107": {
+        "name": "Ice I",
+        "description": "Deals Ice damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "108": {
+        "name": "Ice II",
+        "description": "Deals Ice damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "109": {
+        "name": "Ice III",
+        "description": "Deals Ice damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "111": {
+        "name": "Blizzard I",
+        "description": "Deals Ice damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "112": {
+        "name": "Blizzard II",
+        "description": "Deals Ice damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "113": {
+        "name": "Blizzard III",
+        "description": "Deals Ice damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "115": {
+        "name": "Thunder I",
+        "description": "Deals Thunder damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "116": {
+        "name": "Thunder II",
+        "description": "Deals Thunder damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "117": {
+        "name": "Thunder III",
+        "description": "Deals Thunder damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "119": {
+        "name": "Spark I",
+        "description": "Deals Thunder damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "120": {
+        "name": "Spark II",
+        "description": "Deals Thunder damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "121": {
+        "name": "Spark III",
+        "description": "Deals Thunder damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "123": {
+        "name": "Water I",
+        "description": "Deals Water damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "124": {
+        "name": "Water II",
+        "description": "Deals Water damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "126": {
+        "name": "Wave I",
+        "description": "Deals Water damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "127": {
+        "name": "Wave II",
+        "description": "Deals Water damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "129": {
+        "name": "Stone I",
+        "description": "Deals Earth damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "130": {
+        "name": "Stone II",
+        "description": "Deals Earth damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "132": {
+        "name": "Quake I",
+        "description": "Deals Earth damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "133": {
+        "name": "Quake II",
+        "description": "Deals Earth damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "135": {
+        "name": "Wind I",
+        "description": "Deals Wind damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "136": {
+        "name": "Wind II",
+        "description": "Deals Wind damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "138": {
+        "name": "Tornado I",
+        "description": "Deals Wind damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "139": {
+        "name": "Tornado II",
+        "description": "Deals Wind damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "141": {
+        "name": "Holy I",
+        "description": "Deals Light damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "142": {
+        "name": "Holy II",
+        "description": "Deals Light damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "144": {
+        "name": "Starlight I",
+        "description": "Deals Light damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "145": {
+        "name": "Starlight II",
+        "description": "Deals Light damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "147": {
+        "name": "Shadow I",
+        "description": "Deals Darkness damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "148": {
+        "name": "Shadow II",
+        "description": "Deals Darkness damage to one enemy.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "150": {
+        "name": "Darkness I",
+        "description": "Deals Darkness damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "151": {
+        "name": "Darkness II",
+        "description": "Deals Darkness damage to all enemies.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "153": {
+        "name": "Blast I",
+        "description": "Deals damage to one enemy ignoring\nDefense.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "154": {
+        "name": "Blast II",
+        "description": "Deals damage to one enemy ignoring\nDefense.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "156": {
+        "name": "Nova I",
+        "description": "Deals damage to all enemies ignoring\nDefense.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "157": {
+        "name": "Nova II",
+        "description": "Deals damage to all enemies ignoring\nDefense.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "171": {
+        "name": "-----Swordsman Skills",
+        "description": "",
+        "message1": "",
+        "message2": ""
+      },
+      "172": {
+        "name": "Strong Attack",
+        "description": "Delivers a powerful strike to one enemy.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "173": {
+        "name": "Slash",
+        "description": "Attacks all enemies.",
+        "message1": "%1 slashes the enemies!",
+        "message2": ""
+      },
+      "174": {
+        "name": "Double Slash",
+        "description": "Attacks one enemy twice.",
+        "message1": "%1 performs a double attack!",
+        "message2": ""
+      },
+      "175": {
+        "name": "Willpower",
+        "description": "Rouses fighting spirit and increases Attack.\nCan stack up to 2 times.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "176": {
+        "name": "First Aid",
+        "description": "Restores one ally's HP.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "177": {
+        "name": "Maiden's Stance",
+        "description": "Delivers an ultra-powerful strike to one enemy.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "178": {
+        "name": "Whirling Crash",
+        "description": "Delivers a powerful attack to all enemies.",
+        "message1": "%1 cuts down the enemies!",
+        "message2": ""
+      },
+      "185": {
+        "name": "-----Priest & Mage Skills",
+        "description": "",
+        "message1": "",
+        "message2": ""
+      },
+      "186": {
+        "name": "Magic Barrier",
+        "description": "Increases Defense and M.Defense of all allies.\nCan stack up to 2 times.",
+        "message1": "%1 offered a prayer!",
+        "message2": ""
+      },
+      "187": {
+        "name": "Spell Boost",
+        "description": "Greatly increases the user's M.Attack\nfor 5 turns.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "188": {
+        "name": "Rally",
+        "description": "Rouses all allies' fighting spirit and increases\nAttack. Can stack up to 2 times.",
+        "message1": "%1 rallied the party!",
+        "message2": ""
+      },
+      "189": {
+        "name": "Meteor",
+        "description": "Deals damage to all enemies ignoring\nDefense.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "190": {
+        "name": "Fire Weapon",
+        "description": "Imbues weapon with Fire for 5 turns.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "191": {
+        "name": "Ice Weapon",
+        "description": "Imbues weapon with Ice for 5 turns.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "192": {
+        "name": "Thunder Weapon",
+        "description": "Imbues weapon with Thunder for 5 turns.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "193": {
+        "name": "Magic Mirror",
+        "description": "Reflects magical attacks aimed at the user\nfor 5 turns.",
+        "message1": "%1 casts %2!",
+        "message2": ""
+      },
+      "195": {
+        "name": "-----Knight Skills",
+        "description": "",
+        "message1": "",
+        "message2": ""
+      },
+      "196": {
+        "name": "Protect",
+        "description": "Automatically protects allies with low HP\nfor one turn.",
+        "message1": "%1 protects the party!",
+        "message2": ""
+      },
+      "197": {
+        "name": "Falcon Strike",
+        "description": "Strikes one enemy faster than\nany other action.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "198": {
+        "name": "Double Thrust",
+        "description": "Strikes one enemy twice.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "199": {
+        "name": "Armor Piercer",
+        "description": "Deals damage to all enemies ignoring\nDefense.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "200": {
+        "name": "Battle Cry",
+        "description": "Rouses all allies' fighting spirit and increases\nAttack. Can stack up to 2 times.",
+        "message1": "%1 let out a battle cry!",
+        "message2": ""
+      },
+      "201": {
+        "name": "Windmill",
+        "description": "Attacks all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "202": {
+        "name": "Clear Mind",
+        "description": "Slightly increases the user's TP.",
+        "message1": "%1 cleared their mind!",
+        "message2": ""
+      },
+      "203": {
+        "name": "Wild Charge",
+        "description": "Performs 4 attacks on random enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "205": {
+        "name": "-----Rogue Skills",
+        "description": "",
+        "message1": "",
+        "message2": ""
+      },
+      "206": {
+        "name": "Eye Poke",
+        "description": "Blinds one enemy.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "207": {
+        "name": "Warm Up",
+        "description": "Increases the user's Agility.",
+        "message1": "%1 began %2!",
+        "message2": ""
+      },
+      "208": {
+        "name": "Dazzle",
+        "description": "Blinds all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "209": {
+        "name": "Keen Eye",
+        "description": "Increases item drops and gold earned in battle\nfor a period of time.",
+        "message1": "%1 carefully surveys the surroundings.",
+        "message2": ""
+      },
+      "210": {
+        "name": "Wind Call",
+        "description": "Deals Wind damage to all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "211": {
+        "name": "Hide",
+        "description": "Makes the user harder to target.",
+        "message1": "%1 hid in the shadows.",
+        "message2": ""
+      },
+      "215": {
+        "name": "-----Martial Artist Skills",
+        "description": "",
+        "message1": "",
+        "message2": ""
+      },
+      "216": {
+        "name": "Leg Sweep",
+        "description": "Deals damage and knocks all enemies\noff balance.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "217": {
+        "name": "Qigong",
+        "description": "Cures the user of weakened conditions.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "218": {
+        "name": "Roundhouse Kick",
+        "description": "Deals massive damage to all enemies.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "219": {
+        "name": "Tiger Dance",
+        "description": "Deals damage to one enemy ignoring\nDefense.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "225": {
+        "name": "-----Archer Skills",
+        "description": "",
+        "message1": "",
+        "message2": ""
+      },
+      "226": {
+        "name": "Precise Shot",
+        "description": "Decreases one enemy's Attack and Defense.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "227": {
+        "name": "Stunning Shot",
+        "description": "Fires at all enemies' feet\nand knocks them off balance.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "228": {
+        "name": "Barrage Shot",
+        "description": "Deals damage to one enemy 5 times.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "229": {
+        "name": "Arrow Rain",
+        "description": "Deals damage to all enemies twice.",
+        "message1": "%1 uses %2!",
+        "message2": ""
+      },
+      "236": {
+        "name": "Seal of Regalia: Anti-Hit-Kill Shield",
+        "description": "Raises an arcane Regalia barrier on the user for 4 turns, preventing instant-death blows (survives at 1 HP).",
+        "message1": "%1 invokes %2!",
+        "message2": ""
+      },
+      "237": {
+        "name": "Seal of Feralis: Bloodied Strike",
+        "description": "Delivers a fierce strike dealing physical damage and inflicting Bleed for 5 turns (-10% HP per turn).",
+        "message1": "%1 unleashes %2!",
+        "message2": ""
+      },
+      "238": {
+        "name": "Seal of Sylvanel: Regeneration",
+        "description": "Invokes Sylvanel's vital blessing on the user, restoring 15% of Max HP per turn for 3 turns.",
+        "message1": "%1 channels %2!",
+        "message2": ""
+      },
+      "239": {
+        "name": "Seal of Celestia: Swift Light",
+        "description": "Fires a beam of sacred Light at one enemy and increases the user's Agility for 4 turns.",
+        "message1": "%1 unleashes %2!",
+        "message2": ""
+      },
+      "240": {
+        "name": "Seal of the Oni Lands: Purify + Shield",
+        "description": "Purifies all negative effects on the user and raises the Oni Shield for 4 turns (-30% physical and magic damage taken).",
+        "message1": "%1 awakens %2!",
+        "message2": ""
+      },
+      "241": {
+        "name": "Seal of Eldorath: King's Will",
+        "description": "[Passive] Legacy of the 1st Great King. Once per battle, upon falling, automatically revives with 100% HP.",
+        "message1": "",
+        "message2": ""
+      },
+      "242": {
+        "name": "Arcane Sentence",
+        "description": "A lethal arcane blow condemning the target to instant death.",
+        "message1": "%1 proclaims %2!",
+        "message2": ""
+      },
+      "243": {
+        "name": "Healing Prayer",
+        "description": "Invokes divine light to restore one ally's HP.",
+        "message1": " chants a healing prayer!",
+        "message2": ""
+      },
+      "244": {
+        "name": "Restoring Light",
+        "description": "Bathes the entire party in sacred light, restoring HP.",
+        "message1": " invokes Restoring Light!",
+        "message2": ""
+      },
+      "245": {
+        "name": "Sacred Light",
+        "description": "Fires a beam of divine light at one enemy.",
+        "message1": " casts Sacred Light!",
+        "message2": ""
+      },
+      "246": {
+        "name": "Goddess's Blessing",
+        "description": "Increases Defense and M.Defense of the entire party for 4 turns.",
+        "message1": " invokes the Goddess's Blessing!",
+        "message2": ""
+      }
+    }
+  },
+  "maps": {
+    "Map001": {
+      "displayName": "Aethelis",
+      "events": {
+        "ev2.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Dividing River — The bridge leads to eastern Regalia."
+            ]
+          }
+        },
+        "ev3.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Crossing Village — Under construction (Act I: quest for",
+              "the Capital Access Letter)."
+            ]
+          }
+        },
+        "ev4.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Capital of Regalia — Under construction (Act I)."
+            ]
+          }
+        }
+      }
+    },
+    "Map002": {
+      "displayName": "",
+      "events": {
+        "ev1.p0": {
+          "c5": {
+            "type": "text",
+            "lines": [
+              "Before beginning your journey, choose the",
+              "protagonist's name."
+            ]
+          },
+          "c14": {
+            "type": "text",
+            "lines": [
+              "Coming home late again tonight? More overtime?"
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "Unfortunately, yes. We delivered the project last night,",
+              "but I have to stay late today to put out the early",
+              "post-launch fires. You know how the office crew is…",
+              "if I'm not watching over everything, it all"
+            ]
+          },
+          "c21": {
+            "type": "text",
+            "lines": [
+              "falls apart."
+            ]
+          },
+          "c23": {
+            "type": "text",
+            "lines": [
+              "(Strange… why is she asking me that now? For months",
+              "she's barely even looked at me when I get home, let",
+              "alone cared what time I walk through the door.)"
+            ]
+          },
+          "c27": {
+            "type": "text",
+            "lines": [
+              "Just hang in there a little longer, okay? I love you.",
+              "Now that this project is finally out the door, I promise",
+              "I'll take some time off and devote myself to you much",
+              "more. We really need that."
+            ]
+          },
+          "c32": {
+            "type": "text",
+            "lines": [
+              "Silence. She doesn't answer — she simply turns around",
+              "and walks back inside. \\N[1] sighs, straightens his tie, and leaves."
+            ]
+          }
+        },
+        "ev1.p1": {
+          "c4": {
+            "type": "text",
+            "lines": [
+              "Have a seat, \\N[1]. I'll be direct because I hate wasting",
+              "time: unfortunately, you're fired."
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "What?! Wait… this has to be a joke! I poured my blood",
+              "into this company! I pulled all-nighters, slept in this",
+              "office, did the work of three people to deliver that",
+              "project on time! Even the owner herself"
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "praised me just last week!"
+            ]
+          },
+          "c14": {
+            "type": "text",
+            "lines": [
+              "And that is the exact reason you're out, \\N[1]."
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "What do you mean?!"
+            ]
+          },
+          "c18": {
+            "type": "text",
+            "lines": [
+              "You're too efficient… and far too naive. I only kept",
+              "you around because I needed someone desperate enough",
+              "to finish that delivery without complaining. Now that",
+              "the project is done, you've become a direct threat"
+            ]
+          },
+          "c23": {
+            "type": "text",
+            "lines": [
+              "to my position. Life isn't fair, kid."
+            ]
+          },
+          "c25": {
+            "type": "text",
+            "lines": [
+              "The owner will never stand for this! I'm going to talk",
+              "to her right now!"
+            ]
+          },
+          "c28": {
+            "type": "text",
+            "lines": [
+              "Good luck with that. She's traveling abroad and won't",
+              "be back until next month. By then, any well-written",
+              "excuse in your termination report will be enough for",
+              "her to forget your name."
+            ]
+          },
+          "c34": {
+            "type": "text",
+            "lines": [
+              "Security, come escort \\N[1] out of the building. Now."
+            ]
+          },
+          "c40": {
+            "type": "text",
+            "lines": [
+              "Security throws him out of the building, scattering",
+              "his belongings across the sidewalk."
+            ]
+          },
+          "c47": {
+            "type": "text",
+            "lines": [
+              "To hell with that place… It's fine. I have savings,",
+              "I'll find something else later. At least now… I'll",
+              "finally be able to devote my time to my wife."
+            ]
+          }
+        },
+        "ev1.p2": {
+          "c5": {
+            "type": "text",
+            "lines": [
+              "(Why are all the lights off? And… whose clothes are",
+              "these thrown on the floor?)"
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "Muffled sounds come from the bedroom. \\N[1] slowly sets",
+              "the bouquet down and opens the door…"
+            ]
+          },
+          "c22": {
+            "type": "text",
+            "lines": [
+              "You?! You fired me today on purpose… just so you could",
+              "come to my house?! And you… after everything I did",
+              "for us?! Why?!"
+            ]
+          },
+          "c26": {
+            "type": "text",
+            "lines": [
+              "Don't flatter yourself, \\N[1]. We've been seeing each",
+              "other for a long time. I just needed to make sure you",
+              "wouldn't get in the way anymore."
+            ]
+          },
+          "c30": {
+            "type": "text",
+            "lines": [
+              "Stop making a scene, \\N[1]. Have you looked at yourself?",
+              "Now you're just a pathetic unemployed loser. Wake up:",
+              "I never really loved you. I married you because it was",
+              "convenient, because you worked like a dog and"
+            ]
+          },
+          "c35": {
+            "type": "text",
+            "lines": [
+              "paid all the bills without asking questions."
+            ]
+          },
+          "c37": {
+            "type": "text",
+            "lines": [
+              "I spent years working myself to death for you…"
+            ]
+          },
+          "c39": {
+            "type": "text",
+            "lines": [
+              "And even then, being around you was boring as hell. You",
+              "were always a doormat — at the office and inside this",
+              "house. At least your boss knows how to treat a real",
+              "woman… and has a future. Grab your things and"
+            ]
+          },
+          "c44": {
+            "type": "text",
+            "lines": [
+              "get out of here. You're good for nothing anymore."
+            ]
+          },
+          "c46": {
+            "type": "text",
+            "lines": [
+              "The boss chuckles softly as she turns her face away,",
+              "ignoring \\N[1] completely. Without another word, he",
+              "turns his back and walks out."
+            ]
+          }
+        },
+        "ev1.p3": {
+          "c5": {
+            "type": "text",
+            "lines": [
+              "A whole life swallowing my pride… smiling at rotten",
+              "people… killing myself for a woman who was disgusted by",
+              "me. For what? To end up with no job, no home, nothing.",
+              "What a joke of a life… If I have to keep existing"
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "like this, I'm better off ending it all tonight."
+            ]
+          },
+          "c30": {
+            "type": "text",
+            "lines": [
+              "I always lived for others… for my boss, the company,",
+              "for her… and never did a single thing I truly wanted.",
+              "If there is any God out there… anyone at all… give me",
+              "a second chance. I want to truly live. I want to"
+            ]
+          },
+          "c35": {
+            "type": "text",
+            "lines": [
+              "be with many women, live a real adventure, stay far",
+              "away from offices, and do exactly whatever my own",
+              "heart desires…"
+            ]
+          },
+          "c43": {
+            "type": "text",
+            "lines": [
+              "I was searching… for someone with a will strong enough",
+              "to cross the planes… And in the midst of the darkness,",
+              "I heard your voice."
+            ]
+          },
+          "c47": {
+            "type": "text",
+            "lines": [
+              "Who are you…? Did I die?"
+            ]
+          },
+          "c49": {
+            "type": "text",
+            "lines": [
+              "Your desires reached the last vestige of my magic. I",
+              "can grant you the potential to claim everything you",
+              "asked for… freedom, power, women, a life that is truly",
+              "your own. In"
+            ]
+          },
+          "c54": {
+            "type": "text",
+            "lines": [
+              "return… I need you to help my world."
+            ]
+          },
+          "c56": {
+            "type": "text",
+            "lines": [
+              "I accept! No matter what it takes, I accept!"
+            ]
+          },
+          "c63": {
+            "type": "text",
+            "lines": [
+              "I don't have much time… my strength is fading.",
+              "Listen closely: seek the truth… begin in Regalia…"
+            ]
+          },
+          "c67": {
+            "type": "text",
+            "lines": [
+              "…do not believe… the lie…"
+            ]
+          }
+        }
+      }
+    },
+    "Map003": {
+      "displayName": "",
+      "events": {}
+    },
+    "Map004": {
+      "displayName": "",
+      "events": {
+        "ev1.p0": {
+          "c41": {
+            "type": "text",
+            "lines": [
+              "A giant tree rotted at its base gives way with a",
+              "thunderous crash, dragging logs and boulders down the",
+              "slope… Father and son lie motionless on the ground."
+            ]
+          },
+          "c59": {
+            "type": "text",
+            "lines": [
+              "(A subtle glow envelops the young man's body. He gasps",
+              "for air and awakens… Memories of his past life merge",
+              "with those of the young woodcutter: \\N[1] is now alive",
+              "in Aethelis.)"
+            ]
+          }
+        },
+        "ev3.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Logs and boulders that tumbled down the slope… This is",
+              "where my new life in Aethelis began."
+            ]
+          }
+        },
+        "ev4.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Logs and boulders that tumbled down the slope… This is",
+              "where my new life in Aethelis began."
+            ]
+          }
+        },
+        "ev7.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "You are already carrying a bundle of Dry",
+              "Firewood."
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "You gathered a sturdy bundle of Dry Firewood."
+            ]
+          }
+        },
+        "ev8.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "You are already carrying fresh Field",
+              "Herbs."
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "You picked aromatic Field Herbs."
+            ]
+          }
+        },
+        "ev9.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "You are already carrying Raw Iron",
+              "Ore."
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "You mined chunks of Raw Iron Ore."
+            ]
+          }
+        },
+        "ev10.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "\\N[1], help! These two",
+              "blocked the firewood road!"
+            ]
+          },
+          "c4": {
+            "type": "text",
+            "lines": [
+              "Out of the way, kid! We just want to take",
+              "the firewood... and have a little chat with",
+              "your sister."
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "Don't you lay a finger on \\N[10]!"
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "Damn! This kid knows how to fight! Let's get",
+              "out of here!"
+            ]
+          },
+          "c14": {
+            "type": "text",
+            "lines": [
+              "You did it, \\N[1]! Thank you for",
+              "protecting me!"
+            ]
+          }
+        },
+        "ev11.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Fresh footprints in the dirt… and broken",
+              "branches. Someone took Liora east,",
+              "toward the ravine."
+            ]
+          }
+        },
+        "ev12.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The remains of a campfire, still warm…",
+              "Bandits camped here not long ago.",
+              "The cave entrance must be right",
+              "up ahead!"
+            ]
+          }
+        },
+        "ev13.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "A dark cave beneath the ravine…",
+              "Better not go in without a reason."
+            ]
+          }
+        }
+      }
+    },
+    "Map005": {
+      "displayName": "",
+      "events": {
+        "ev1.p0": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "May the light guide the soul of this good",
+              "man. He worked hard every single day for",
+              "our village and to provide for his family.",
+              "His sacrifice and his kindness"
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "will never be forgotten by those left",
+              "behind. Rest in peace."
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "My love… how are we going to go on",
+              "without you…? Thank goodness at least",
+              "\\N[1] survived… I couldn't bear losing",
+              "both of you…"
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "Father… I'm going to miss you so much…",
+              "\\N[1], what are we going to do now?"
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "Don't worry. I'm here now. I'll take",
+              "care of this family… and I'm going to",
+              "live this life like I never lived before."
+            ]
+          }
+        },
+        "ev9.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "It still hurts so much, \\N[1]… but knowing",
+              "you're standing strong beside us gives me",
+              "strength. Rest whenever you need to."
+            ]
+          }
+        },
+        "ev10.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The whole village respected Dad so much,",
+              "\\N[1]. If you need to head into the forest",
+              "or take the southern road, please be",
+              "very careful!"
+            ]
+          }
+        },
+        "ev11.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The doors of the church and my prayers",
+              "will always be open to your family, \\N[1].",
+              "May the light guide your steps across",
+              "Regalia."
+            ]
+          }
+        },
+        "ev12.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "My condolences for your father, young man.",
+              "To the north lies the forest slope, and",
+              "following the southern road leads out to",
+              "the plains of Regalia."
+            ]
+          }
+        },
+        "ev23.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Phew... this garden plot out back",
+              "never gives me a break. I don't even know",
+              "how I'm supposed to have energy for",
+              "anything else at the end of the day."
+            ]
+          }
+        }
+      }
+    },
+    "Map006": {
+      "displayName": "",
+      "events": {}
+    },
+    "Map007": {
+      "displayName": "Family Home — Ground Floor",
+      "events": {
+        "ev3.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The basement is dark and locked.",
+              "Better talk to my mother",
+              "first."
+            ]
+          }
+        },
+        "ev4.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before talking, choose your mother's name",
+              "(or confirm the default)."
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "Good morning, \\N[1]. Your father never",
+              "liked talking about it… but before he",
+              "was a woodcutter, he used to be an",
+              "adventurer."
+            ]
+          },
+          "c13": {
+            "type": "text",
+            "lines": [
+              "He always said that if anything ever",
+              "happened to him, he wanted you to",
+              "inherit what he left behind."
+            ]
+          },
+          "c17": {
+            "type": "text",
+            "lines": [
+              "At the back of the basement is a chest he",
+              "locked himself. Nobody has gone down there",
+              "in years… there might be rats. Please be",
+              "careful."
+            ]
+          }
+        },
+        "ev4.p1": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before talking, choose your mother's name",
+              "(or confirm the default)."
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "The basement stairs are in the eastern",
+              "corner of the room. Be very careful down",
+              "there, \\N[1]."
+            ]
+          }
+        },
+        "ev4.p2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before talking, choose your mother's name",
+              "(or confirm the default)."
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "You cleared out the basement and found",
+              "your father's chest… Thank you, my",
+              "son."
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "Your father would be so proud of you,",
+              "\\N[1]."
+            ]
+          },
+          "c15": {
+            "type": "text",
+            "lines": [
+              "(She smiles warmly, her cheeks faintly",
+              "flushed with happiness.)"
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "With you looking after the house and",
+              "walking this path, I feel like we'll be",
+              "alright. Whenever you'd like, take a walk",
+              "around the village."
+            ]
+          }
+        },
+        "ev4.p3": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "How wonderful, \\N[1]! This dry firewood",
+              "will keep the house warm all night",
+              "long."
+            ]
+          },
+          "c6": {
+            "type": "text",
+            "lines": [
+              "Take this for your travels, my",
+              "son."
+            ]
+          },
+          "c14": {
+            "type": "text",
+            "lines": [
+              "If you can, bring some Field Herbs from",
+              "the edge of the forest too so I can make",
+              "a hearty stew."
+            ]
+          },
+          "c21": {
+            "type": "text",
+            "lines": [
+              "Son, we're almost out of firewood. Could",
+              "you gather some Dry Firewood at the",
+              "southern edge of the forest north of the",
+              "village?"
+            ]
+          }
+        },
+        "ev4.p4": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "These herbs are so fresh! Their scent has",
+              "already brightened up the whole",
+              "kitchen."
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "I have one last favor: stop by the Church,",
+              "speak with the Priest to see if he needs",
+              "anything, and then come back so we can",
+              "have dinner"
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "together."
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "I still need Field Herbs for the stew,",
+              "\\N[1]. You can find them right at the",
+              "southern entrance of the forest."
+            ]
+          }
+        },
+        "ev4.p5": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "You already spoke with the Priest and even",
+              "helped out at the church? I'm so proud to",
+              "see the man you're becoming."
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "That evening, \\N[1], \\N[9], and \\N[10] have",
+              "dinner together by the hearth. For the first",
+              "time since the funeral, the house is filled",
+              "with warmth and gentle laughter."
+            ]
+          },
+          "c15": {
+            "type": "text",
+            "lines": [
+              "Thank you for taking care of both of us,",
+              "\\N[1]. Keep this potion with you."
+            ]
+          },
+          "c24": {
+            "type": "text",
+            "lines": [
+              "Go to the village Church and help the",
+              "Priest with whatever he needs first, then",
+              "come back so we can have dinner",
+              "together."
+            ]
+          }
+        },
+        "ev4.p6": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The house is in good order thanks to you,",
+              "\\N[1]. If you have spare time, check on",
+              "\\N[10], Ravena, the Priest, and the",
+              "neighbors around the village."
+            ]
+          }
+        },
+        "ev5.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before continuing, choose what you'd like to",
+              "call your sister:"
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "Talk to \\N[9] first, brother. She wanted",
+              "to ask for your help with the",
+              "basement."
+            ]
+          }
+        },
+        "ev5.p1": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before continuing, choose what you'd like to",
+              "call your sister:"
+            ]
+          },
+          "c9": {
+            "type": "text",
+            "lines": [
+              "Thank you, \\N[1]! With these supplies",
+              "from the inn, the pantry will last us all",
+              "week."
+            ]
+          },
+          "c18": {
+            "type": "text",
+            "lines": [
+              "Now we just need some Field Herbs to make",
+              "compresses for \\N[9]'s hands."
+            ]
+          },
+          "c25": {
+            "type": "text",
+            "lines": [
+              "Brother, could you fetch a Bundle of",
+              "Supplies over at Ravena's Inn? The crate",
+              "is right by the entrance to the main",
+              "hall."
+            ]
+          }
+        },
+        "ev5.p2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before continuing, choose what you'd like to",
+              "call your sister:"
+            ]
+          },
+          "c9": {
+            "type": "text",
+            "lines": [
+              "Perfect! You always get things done so",
+              "quickly, \\N[1]."
+            ]
+          },
+          "c17": {
+            "type": "text",
+            "lines": [
+              "Brother, I need to head up to the forest",
+              "entrance to the north to gather more",
+              "firewood. There have been some shady guys",
+              "hanging around there — could you"
+            ]
+          },
+          "c22": {
+            "type": "text",
+            "lines": [
+              "meet me at the Forest entrance?"
+            ]
+          },
+          "c25": {
+            "type": "text",
+            "lines": [
+              "If you pass by the forest entrance, please",
+              "bring back Field Herbs so I can make",
+              "compresses for \\N[9]."
+            ]
+          }
+        },
+        "ev5.p3": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before continuing, choose what you'd like to",
+              "call your sister:"
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "Let's head to the southern Forest entrance",
+              "north of the village for the firewood.",
+              "Stay alert — word is there are brutes",
+              "prowling the road."
+            ]
+          }
+        },
+        "ev5.p4": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before continuing, choose what you'd like to",
+              "call your sister:"
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "I'm so glad you were with me on the",
+              "firewood road, \\N[1]. You fought so",
+              "bravely! I'm not scared anymore with you",
+              "around."
+            ]
+          }
+        },
+        "ev6.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before talking, choose your mother's name",
+              "(or confirm the default)."
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "Good morning, \\N[1]. Your father never",
+              "liked talking about it… but before he",
+              "was a woodcutter, he used to be an",
+              "adventurer."
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "He always said that if anything ever",
+              "happened to him, he wanted you to",
+              "inherit what he left behind."
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "At the back of the basement is a chest he",
+              "locked himself. Nobody has gone down there",
+              "in years… there might be rats. Please be",
+              "careful."
+            ]
+          }
+        },
+        "ev7.p0": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "\\N[1]! Forgive me for knocking so early,",
+              "but it's urgent…"
+            ]
+          },
+          "c5": {
+            "type": "text",
+            "lines": [
+              "Liora went into the forest last night to",
+              "gather moon-herbs and never came back.",
+              "There are rumors of bandits nearby… I have",
+              "a terrible feeling about this."
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "The hunters and mercenaries still haven't",
+              "returned from the search by the bridge.",
+              "Could you head into the forest and see if",
+              "you can find her?"
+            ]
+          },
+          "c15": {
+            "type": "text",
+            "lines": [
+              "Leave it to me, Priest. I'm heading into",
+              "the forest right now!"
+            ]
+          }
+        }
+      }
+    },
+    "Map008": {
+      "displayName": "Family Home — Upper Floor",
+      "events": {
+        "ev1.p0": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "The night after the funeral passed slowly."
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "I'm really here… in Aethelis.",
+              "Today is mine."
+            ]
+          }
+        }
+      }
+    },
+    "Map009": {
+      "displayName": "Family Home — Basement",
+      "events": {
+        "ev2.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Watch your step on the stairs, \\N[1]!",
+              "Your father's chest is all the way in the",
+              "back, behind the old bookshelf."
+            ]
+          }
+        },
+        "ev3.p0": {
+          "c6": {
+            "type": "text",
+            "lines": [
+              "You opened your father's chest and received a",
+              "Short Sword and Leather Vest! (Automatically",
+              "equipped on \\N[1].)"
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "There is a folded note at the bottom of the",
+              "chest: \"For my son, when the time comes to",
+              "choose your own path. — Father.\""
+            ]
+          },
+          "c15": {
+            "type": "text",
+            "lines": [
+              "What was that noise…? Rats! Good thing",
+              "I grabbed my father's sword first."
+            ]
+          }
+        },
+        "ev3.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Your father's chest is empty."
+            ]
+          }
+        },
+        "ev4.p1": {
+          "c6": {
+            "type": "text",
+            "lines": [
+              "There, that was the last one. The basement",
+              "is clear! I'll go back up and tell",
+              "\\N[9]."
+            ]
+          }
+        },
+        "ev5.p1": {
+          "c6": {
+            "type": "text",
+            "lines": [
+              "There, that was the last one. The basement",
+              "is clear! I'll go back up and tell",
+              "\\N[9]."
+            ]
+          }
+        }
+      }
+    },
+    "Map010": {
+      "displayName": "Inn",
+      "events": {
+        "ev3.p0": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "Oh, before I forget: I heard your neighbor",
+              "Clarice is looking for an Invigorating",
+              "Tonic for her husband. Take this flask on"
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "the house, handsome."
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "Look who came back carrying the whole",
+              "bundle without even breaking a sweat...",
+              "I've always had a soft spot for brave and",
+              "helpful young men, \\N[1]."
+            ]
+          },
+          "c26": {
+            "type": "text",
+            "lines": [
+              "If you want another little treat from me,",
+              "bring some Dry Firewood from the forest to",
+              "keep my fireplace burning tonight."
+            ]
+          },
+          "c34": {
+            "type": "text",
+            "lines": [
+              "Well, well... look who grew up into quite",
+              "the fine young man. Welcome to my inn,",
+              "\\N[1]."
+            ]
+          },
+          "c38": {
+            "type": "text",
+            "lines": [
+              "I've always liked brave young men... and",
+              "I could use a strong pair of arms around",
+              "here. Grab the Bundle of Supplies from the",
+              "crate near the door"
+            ]
+          },
+          "c43": {
+            "type": "text",
+            "lines": [
+              "and bring it over to the counter for me?"
+            ]
+          }
+        },
+        "ev3.p1": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "Oh, before I forget: here's the",
+              "Invigorating Tonic Clarice asked for.",
+              "Consider it a gift from me, darling."
+            ]
+          },
+          "c13": {
+            "type": "text",
+            "lines": [
+              "Wonderful work, \\N[1]. The crowd has",
+              "already thinned out... step behind the",
+              "counter for a minute, I want to thank you",
+              "properly."
+            ]
+          },
+          "c24": {
+            "type": "text",
+            "lines": [
+              "I knew I could count on a brave young man",
+              "like you. You made my whole evening worth",
+              "it — come back anytime you want more work,",
+              "darling."
+            ]
+          },
+          "c35": {
+            "type": "text",
+            "lines": [
+              "Early tomorrow I'll need fresh Field Herbs",
+              "for my special seasoning. Could you bring",
+              "some for me?"
+            ]
+          },
+          "c40": {
+            "type": "text",
+            "lines": [
+              "I'm still waiting on that Dry Firewood for",
+              "the fireplace, \\N[1]. I promise the reward",
+              "will be worth the trip."
+            ]
+          }
+        },
+        "ev3.p2": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "Here's the Invigorating Tonic for Clarice,",
+              "darling."
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "What a lovely aroma... you're talented at",
+              "everything you do, aren't you?"
+            ]
+          },
+          "c20": {
+            "type": "text",
+            "lines": [
+              "To wrap up our little errands in style,",
+              "bring me a scented Consecrated Candle —",
+              "the priestess Liora over at the church",
+              "always"
+            ]
+          },
+          "c25": {
+            "type": "text",
+            "lines": [
+              "makes wonderful ones. Afterward, I'd like",
+              "to talk with you in the private room."
+            ]
+          },
+          "c30": {
+            "type": "text",
+            "lines": [
+              "I still need those Field Herbs, \\N[1].",
+              "You'll find them right at the entrance to",
+              "the forest."
+            ]
+          }
+        },
+        "ev3.p3": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "Here's the Invigorating Tonic for Clarice,",
+              "darling."
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "You really brought the candle... Come with",
+              "me to the private room in the back, \\N[1].",
+              "My shift ended early tonight."
+            ]
+          },
+          "c24": {
+            "type": "text",
+            "lines": [
+              "That was an unforgettable night, \\N[1].",
+              "When you leave for the big city, don't",
+              "forget the innkeeper who took such good",
+              "care of"
+            ]
+          },
+          "c29": {
+            "type": "text",
+            "lines": [
+              "you around here."
+            ]
+          },
+          "c38": {
+            "type": "text",
+            "lines": [
+              "Ask Liora at the Church for a Consecrated",
+              "Candle and bring it to me, darling. The",
+              "private room is already waiting."
+            ]
+          }
+        },
+        "ev3.p4": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "Need the Invigorating Tonic for Clarice?",
+              "Go right ahead and take it, darling."
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "My door and my counter are always open for",
+              "you, \\N[1]. Take care out on the roads,",
+              "alright?"
+            ]
+          }
+        },
+        "ev4.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "You are already carrying a Bundle of",
+              "Supplies."
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "You picked up a neatly packed Bundle of",
+              "Supplies."
+            ]
+          }
+        }
+      }
+    },
+    "Map011": {
+      "displayName": "Church",
+      "events": {
+        "ev2.p0": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "May the Goddess bless your hands, \\N[1].",
+              "These herbs will ease the fever of the",
+              "village elders."
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "Now I ask another favor: speak with the",
+              "priestess Liora in the sacristy to the",
+              "left and bring me a Consecrated Candle for",
+              "the altar."
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "Peace be with you, \\N[1]. I see an",
+              "uncommon strength in your eyes — perhaps",
+              "even the call of the ancient Fragments of",
+              "the Goddess that watch over the"
+            ]
+          },
+          "c24": {
+            "type": "text",
+            "lines": [
+              "five kingdoms of Aethelis."
+            ]
+          },
+          "c26": {
+            "type": "text",
+            "lines": [
+              "While you prepare for what lies ahead,",
+              "could you help our small parish? I need",
+              "Field Herbs for the sick elders."
+            ]
+          }
+        },
+        "ev2.p1": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "Excellent! The light of this candle",
+              "consecrated by Liora keeps hope alive",
+              "beneath this roof."
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "To finish your tasks for me before new",
+              "word arrives, bring Dry Firewood for the",
+              "parish shelter — and stay alert along the",
+              "forest"
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "paths."
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "Speak with the priestess Liora over to the",
+              "left. She will prepare the Consecrated",
+              "Candle for the altar."
+            ]
+          }
+        },
+        "ev2.p2": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "You fulfilled every request with humility",
+              "and courage, \\N[1]. Allow me to grant you",
+              "a blessing."
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "Your dedication to the village is",
+              "admirable, \\N[1]. May the divine light",
+              "guide your steps."
+            ]
+          },
+          "c18": {
+            "type": "text",
+            "lines": [
+              "Keep growing stronger here in the village.",
+              "Soon I will have an even more urgent",
+              "matter to discuss with you."
+            ]
+          },
+          "c24": {
+            "type": "text",
+            "lines": [
+              "Bring Dry Firewood from the edge of the",
+              "forest so we can warm the parish shelter,",
+              "my boy."
+            ]
+          }
+        },
+        "ev2.p3": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "You have already done a great service for",
+              "the church, \\N[1]. Rest and prepare — the",
+              "road beyond the villages will soon open."
+            ]
+          }
+        },
+        "ev2.p4": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Please, \\N[1], hurry to the Forest of",
+              "Regalia north of the village. I pray that",
+              "Liora is safe!"
+            ]
+          }
+        },
+        "ev2.p5": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Thank the Goddess, Liora returned safe and",
+              "sound! Did you manage to discover what the",
+              "bandits wanted with that rune in the cave?"
+            ]
+          }
+        },
+        "ev2.p6": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Thank you so much for bringing Liora back",
+              "safely, \\N[1]. So that rune truly hid an",
+              "ancient temple of the Goddess…"
+            ]
+          },
+          "c5": {
+            "type": "text",
+            "lines": [
+              "The signs are gathering far too quickly.",
+              "I have an important request for the two of",
+              "you."
+            ]
+          },
+          "c9": {
+            "type": "text",
+            "lines": [
+              "\\N[1], Liora… go to the bridge and find",
+              "out why the hunters and mercenaries still",
+              "haven't returned from their expedition."
+            ]
+          },
+          "c14": {
+            "type": "text",
+            "lines": [
+              "I'll go with you, \\N[1]. If something is",
+              "happening at the bridge, we'll uncover it",
+              "together."
+            ]
+          },
+          "c20": {
+            "type": "text",
+            "lines": [
+              "Prologue — Part II complete! The road to the",
+              "bridge awaits in the next arc."
+            ]
+          }
+        },
+        "ev2.p7": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "May the Goddess's light guide you both to",
+              "the bridge, \\N[1] and Liora. Be careful",
+              "out there."
+            ]
+          }
+        },
+        "ev3.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Before the shelves of the sacristy stands a",
+              "young priestess with blonde hair, serene blue",
+              "eyes, and fair skin. Her white vestments are",
+              "embroidered with black and gold."
+            ]
+          },
+          "c6": {
+            "type": "text",
+            "lines": [
+              "Hello! You must be \\N[1], aren't you? I",
+              "am Liora, a priestess in service to the",
+              "church. My divine magic heals the wounded",
+              "— and, when"
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "needed, summons light against the",
+              "darkness."
+            ]
+          },
+          "c14": {
+            "type": "text",
+            "lines": [
+              "Let me renew your strength with a brief",
+              "prayer."
+            ]
+          },
+          "c22": {
+            "type": "text",
+            "lines": [
+              "May the divine light stay with you, \\N[1].",
+              "Whenever you need to catch your breath,",
+              "you're always welcome to stop by the",
+              "church."
+            ]
+          },
+          "c33": {
+            "type": "text",
+            "lines": [
+              "The Priest asked for a Consecrated Candle?",
+              "Here it is — I just finished preparing it."
+            ]
+          },
+          "c40": {
+            "type": "text",
+            "lines": [
+              "A Consecrated Candle for the inn? Of",
+              "course, you may take this one."
+            ]
+          },
+          "c47": {
+            "type": "text",
+            "lines": [
+              "A scented Consecrated Candle? Please, take",
+              "this one with care."
+            ]
+          }
+        }
+      }
+    },
+    "Map012": {
+      "displayName": "Bandits' Cave",
+      "events": {
+        "ev12.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Enough wasting time, priestess! Use your",
+              "sacred power on this rune right now and",
+              "open the treasure!"
+            ]
+          },
+          "c4": {
+            "type": "text",
+            "lines": [
+              "I already told you no! I will never use",
+              "the Goddess's blessing to feed your",
+              "greed!"
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "Stubborn girl… If you won't cooperate the",
+              "easy way, my men will make you change your",
+              "mind soon enough!"
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "(They've surrounded Liora in front of the",
+              "rune… What do I do?!)"
+            ]
+          },
+          "c15": {
+            "type": "choices",
+            "choices": [
+              "Help immediately",
+              "Wait and see, then help later"
+            ]
+          },
+          "c17": {
+            "type": "text",
+            "lines": [
+              "Let Liora go right now!"
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "Who the hell are you?! Finish off this",
+              "meddler!"
+            ]
+          },
+          "c29": {
+            "type": "text",
+            "lines": [
+              "Stop… please, don't come any closer!"
+            ]
+          },
+          "c31": {
+            "type": "text",
+            "lines": [
+              "Enough! I won't let you lay a single",
+              "finger on her!"
+            ]
+          },
+          "c35": {
+            "type": "text",
+            "lines": [
+              "A damn last-minute hero! Get him!"
+            ]
+          },
+          "c41": {
+            "type": "text",
+            "lines": [
+              "Damn our luck… Fall back! Let's get out of",
+              "here!"
+            ]
+          },
+          "c47": {
+            "type": "text",
+            "lines": [
+              "You… took a little while, but I knew you",
+              "would come. Thank you for being here",
+              "now…"
+            ]
+          },
+          "c52": {
+            "type": "text",
+            "lines": [
+              "You came… The Priest sent you, didn't he?",
+              "Thank you for acting so quickly!"
+            ]
+          },
+          "c56": {
+            "type": "text",
+            "lines": [
+              "The Priest was terribly worried. Are you",
+              "alright?"
+            ]
+          },
+          "c59": {
+            "type": "text",
+            "lines": [
+              "I'm alright, thank the Goddess — and thank",
+              "you. Let me come with you: my healing and",
+              "light magic will be useful on the way",
+              "back."
+            ]
+          },
+          "c66": {
+            "type": "text",
+            "lines": [
+              "Liora joined the party!"
+            ]
+          },
+          "c68": {
+            "type": "text",
+            "lines": [
+              "Wait… that rune on the north wall is still",
+              "pulsing. Let's examine it before we head",
+              "back."
+            ]
+          }
+        },
+        "ev13.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Enough wasting time, priestess! Use your",
+              "sacred power on this rune right now and",
+              "open the treasure!"
+            ]
+          },
+          "c4": {
+            "type": "text",
+            "lines": [
+              "I already told you no! I will never use",
+              "the Goddess's blessing to feed your",
+              "greed!"
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "Stubborn girl… If you won't cooperate the",
+              "easy way, my men will make you change your",
+              "mind soon enough!"
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "(They've surrounded Liora in front of the",
+              "rune… What do I do?!)"
+            ]
+          },
+          "c15": {
+            "type": "choices",
+            "choices": [
+              "Help immediately",
+              "Wait and see, then help later"
+            ]
+          },
+          "c17": {
+            "type": "text",
+            "lines": [
+              "Let Liora go right now!"
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "Who the hell are you?! Finish off this",
+              "meddler!"
+            ]
+          },
+          "c29": {
+            "type": "text",
+            "lines": [
+              "Stop… please, don't come any closer!"
+            ]
+          },
+          "c31": {
+            "type": "text",
+            "lines": [
+              "Enough! I won't let you lay a single",
+              "finger on her!"
+            ]
+          },
+          "c35": {
+            "type": "text",
+            "lines": [
+              "A damn last-minute hero! Get him!"
+            ]
+          },
+          "c41": {
+            "type": "text",
+            "lines": [
+              "Damn our luck… Fall back! Let's get out of",
+              "here!"
+            ]
+          },
+          "c47": {
+            "type": "text",
+            "lines": [
+              "You… took a little while, but I knew you",
+              "would come. Thank you for being here",
+              "now…"
+            ]
+          },
+          "c52": {
+            "type": "text",
+            "lines": [
+              "You came… The Priest sent you, didn't he?",
+              "Thank you for acting so quickly!"
+            ]
+          },
+          "c56": {
+            "type": "text",
+            "lines": [
+              "The Priest was terribly worried. Are you",
+              "alright?"
+            ]
+          },
+          "c59": {
+            "type": "text",
+            "lines": [
+              "I'm alright, thank the Goddess — and thank",
+              "you. Let me come with you: my healing and",
+              "light magic will be useful on the way",
+              "back."
+            ]
+          },
+          "c66": {
+            "type": "text",
+            "lines": [
+              "Liora joined the party!"
+            ]
+          },
+          "c68": {
+            "type": "text",
+            "lines": [
+              "Wait… that rune on the north wall is still",
+              "pulsing. Let's examine it before we head",
+              "back."
+            ]
+          }
+        },
+        "ev14.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Enough wasting time, priestess! Use your",
+              "sacred power on this rune right now and",
+              "open the treasure!"
+            ]
+          },
+          "c4": {
+            "type": "text",
+            "lines": [
+              "I already told you no! I will never use",
+              "the Goddess's blessing to feed your",
+              "greed!"
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "Stubborn girl… If you won't cooperate the",
+              "easy way, my men will make you change your",
+              "mind soon enough!"
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "(They've surrounded Liora in front of the",
+              "rune… What do I do?!)"
+            ]
+          },
+          "c15": {
+            "type": "choices",
+            "choices": [
+              "Help immediately",
+              "Wait and see, then help later"
+            ]
+          },
+          "c17": {
+            "type": "text",
+            "lines": [
+              "Let Liora go right now!"
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "Who the hell are you?! Finish off this",
+              "meddler!"
+            ]
+          },
+          "c29": {
+            "type": "text",
+            "lines": [
+              "Stop… please, don't come any closer!"
+            ]
+          },
+          "c31": {
+            "type": "text",
+            "lines": [
+              "Enough! I won't let you lay a single",
+              "finger on her!"
+            ]
+          },
+          "c35": {
+            "type": "text",
+            "lines": [
+              "A damn last-minute hero! Get him!"
+            ]
+          },
+          "c41": {
+            "type": "text",
+            "lines": [
+              "Damn our luck… Fall back! Let's get out of",
+              "here!"
+            ]
+          },
+          "c47": {
+            "type": "text",
+            "lines": [
+              "You… took a little while, but I knew you",
+              "would come. Thank you for being here",
+              "now…"
+            ]
+          },
+          "c52": {
+            "type": "text",
+            "lines": [
+              "You came… The Priest sent you, didn't he?",
+              "Thank you for acting so quickly!"
+            ]
+          },
+          "c56": {
+            "type": "text",
+            "lines": [
+              "The Priest was terribly worried. Are you",
+              "alright?"
+            ]
+          },
+          "c59": {
+            "type": "text",
+            "lines": [
+              "I'm alright, thank the Goddess — and thank",
+              "you. Let me come with you: my healing and",
+              "light magic will be useful on the way",
+              "back."
+            ]
+          },
+          "c66": {
+            "type": "text",
+            "lines": [
+              "Liora joined the party!"
+            ]
+          },
+          "c68": {
+            "type": "text",
+            "lines": [
+              "Wait… that rune on the north wall is still",
+              "pulsing. Let's examine it before we head",
+              "back."
+            ]
+          }
+        },
+        "ev15.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Enough wasting time, priestess! Use your",
+              "sacred power on this rune right now and",
+              "open the treasure!"
+            ]
+          },
+          "c4": {
+            "type": "text",
+            "lines": [
+              "I already told you no! I will never use",
+              "the Goddess's blessing to feed your",
+              "greed!"
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "Stubborn girl… If you won't cooperate the",
+              "easy way, my men will make you change your",
+              "mind soon enough!"
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "(They've surrounded Liora in front of the",
+              "rune… What do I do?!)"
+            ]
+          },
+          "c15": {
+            "type": "choices",
+            "choices": [
+              "Help immediately",
+              "Wait and see, then help later"
+            ]
+          },
+          "c17": {
+            "type": "text",
+            "lines": [
+              "Let Liora go right now!"
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "Who the hell are you?! Finish off this",
+              "meddler!"
+            ]
+          },
+          "c29": {
+            "type": "text",
+            "lines": [
+              "Stop… please, don't come any closer!"
+            ]
+          },
+          "c31": {
+            "type": "text",
+            "lines": [
+              "Enough! I won't let you lay a single",
+              "finger on her!"
+            ]
+          },
+          "c35": {
+            "type": "text",
+            "lines": [
+              "A damn last-minute hero! Get him!"
+            ]
+          },
+          "c41": {
+            "type": "text",
+            "lines": [
+              "Damn our luck… Fall back! Let's get out of",
+              "here!"
+            ]
+          },
+          "c47": {
+            "type": "text",
+            "lines": [
+              "You… took a little while, but I knew you",
+              "would come. Thank you for being here",
+              "now…"
+            ]
+          },
+          "c52": {
+            "type": "text",
+            "lines": [
+              "You came… The Priest sent you, didn't he?",
+              "Thank you for acting so quickly!"
+            ]
+          },
+          "c56": {
+            "type": "text",
+            "lines": [
+              "The Priest was terribly worried. Are you",
+              "alright?"
+            ]
+          },
+          "c59": {
+            "type": "text",
+            "lines": [
+              "I'm alright, thank the Goddess — and thank",
+              "you. Let me come with you: my healing and",
+              "light magic will be useful on the way",
+              "back."
+            ]
+          },
+          "c66": {
+            "type": "text",
+            "lines": [
+              "Liora joined the party!"
+            ]
+          },
+          "c68": {
+            "type": "text",
+            "lines": [
+              "Wait… that rune on the north wall is still",
+              "pulsing. Let's examine it before we head",
+              "back."
+            ]
+          }
+        },
+        "ev16.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "An ancient rune carved into the rock. It does",
+              "not react to your touch."
+            ]
+          }
+        },
+        "ev16.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "What a strange inscription… it seems to",
+              "call out for the light. Let me touch it",
+              "for a moment…"
+            ]
+          },
+          "c9": {
+            "type": "text",
+            "lines": [
+              "This isn't some bandits' treasure. It's a",
+              "sacred place… and I think it was waiting",
+              "for someone."
+            ]
+          },
+          "c13": {
+            "type": "text",
+            "lines": [
+              "The rock pulled back, revealing a passage",
+              "into the Hidden Temple! Examine the passage",
+              "to enter."
+            ]
+          }
+        }
+      }
+    },
+    "Map013": {
+      "displayName": "Hidden Temple",
+      "events": {
+        "ev4.p0": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "The altar's inscriptions glow softly as",
+              "\\N[1] approaches. A warm, serene presence",
+              "envelops the entire sanctuary."
+            ]
+          },
+          "c6": {
+            "type": "text",
+            "lines": [
+              "This presence… it's the Goddess Elaria.",
+              "I can feel that this temple holds part of",
+              "the truth she asked me to seek in",
+              "Aethelis."
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "The Goddess's light still responds to you",
+              "in here… That's extraordinary! We need to",
+              "return to the church and tell the Priest",
+              "what we"
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "found."
+            ]
+          }
+        },
+        "ev4.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The temple's sacred inscriptions glow in",
+              "peace. Time to head back to the church and",
+              "speak with the Priest."
+            ]
+          }
+        }
+      }
+    },
+    "Map014": {
+      "displayName": "Clarice's House",
+      "events": {
+        "ev2.p0": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "Thank you so much, \\N[1]! You're always so",
+              "thoughtful... just like \\N[9] tells me."
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "May I ask a somewhat... embarrassing",
+              "favor? My husband has been so exhausted",
+              "from the garden that he barely even looks",
+              "at me anymore. I hear Ravena"
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "keeps an Invigorating Tonic at the inn.",
+              "Could you fetch one for me?"
+            ]
+          },
+          "c23": {
+            "type": "text",
+            "lines": [
+              "Hi, \\N[1]! So good to see you around here.",
+              "I've been friends with \\N[9] for years...",
+              "Could you pick some Field Herbs at the",
+              "edge of the forest"
+            ]
+          },
+          "c28": {
+            "type": "text",
+            "lines": [
+              "so I can brew some tea?"
+            ]
+          }
+        },
+        "ev2.p1": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "You got the tonic! Wait just a moment,",
+              "I'll take it out to the yard for my",
+              "husband right now..."
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "Dear, I brought you an invigorating tonic",
+              "so you can relax with me tonight..."
+            ]
+          },
+          "c15": {
+            "type": "text",
+            "lines": [
+              "Not now, Clarice. I'm worn out from this",
+              "garden — drink that tea yourself or save",
+              "it for another day. I need to finish these",
+              "flowerbeds."
+            ]
+          },
+          "c20": {
+            "type": "text",
+            "lines": [
+              "He turns his back and returns to the soil without",
+              "even glancing at her. Clarice lowers her gaze, hurt,",
+              "and walks back inside the house."
+            ]
+          },
+          "c28": {
+            "type": "text",
+            "lines": [
+              "I'm sorry you had to see that, \\N[1]...",
+              "not even the tonic worked. Thank you for",
+              "trying to help me."
+            ]
+          },
+          "c37": {
+            "type": "text",
+            "lines": [
+              "If you could bring some Dry Firewood",
+              "later, I'd truly appreciate it."
+            ]
+          },
+          "c41": {
+            "type": "text",
+            "lines": [
+              "Ravena at the Inn should have the",
+              "Invigorating Tonic. Please don't tell",
+              "anyone I was the one who asked for it..."
+            ]
+          }
+        },
+        "ev2.p2": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "My goodness, you always show up right when",
+              "I need you most, \\N[1]."
+            ]
+          },
+          "c5": {
+            "type": "text",
+            "lines": [
+              "It's impossible not to want to help a",
+              "woman as kind and lovely as you, Clarice.",
+              "Your husband doesn't know how lucky he is."
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "W-what on earth are you saying, \\N[1]?!",
+              "Hush now... I'm married and old enough to",
+              "be your mother!"
+            ]
+          },
+          "c14": {
+            "type": "text",
+            "lines": [
+              "Despite her shy scolding, Clarice's face turns",
+              "bright red and she can't hold back a soft",
+              "smile."
+            ]
+          },
+          "c24": {
+            "type": "text",
+            "lines": [
+              "A-ah, if you happen to pass by the inn,",
+              "could you bring a Bundle of Supplies for",
+              "my kitchen?"
+            ]
+          },
+          "c29": {
+            "type": "text",
+            "lines": [
+              "Whenever you get some Dry Firewood from",
+              "the edge of the forest, feel free to bring",
+              "it over to me, \\N[1]."
+            ]
+          }
+        },
+        "ev2.p3": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "Thank you, \\N[1]. Every time you stop by,",
+              "the whole day feels so much lighter..."
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "Could you gather some more fragrant Field",
+              "Herbs? I want to draw a nice, relaxing hot",
+              "bath later."
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "The Bundle of Supplies is over at Ravena's",
+              "Inn, \\N[1]."
+            ]
+          }
+        },
+        "ev2.p4": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "You brought the aromatic herbs! I'll go",
+              "prepare the water in the bath area right",
+              "next door — make yourself comfortable in",
+              "the living room..."
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "Not realizing the curtain was left half-open,",
+              "\\N[1] approaches the bath area and catches",
+              "Clarice by surprise. She blushes deeply, yet",
+              "does not turn him away..."
+            ]
+          },
+          "c20": {
+            "type": "text",
+            "lines": [
+              "I... shouldn't have let you stay there,",
+              "but it's been so long since anyone looked",
+              "at me like that. Thank you for being so",
+              "gentle with me,"
+            ]
+          },
+          "c25": {
+            "type": "text",
+            "lines": [
+              "\\N[1]."
+            ]
+          },
+          "c33": {
+            "type": "text",
+            "lines": [
+              "My husband will be out all afternoon",
+              "selling the harvest... if you bring a",
+              "scented Consecrated Candle from the",
+              "church, come"
+            ]
+          },
+          "c38": {
+            "type": "text",
+            "lines": [
+              "talk with me."
+            ]
+          },
+          "c41": {
+            "type": "text",
+            "lines": [
+              "I still need the aromatic Field Herbs for",
+              "my bath, \\N[1]."
+            ]
+          }
+        },
+        "ev2.p5": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "You really came... The house is quiet",
+              "today. Close the door, \\N[1]..."
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "That was wonderful, \\N[1]... it's been",
+              "years since I felt this alive. I'll",
+              "cherish this moment deeply."
+            ]
+          },
+          "c25": {
+            "type": "text",
+            "lines": [
+              "Ask the priestess Liora at the church for",
+              "a scented Consecrated Candle and come see",
+              "me, \\N[1]."
+            ]
+          }
+        },
+        "ev2.p6": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Whenever you want to rest a little and",
+              "have some tea with me, my door will always",
+              "be open for you, \\N[1]."
+            ]
+          }
+        }
+      }
+    },
+    "Map015": {
+      "displayName": "Blacksmith",
+      "events": {
+        "ev2.p0": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "Good firewood! That'll get the furnace roaring",
+              "in no time. Take a few potions for your",
+              "trouble, kid."
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "Now I need Raw Iron Ore. There are some good",
+              "deposits right at the southern entrance of the",
+              "forest to the north."
+            ]
+          },
+          "c18": {
+            "type": "text",
+            "lines": [
+              "Hey, lad! Want to earn some solid supplies and",
+              "maybe a real blade? Start by bringing me Dry",
+              "Firewood to feed my furnace."
+            ]
+          }
+        },
+        "ev2.p1": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "Top-grade iron! Take these hi-potions and an",
+              "antidote to help you handle whatever trouble",
+              "comes your way."
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "Bring me just one more batch of that Raw Iron",
+              "Ore and I'll forge a custom Longsword just for",
+              "you!"
+            ]
+          },
+          "c17": {
+            "type": "text",
+            "lines": [
+              "You'll find Raw Iron Ore in the rocks right at",
+              "the southern entrance of the forest, north of",
+              "the village."
+            ]
+          }
+        },
+        "ev2.p2": {
+          "c2": {
+            "type": "text",
+            "lines": [
+              "Now that's what I'm talking about! Hang tight",
+              "while I temper this blade right now!"
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "All done! Balanced, sharp, and far better than",
+              "any ordinary short sword. Put this Longsword",
+              "to good use, \\N[1]!"
+            ]
+          },
+          "c19": {
+            "type": "text",
+            "lines": [
+              "You received the Longsword!"
+            ]
+          },
+          "c26": {
+            "type": "text",
+            "lines": [
+              "Just one more batch of Raw Iron Ore and I'll",
+              "forge your Longsword."
+            ]
+          }
+        },
+        "ev2.p3": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "That Longsword will serve you well all the way",
+              "to the big city, kid. Good luck out there!"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "commonEvents": {
+    "CE5": {
+      "c1": {
+        "type": "text",
+        "lines": [
+          "This area will be unlocked in a future update."
+        ]
+      }
+    },
+    "CE8": {
+      "c5": {
+        "type": "text",
+        "lines": [
+          "[ESPAÇO RESERVADO +18 — CENA 6A] Para inserir sua cena",
+          "manual, substitua img/pictures/PRO_06A_ntr_01.png",
+          "(816x624) ou edite o Evento Comum #008",
+          "(PROLOGO_CENA_6A_NTR_MANUAL)."
+        ]
+      }
+    },
+    "CE9": {
+      "c1": {
+        "type": "text",
+        "lines": [
+          "[ESPAÇO RESERVADO — CENA OPCIONAL RAVENA (ATRÁS DO BALCÃO, +18) — PREENCHIMENTO MANUAL]"
+        ]
+      }
+    },
+    "CE10": {
+      "c2": {
+        "type": "text",
+        "lines": [
+          "[ESPAÇO RESERVADO — CENA OPCIONAL: CAMINHO",
+          "\"ESPERAR PARA VER E AJUDAR DEPOIS\" (+18) —",
+          "PREENCHIMENTO MANUAL]"
+        ]
+      }
+    },
+    "CE11": {
+      "c1": {
+        "type": "text",
+        "lines": [
+          "[ESPAÇO RESERVADO — CENA BANHO CLARICE (+18, SEM AÇÃO SEXUAL) — PREENCHIMENTO MANUAL]"
+        ]
+      }
+    },
+    "CE12": {
+      "c1": {
+        "type": "text",
+        "lines": [
+          "[ESPAÇO RESERVADO — CENA FINAL CLARICE (+18) — PREENCHIMENTO MANUAL]"
+        ]
+      }
+    },
+    "CE13": {
+      "c1": {
+        "type": "text",
+        "lines": [
+          "[ESPAÇO RESERVADO — CENA OPCIONAL RAVENA (QUARTO DA ESTALAGEM, +18) — PREENCHIMENTO MANUAL]"
+        ]
+      }
+    }
+  }
+}

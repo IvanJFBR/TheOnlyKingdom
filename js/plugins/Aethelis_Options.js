@@ -102,8 +102,14 @@
     const _Window_Options_addGeneralOptions = Window_Options.prototype.addGeneralOptions;
     Window_Options.prototype.addGeneralOptions = function() {
         _Window_Options_addGeneralOptions.call(this);
-        this.addCommand(ADULT_LABEL, "aethelisAdultScenes");
-        this.addCommand(FAMILY_LABEL, "aethelisFamilyContent");
+        const adultLabel = window.AethelisLocale
+            ? window.AethelisLocale.t("ui.options.adultScenes", ADULT_LABEL)
+            : ADULT_LABEL;
+        const familyLabel = window.AethelisLocale
+            ? window.AethelisLocale.t("ui.options.familyContent", FAMILY_LABEL)
+            : FAMILY_LABEL;
+        this.addCommand(adultLabel, "aethelisAdultScenes");
+        this.addCommand(familyLabel, "aethelisFamilyContent");
     };
 
     const _Window_Options_changeValue = Window_Options.prototype.changeValue;
