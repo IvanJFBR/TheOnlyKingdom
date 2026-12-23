@@ -555,7 +555,7 @@
             this.resetTextColor();
         }
         this.drawText(
-            quest.title || quest.id,
+            resolveActorNameCodes(quest.title || quest.id),
             rect.x + tagWidth,
             rect.y,
             Math.max(0, rect.width - tagWidth)
@@ -675,6 +675,15 @@
         return output;
     };
 
+    function resolveActorNameCodes(text) {
+        const raw = String(text || "");
+        if (!raw || typeof $gameActors === "undefined" || !$gameActors) return raw;
+        return raw.replace(/\\N\[(\d+)\]/gi, (match, idStr) => {
+            const actor = $gameActors.actor(Number(idStr));
+            return actor ? actor.name() : match;
+        });
+    }
+
     Window_AethelisQuestDetail.prototype.rebuildLayout = function() {
         this._layoutRows = [];
         this._totalContentHeight = 0;
@@ -684,7 +693,20 @@
         const mainFont = $gameSystem ? $gameSystem.mainFontSize() : 26;
         const smallFont = Math.max(18, mainFont - 4);
         const lineH = 28;
-        const quest = this._quest;
+        const storedQuest = this._quest;
+        const quest = storedQuest
+            ? Object.assign({}, storedQuest, {
+                title: resolveActorNameCodes(storedQuest.title || storedQuest.id),
+                requester: resolveActorNameCodes(storedQuest.requester),
+                location: resolveActorNameCodes(storedQuest.location),
+                description: resolveActorNameCodes(storedQuest.description),
+                objectives: Array.isArray(storedQuest.objectives)
+                    ? storedQuest.objectives.map(o =>
+                        o ? Object.assign({}, o, { text: resolveActorNameCodes(o.text || o.id) }) : o
+                    )
+                    : storedQuest.objectives
+            })
+            : storedQuest;
 
         if (!quest) {
             const allCount = $gameSystem ? $gameSystem.getAethelisQuests().length : 0;

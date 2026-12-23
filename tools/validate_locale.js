@@ -78,7 +78,8 @@ const ALLOWED_IDENTICAL = new Set([
     "\N[10]",
     "N[1]",
     "N[9]",
-    "N[10]"
+    "N[10]",
+    "\\N[1]."
 ]);
 
 function isReservedPlaceholder(text) {
