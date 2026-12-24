@@ -474,6 +474,9 @@
       },
       "13": {
         "name": "Bandit Leader"
+      },
+      "14": {
+        "name": "Runic Guardian"
       }
     },
     "mapInfos": {
@@ -2302,6 +2305,60 @@
         "description": "Increases Defense and M.Defense of the entire party for 4 turns.",
         "message1": " invokes the Goddess's Blessing!",
         "message2": ""
+      },
+      "247": {
+        "name": "Steady Strike",
+        "description": "A precise blow with full body weight behind it. Deals 40% more\ndamage than a normal attack to one enemy.",
+        "message1": "%1 plants their feet and strikes!",
+        "message2": ""
+      },
+      "248": {
+        "name": "Bite",
+        "description": "",
+        "message1": "%1 sinks its teeth in!",
+        "message2": ""
+      },
+      "249": {
+        "name": "Paw the Ground",
+        "description": "",
+        "message1": "%1 paws at the ground!",
+        "message2": ""
+      },
+      "250": {
+        "name": "Charge",
+        "description": "",
+        "message1": "%1 charges at full speed!",
+        "message2": ""
+      },
+      "251": {
+        "name": "Wind Up",
+        "description": "",
+        "message1": "%1 pulls back an arm for a heavy punch!",
+        "message2": ""
+      },
+      "252": {
+        "name": "Heavy Punch",
+        "description": "",
+        "message1": "%1 throws the punch!",
+        "message2": ""
+      },
+      "253": {
+        "name": "Gather Runes",
+        "description": "",
+        "message1": "The runes on %1 begin to glow!",
+        "message2": ""
+      },
+      "254": {
+        "name": "Rune Pulse",
+        "description": "",
+        "message1": "%1 unleashes a rune pulse!",
+        "message2": ""
+      },
+      "255": {
+        "name": "Sand in the Eyes",
+        "description": "",
+        "message1": "%1 throws sand at the target's eyes!",
+        "message2": ""
       }
     }
   },
@@ -2341,6 +2398,58 @@
             "type": "text",
             "lines": [
               "Capital of Regalia — Under construction (Act I)."
+            ]
+          }
+        },
+        "ev8.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Crossing Village — Under construction (Act I: quest for",
+              "the Capital Access Letter)."
+            ]
+          }
+        },
+        "ev9.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Crossing Village — Under construction (Act I: quest for",
+              "the Capital Access Letter)."
+            ]
+          }
+        },
+        "ev10.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Capital of Regalia — Under construction (Act I)."
+            ]
+          }
+        },
+        "ev11.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Capital of Regalia — Under construction (Act I)."
+            ]
+          }
+        },
+        "ev25.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The northern gate is shut. A notice bearing the",
+              "Capital's seal forbids passage to Feralis."
+            ]
+          }
+        },
+        "ev26.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The eastern road is barred with stakes. Beyond it,",
+              "the land loses its color."
             ]
           }
         }
@@ -2814,6 +2923,59 @@
               "Better not go in without a reason."
             ]
           }
+        },
+        "ev33.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "An overturned cart, abandoned in a hurry. Tall boot",
+              "prints circle the ashes: someone camped here to",
+              "watch the road."
+            ]
+          }
+        },
+        "ev34.p0": {
+          "c4": {
+            "type": "text",
+            "lines": [
+              "Hidden under the tarp: 2 Potions and 1 Antidote."
+            ]
+          }
+        },
+        "ev35.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "A winged goddess, her face worn smooth by rain.",
+              "Someone still leaves fresh flowers at her feet."
+            ]
+          },
+          "c5": {
+            "type": "text",
+            "lines": [
+              "A gentle warmth runs through your body. HP and MP",
+              "fully restored."
+            ]
+          }
+        },
+        "ev36.p0": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "Among the ancient offerings rests an amulet:",
+              "you obtained the Sacred Stone!"
+            ]
+          }
+        },
+        "ev37.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Liora's basket, overturned beside the herb trail.",
+              "Her scarf is caught on a branch, pointing west,",
+              "beyond the bridge."
+            ]
+          }
         }
       }
     },
@@ -2997,6 +3159,79 @@
               "anything else at the end of the day."
             ]
           }
+        },
+        "ev26.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "The forest can wait. First I need to sort",
+              "things out at home with my mother."
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "It's too dark to go into the forest. I'd",
+              "better sleep and come back in the morning."
+            ]
+          }
+        },
+        "ev27.p0": {
+          "c9": {
+            "type": "text",
+            "lines": [
+              "The Priest asked everyone to stay off the",
+              "south road until the hunters return from",
+              "the bridge. And I'm still needed here in",
+              "the village."
+            ]
+          }
+        },
+        "ev46.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Potatoes, turnips and gossip, all picked this",
+              "morning. The gossip is free, but only the first one."
+            ]
+          }
+        },
+        "ev47.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "I saw men in tall boots prowling the forest. No",
+              "woodcutter spends coin on boots like those, kid."
+            ]
+          }
+        },
+        "ev48.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The scarecrow scares the crows. Trouble is, it scares",
+              "my wife too."
+            ]
+          }
+        },
+        "ev49.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "\"Missing: three hunters who went to the bridge.\"",
+              "\"For sale: used cart, new rope.\" Someone crossed out",
+              "the word \"new\"."
+            ]
+          }
+        },
+        "ev50.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The earth is still soft. Someone left a sprig of",
+              "pine, the way woodcutters do."
+            ]
+          }
         }
       }
     },
@@ -3085,6 +3320,16 @@
               "the forest right now!"
             ]
           }
+        },
+        "ev12.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Father's axe still hangs by the hearth. The edge is",
+              "clean: he looked after his tools. Not a man to leave",
+              "a worn rope on his cart."
+            ]
+          }
         }
       }
     },
@@ -3152,6 +3397,13 @@
               "What was that noise…? Rats! Good thing",
               "I grabbed my father's sword first."
             ]
+          },
+          "c21": {
+            "type": "text",
+            "lines": [
+              "The sword's grip fits your hand as if it had always",
+              "been yours. \\N[1] learned Steady Strike!"
+            ]
           }
         },
         "ev3.p1": {
@@ -3179,6 +3431,16 @@
               "There, that was the last one. The basement",
               "is clear! I'll go back up and tell",
               "\\N[9]."
+            ]
+          }
+        },
+        "ev9.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "A page torn from Father's journal: \"Men in tall boots",
+              "asked about the old trail again. I told them I know",
+              "nothing. I have to hide the\"..."
             ]
           }
         }
@@ -3678,6 +3940,73 @@
               "to enter."
             ]
           }
+        },
+        "ev27.p0": {
+          "c4": {
+            "type": "text",
+            "lines": [
+              "Stolen supplies: 2 Potions and 60 coins."
+            ]
+          }
+        },
+        "ev28.p0": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "Wages of someone who never came back: 120 coins."
+            ]
+          }
+        },
+        "ev29.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "A wine-stained note: \"The healer alive, without a",
+              "scratch. The buyer pays double if she still knows",
+              "how to pray.\""
+            ]
+          }
+        },
+        "ev30.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Scratches in the stone count the days. The last one",
+              "is still fresh: Liora was held in this cell."
+            ]
+          }
+        },
+        "ev31.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The props holding up the hall ceiling run through",
+              "this crack. You can hear the bandits laughing on",
+              "the other side."
+            ]
+          },
+          "c4": {
+            "type": "choices",
+            "choices": [
+              "Loosen the props",
+              "Leave them alone"
+            ]
+          },
+          "c8": {
+            "type": "text",
+            "lines": [
+              "One firm pull and the beams hang by a thread. When",
+              "the fight starts, the ceiling will work for you."
+            ]
+          }
+        },
+        "ev31.p2": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The beams hang by a thread. Better not touch them."
+            ]
+          }
         }
       }
     },
@@ -3725,6 +4054,154 @@
               "The temple's sacred inscriptions glow in",
               "peace. Time to head back to the church and",
               "speak with the Priest."
+            ]
+          }
+        },
+        "ev13.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "On the base: \"I fought until my blade broke. To",
+              "those who return from the far side, the Goddess",
+              "grants a name and a choice.\""
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "The cup hisses and goes out. The other flames die",
+              "along with it."
+            ]
+          }
+        },
+        "ev13.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The flame in the cup burns without smoke or heat."
+            ]
+          }
+        },
+        "ev14.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "This saint's name was violently scraped off. All",
+              "that remains: \"I prayed for everyone, and no one",
+              "prayed for me.\""
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "The cup hisses and goes out. The other flames die",
+              "along with it."
+            ]
+          }
+        },
+        "ev14.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The flame in the cup burns without smoke or heat."
+            ]
+          }
+        },
+        "ev15.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The statue faces the entrance. On the base: \"I stood",
+              "at the door and waited. I am still waiting.\""
+            ]
+          },
+          "c11": {
+            "type": "text",
+            "lines": [
+              "All three cups are lit! Look, the figure",
+              "by the stairway... it moved."
+            ]
+          },
+          "c18": {
+            "type": "text",
+            "lines": [
+              "The cup hisses and goes out. The other flames die",
+              "along with it."
+            ]
+          }
+        },
+        "ev15.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The flame in the cup burns without smoke or heat."
+            ]
+          }
+        },
+        "ev16.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Worn letters run around the circle: \"Honor first the",
+              "one who fought, then the one who prayed, and last",
+              "the one who waited.\""
+            ]
+          }
+        },
+        "ev17.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "A human-sized suit of stone armor. Dark runes cover",
+              "its chest, and it bars the stairway."
+            ]
+          }
+        },
+        "ev17.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "Whoever seeks the Goddess must prove their weight."
+            ]
+          },
+          "c5": {
+            "type": "text",
+            "lines": [
+              "He knelt before crumbling away...",
+              "\\N[1], I think he was waiting",
+              "for you."
+            ]
+          }
+        },
+        "ev18.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "A curtain of cold light seals the stairway."
+            ]
+          }
+        },
+        "ev19.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "A curtain of cold light seals the stairway."
+            ]
+          }
+        },
+        "ev20.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "A curtain of cold light seals the stairway."
+            ]
+          }
+        },
+        "ev21.p0": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "Offerings untouched for centuries: 3 Potions."
             ]
           }
         }
@@ -5222,6 +5699,34 @@
           "Wait… that rune on the north wall is still",
           "pulsing. Let's examine it before we head",
           "back."
+        ]
+      }
+    },
+    "CE17": {
+      "c0": {
+        "type": "text",
+        "lines": [
+          "Enough games! Get over here, you",
+          "useless lot, surround the kid!"
+        ]
+      }
+    },
+    "CE18": {
+      "c0": {
+        "type": "text",
+        "lines": [
+          "The beams you loosened crash down on the gang!",
+          "The bandits start the fight wounded."
+        ]
+      }
+    },
+    "CE19": {
+      "c0": {
+        "type": "text",
+        "lines": [
+          "He isn't an enemy, \\N[1]... he's a",
+          "trial. When the runes glow, defend",
+          "yourself. The light can reach him!"
         ]
       }
     }

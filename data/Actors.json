@@ -1,1 +1,13 @@
-[null,{"id":1,"battlerName":"Aethelis_Protagonist","characterIndex":0,"characterName":"Aethelis_Protagonist","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"Aethelis_Protagonist","traits":[],"initialLevel":1,"maxLevel":99,"name":"Klegor","nickname":"","note":"","profile":"Alma renascida destinada a percorrer Aethelis e unir os reinos."},{"id":2,"battlerName":"","characterIndex":0,"characterName":"Aethelis_Liora","classId":9,"equips":[7,0,0,2,0],"faceIndex":0,"faceName":"Aethelis_Liora","traits":[],"initialLevel":2,"maxLevel":99,"name":"Liora","nickname":"Sacerdotisa","note":"","profile":"Sacerdotisa devota da Deusa, abençoada com magia divina de cura e ataques de luz."},null,null,null,null,null,null,{"name":"Mãe","nickname":"","classId":1,"initialLevel":1,"maxLevel":99,"characterName":"Aethelis_Prologo_Vila","characterIndex":1,"faceName":"Aethelis_Prologo_Vila","faceIndex":1,"battlerName":"","equips":[0,0,0,0,0],"traits":[],"note":"","profile":"Mãe do protagonista.","id":9},{"name":"Irmã","nickname":"","classId":1,"initialLevel":1,"maxLevel":99,"characterName":"Aethelis_Prologo_Vila","characterIndex":2,"faceName":"Aethelis_Prologo_Vila","faceIndex":2,"battlerName":"","equips":[0,0,0,0,0],"traits":[],"note":"","profile":"Irmã adulta do protagonista.","id":10}]
+[
+null,
+{"id":1,"battlerName":"Aethelis_Protagonist","characterIndex":0,"characterName":"Aethelis_Protagonist","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"Aethelis_Protagonist","traits":[],"initialLevel":1,"maxLevel":99,"name":"Klegor","nickname":"","note":"","profile":"Alma renascida destinada a percorrer Aethelis e unir os reinos."},
+{"id":2,"battlerName":"","characterIndex":0,"characterName":"Aethelis_Liora","classId":9,"equips":[7,0,0,2,0],"faceIndex":0,"faceName":"Aethelis_Liora","traits":[],"initialLevel":4,"maxLevel":99,"name":"Liora","nickname":"Sacerdotisa","note":"","profile":"Sacerdotisa devota da Deusa, abençoada com magia divina de cura e ataques de luz."},
+null,
+null,
+null,
+null,
+null,
+null,
+{"name":"Mãe","nickname":"","classId":1,"initialLevel":1,"maxLevel":99,"characterName":"Aethelis_Prologo_Vila","characterIndex":1,"faceName":"Aethelis_Prologo_Vila","faceIndex":1,"battlerName":"","equips":[0,0,0,0,0],"traits":[],"note":"","profile":"Mãe do protagonista.","id":9},
+{"name":"Irmã","nickname":"","classId":1,"initialLevel":1,"maxLevel":99,"characterName":"Aethelis_Prologo_Vila","characterIndex":2,"faceName":"Aethelis_Prologo_Vila","faceIndex":2,"battlerName":"","equips":[0,0,0,0,0],"traits":[],"note":"","profile":"Irmã adulta do protagonista.","id":10}
+]
