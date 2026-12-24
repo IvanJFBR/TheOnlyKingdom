@@ -124,6 +124,18 @@ Os hooks de `Aethelis_SealSkills.js` permitem configurar as habilidades e estado
 | :--- | :---: | :---: | :--- | :---: | :--- |
 | `Aethelis_Locale.js` | **`true`** | `1.0.0` | Projeto Aethelis | MIT | Suporte multi-idioma (`Português` / `English`) com seletor no menu de Opções, persistido em `ConfigManager.aethelisLanguage`, carregando `data/aethelis_locale/en.json` sem alterar os textos originais em PT-BR nem quebrar saves. |
 
+## Adições — Vilarejo 1 (Rotina & Carregar)
+
+| Arquivo (`js/plugins/`) | Status | Versão | Autor | Licença | Propósito |
+| :--- | :---: | :---: | :--- | :---: | :--- |
+| `Aethelis_Routine.js` | **`true`** | `1.0.0` | Projeto Aethelis | MIT | Calcula onde Mãe, Irmã, Padre e o marido de Clarice estão (`VAR #31–#33`, `#35`) e de quem é a vez na sequência de missões (`VAR #34`) a partir de `VAR #24 HORARIO_DO_DIA` e do progresso; ajusta o tom da tela em `Map001`, `Map004` e `Map005`. |
+| `Aethelis_MenuLoad.js` | **`true`** | `1.0.0` | Projeto Aethelis | MIT | Comando **Carregar** no menu do jogo, desabilitado sem arquivos salvos. |
+
+- **Ordem de carga:** ambos antes de `Aethelis_Locale.js`.
+- **`Aethelis_QuestLog`:** a lista separa as missões em **Principais** e **Secundárias**.
+- **`Aethelis_Options`:** **Novo Jogo** pergunta por **Cenas +18** e **Conteúdo familiar**; a edição Steam pergunta só por **Cenas +18**.
+- **`McKathlin_MessageControl`:** `Message Padding Right = 8` para o texto não encostar na borda em falas com retrato.
+
 ### Convenção de Chaves (`data/aethelis_locale/en.json`)
 - `ui.*`: rótulos do menu de Opções, `Aethelis_QuestLog`, `Aethelis_Affection`, `Aethelis_SealSkills` e `DarkPlasma_TextLog`.
 - `system.*`: campos e termos de `data/System.json`.

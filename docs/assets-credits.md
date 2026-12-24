@@ -31,6 +31,8 @@
 | `Aethelis_Cultists.png` | `576×384` / `576×288` | Gotcha Gotcha Games (composto via RMMZ Generator) | RPG Maker MZ Character Generator | RPG Maker MZ EULA | sim |
 | `Aethelis_Prologo_Moderno.png` | `576×384` / `576×288` | Gotcha Gotcha Games (recortado/derivado de `SF_Actor1.png`, slot `4`) | RPG Maker MZ RTP | RPG Maker MZ EULA | sim |
 | `Aethelis_Prologo_Vila.png` | `576×384` / `576×288` | Gotcha Gotcha Games (composto de `People1.png`, `People2.png`, `People4.png`) | RPG Maker MZ RTP | RPG Maker MZ EULA | sim |
+| `Aethelis_Liora.png` (characters) | `576×384` | Gotcha Gotcha Games (composto via RMMZ Generator: `Body_p01`, `Clothing2_p13`, `RearHair1_p17`, `RearHair2_p13`, `FrontHair1_p13`, `AccB_p08`) | RPG Maker MZ Character Generator | RPG Maker MZ EULA | sim |
+| `Aethelis_Fauna.png` (characters) | `864×576` | Gotcha Gotcha Games (recolorido/recortado de `Nature.png`) | RPG Maker MZ RTP | RPG Maker MZ EULA | sim |
 
 ### 2.3 Battlers (`img/enemies/*`, `img/sv_enemies/*`)
 | Arquivo | Dimensões (`enemies` / `sv_enemies`) | Autor | Fonte / URL | Licença | Placeholder | Uso |
@@ -82,6 +84,8 @@
 | **Aldeã 2 — Anciã (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `5` | `Aethelis_Prologo_Vila` | `5` | — | Senhora idosa da vila para funeral e praça (`People1` idx `7`) |
 | **Aldeão 3 — Homem da Vila (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `6` | `Aethelis_Prologo_Vila` | `6` | — | Homem adulto medieval para funeral e praça (`People4` idx `6`) |
 | **Aldeã 4 — Mulher da Vila (Prólogo — Vila 1)** | `Aethelis_Prologo_Vila` | `7` | `Aethelis_Prologo_Vila` | `7` | — | Mulher adulta de lenço para funeral e praça (`People4` idx `5`) |
+| **Liora (sacerdotisa)** | `Aethelis_Liora` | `0` | `Aethelis_Liora` | `0` | — | Loira, olhos azuis, pele clara, vestes brancas com preto e dourado, tiara |
+| **Animais visíveis (Floresta / Porão)** | `Aethelis_Fauna` | `0` lobo, `1` javali, `2` urso, `3` rato | — | — | `Lobo`, `Javali`, `Urso`, `Rato` | Inimigos visíveis de `Map004` e `Map009` |
 | **Aldeões / NPCs Vila 1 & 2** | `People1`, `People2`, `People4`, `People_ex1` | `0–7` (`0–3` em `People_ex1`) | mesmos | `0–7` (`0–3` em `People_ex1`) | — | Chefe da vila: `People1` idx `6` ou `People2` idx `0` |
 | **Guardas de Regalia** | `Soldiers` / `People3` | `0, 1` / `7` | `Soldiers` / `People3` | **`0, 2`** / `7` | `Soldier_male`, `Soldier_female`, `Gatekeeper` | **Atenção:** `faces/Soldiers.png` usa 2 slots por personagem (`char 0 -> face 0`, `char 1 -> face 2`, `char 2 -> face 4`) |
 | **Cultistas do Arauto** | `Aethelis_Cultists` / `Evil` / `Soldiers` | `0–3` / `7` / `2` | `Aethelis_Cultists` / `Evil` / `Soldiers` | `0–3` / `7` / **`4`** | `Scholar`, `Sorcerer`, `Witch` | 4 variantes encapuzadas (roxo, carmesim, obsidiana, executor) + `Evil` idx `7` |
@@ -106,6 +110,7 @@
 | `Aethelis_Protagonist` (characters / faces / sv_actors) | placeholder (cópia de `Actor1`) | Sprite do protagonista definitivo | Substituir os 3 PNGs mantendo nome e layout |
 | `Aethelis_Prologo_Moderno` (characters / faces) | placeholder (derivado de `SF_Actor1` idx `4`) | Sprite e face modernos definitivos do protagonista | Substituir os 2 PNGs mantendo nome, dimensões (`576×384` / `576×288`) e slot `0` |
 | `Aethelis_Prologo_Vila` (characters / faces) | placeholder (composto de `People1`, `People2`, `People4`) | Sprites e faces definitivos da família, padre e aldeões da Vila 1 | Substituir os 2 PNGs mantendo nome, dimensões (`576×384` / `576×288`) e índices `0..7` (§3.4) |
+| `Aethelis_Liora`, `Aethelis_Fauna` (characters) | placeholder | Sprites definitivos da Liora e dos animais | Substituir os PNGs mantendo nome, dimensões e índices (§3.4) |
 | `Aethelis_Sovereigns`, `Aethelis_Cultists` | placeholder | Sprites/faces definitivos | Substituir PNG mantendo nome e layout (índices §3.4) |
 | `Soldiers`, `People_ex1` (DLC) | placeholder | Sprites definitivos | Migrar para wrapper `Aethelis_*` ao virar papel fixo em Épico futuro |
 | Battlers (`CavaleiroMagico`, `Soldier_*`, `Scholar`) | placeholder | Battlers definitivos | Substituir PNG mantendo nome |

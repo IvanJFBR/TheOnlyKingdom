@@ -184,6 +184,11 @@
     const paramShowInMenu = String(rawParams.showInMenu || "true") !== "false";
 
     const VALID_CATEGORIES = ["Principal", "Reinos", "Secundária"];
+    const SECTION_LABELS = {
+        "Principal": "Principais",
+        "Reinos": "Reinos",
+        "Secundária": "Secundárias"
+    };
     const STATUS_LABELS = {
         active: "Ativa",
         completed: "Concluída",
@@ -488,11 +493,7 @@
             this._statusFilter = next;
             this.refresh();
             this.scrollTo(0, 0);
-            if (this._data.length > 0) {
-                this.forceSelect(0);
-            } else {
-                this.forceSelect(-1);
-            }
+            this.forceSelect(this.firstQuestIndex());
             this.updateDetailWindow(true);
         }
     };
@@ -502,7 +503,62 @@
     };
 
     Window_AethelisQuestList.prototype.item = function() {
-        return this.index() >= 0 && this._data ? this._data[this.index()] : null;
+        const entry = this.index() >= 0 && this._data ? this._data[this.index()] : null;
+        return entry && !entry.isSection ? entry : null;
+    };
+
+    Window_AethelisQuestList.prototype.isSectionIndex = function(index) {
+        const entry = this._data ? this._data[index] : null;
+        return Boolean(entry && entry.isSection);
+    };
+
+    Window_AethelisQuestList.prototype.firstQuestIndex = function() {
+        return this._data.findIndex(entry => entry && !entry.isSection);
+    };
+
+    Window_AethelisQuestList.prototype.moveCursorBy = function(step, wrap) {
+        const max = this.maxItems();
+        if (this.firstQuestIndex() < 0) return;
+        let index = this.index();
+        for (let i = 0; i < max; i++) {
+            index += step;
+            if (index < 0 || index >= max) {
+                if (!wrap) return;
+                index = (index + max) % max;
+            }
+            if (!this.isSectionIndex(index)) {
+                this.smoothSelect(index);
+                return;
+            }
+        }
+    };
+
+    Window_AethelisQuestList.prototype.cursorDown = function(wrap) {
+        this.moveCursorBy(1, wrap);
+    };
+
+    Window_AethelisQuestList.prototype.cursorUp = function(wrap) {
+        this.moveCursorBy(-1, wrap);
+    };
+
+    Window_AethelisQuestList.prototype.hitIndex = function() {
+        const index = Window_Selectable.prototype.hitIndex.call(this);
+        return this.isSectionIndex(index) ? -1 : index;
+    };
+
+    Window_AethelisQuestList.prototype.ensureCursorVisible = function(smooth) {
+        Window_Selectable.prototype.ensureCursorVisible.call(this, smooth);
+        const above = this.index() - 1;
+        if (above >= 0 && this.isSectionIndex(above)) {
+            const top = above * this.itemHeight();
+            if (this._scrollTargetY > top || this.scrollY() > top) {
+                if (smooth) {
+                    this.smoothScrollTo(0, top);
+                } else {
+                    this.scrollTo(0, top);
+                }
+            }
+        }
     };
 
     Window_AethelisQuestList.prototype.makeItemList = function() {
@@ -510,7 +566,15 @@
             this._data = [];
             return;
         }
-        this._data = $gameSystem.getAethelisQuests(this._statusFilter);
+        const quests = $gameSystem.getAethelisQuests(this._statusFilter);
+        this._data = [];
+        for (const category of VALID_CATEGORIES) {
+            const entries = quests.filter(q => q && normalizeCategory(q.category) === category);
+            if (entries.length > 0) {
+                this._data.push({ isSection: true, category });
+                this._data.push(...entries);
+            }
+        }
     };
 
     Window_AethelisQuestList.prototype.refresh = function() {
@@ -529,23 +593,35 @@
         this.changePaintOpacity(true);
     };
 
-    Window_AethelisQuestList.prototype.categoryShortTag = function(category) {
-        if (category === "Principal") return "[P]";
-        if (category === "Reinos") return "[R]";
-        return "[S]";
+    Window_AethelisQuestList.prototype.sectionLabel = function(category) {
+        return SECTION_LABELS[category] || category;
+    };
+
+    Window_AethelisQuestList.prototype.drawItemBackground = function(index) {
+        if (!this.isSectionIndex(index)) {
+            Window_Selectable.prototype.drawItemBackground.call(this, index);
+        }
+    };
+
+    Window_AethelisQuestList.prototype.drawSection = function(index) {
+        const rect = this.itemLineRect(index);
+        this.changePaintOpacity(true);
+        this.changeTextColor(ColorManager.systemColor());
+        this.drawText(this.sectionLabel(this._data[index].category), rect.x, rect.y, rect.width);
+        this.contents.fillRect(rect.x, rect.y + rect.height - 3, rect.width, 2, ColorManager.systemColor());
+        this.resetTextColor();
     };
 
     Window_AethelisQuestList.prototype.drawItem = function(index) {
         const quest = this._data[index];
         if (!quest) return;
+        if (quest.isSection) {
+            this.drawSection(index);
+            return;
+        }
         const rect = this.itemLineRect(index);
         this.resetTextColor();
         this.changePaintOpacity(quest.status !== "failed");
-
-        const tag = this.categoryShortTag(quest.category);
-        const tagWidth = this.textWidth(tag + " ");
-        this.changeTextColor(ColorManager.systemColor());
-        this.drawText(tag, rect.x, rect.y, tagWidth);
 
         if (quest.status === "completed") {
             this.changeTextColor(ColorManager.powerUpColor());
@@ -556,9 +632,9 @@
         }
         this.drawText(
             resolveActorNameCodes(quest.title || quest.id),
-            rect.x + tagWidth,
+            rect.x,
             rect.y,
-            Math.max(0, rect.width - tagWidth)
+            rect.width
         );
         this.changePaintOpacity(true);
     };
@@ -1019,10 +1095,10 @@
     };
 
     Scene_AethelisQuestLog.prototype.onFilterOk = function() {
-        if (this._listWindow.maxItems() > 0) {
+        if (this._listWindow.firstQuestIndex() >= 0) {
             this._listWindow.activate();
             if (this._listWindow.index() < 0) {
-                this._listWindow.select(0);
+                this._listWindow.select(this._listWindow.firstQuestIndex());
             }
         } else {
             this._filterWindow.activate();

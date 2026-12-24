@@ -44,6 +44,9 @@
  * e sincronizados com $gameSwitches ao iniciar novo jogo, carregar save ou
  * alterar o valor no menu de Opções.
  *
+ * Ao escolher Novo Jogo, as mesmas preferências são perguntadas uma a uma
+ * antes do início da história.
+ *
  * Lê data/aethelis_edition.json para identificar a edição ativa ("full" ou
  * "steam"). Quando a edição não habilita Conteúdo familiar, apenas Cenas +18
  * é exibido e sincronizado.
@@ -171,6 +174,123 @@
     Scene_Options.prototype.maxCommands = function() {
         return _Scene_Options_maxCommands.call(this) + (hasFamilyContent() ? 2 : 1);
     };
+
+    const NEW_GAME_STEPS = [
+        {
+            symbol: "aethelisAdultScenes",
+            textKey: "ui.newGame.adultQuestion",
+            text: "Deseja ativar as Cenas +18?",
+            enabled: () => true
+        },
+        {
+            symbol: "aethelisFamilyContent",
+            textKey: "ui.newGame.familyQuestion",
+            text: "Deseja ativar o Conteúdo familiar?",
+            enabled: hasFamilyContent
+        }
+    ];
+
+    function localized(key, fallback) {
+        return window.AethelisLocale ? window.AethelisLocale.t(key, fallback) : fallback;
+    }
+
+    function Window_AethelisYesNo() {
+        this.initialize(...arguments);
+    }
+
+    Window_AethelisYesNo.prototype = Object.create(Window_Command.prototype);
+    Window_AethelisYesNo.prototype.constructor = Window_AethelisYesNo;
+
+    Window_AethelisYesNo.prototype.makeCommandList = function() {
+        this.addCommand(localized("ui.newGame.yes", "Sim"), "yes");
+        this.addCommand(localized("ui.newGame.no", "Não"), "no");
+    };
+
+    function Scene_AethelisNewGame() {
+        this.initialize(...arguments);
+    }
+
+    Scene_AethelisNewGame.prototype = Object.create(Scene_MenuBase.prototype);
+    Scene_AethelisNewGame.prototype.constructor = Scene_AethelisNewGame;
+
+    Scene_AethelisNewGame.prototype.initialize = function() {
+        Scene_MenuBase.prototype.initialize.call(this);
+        this._steps = NEW_GAME_STEPS.filter(step => step.enabled());
+        this._stepIndex = 0;
+    };
+
+    Scene_AethelisNewGame.prototype.create = function() {
+        Scene_MenuBase.prototype.create.call(this);
+        this._questionWindow = new Window_Help(this.questionWindowRect());
+        this.addWindow(this._questionWindow);
+        this._answerWindow = new Window_AethelisYesNo(this.answerWindowRect());
+        this._answerWindow.setHandler("yes", this.onAnswer.bind(this, true));
+        this._answerWindow.setHandler("no", this.onAnswer.bind(this, false));
+        this._answerWindow.setHandler("cancel", this.onCancel.bind(this));
+        this.addWindow(this._answerWindow);
+        this.showStep();
+    };
+
+    Scene_AethelisNewGame.prototype.questionWindowRect = function() {
+        const ww = Math.min(Graphics.boxWidth, 720);
+        const wh = this.calcWindowHeight(3, false);
+        const wx = (Graphics.boxWidth - ww) / 2;
+        const wy = Math.floor((Graphics.boxHeight - wh) / 2) - 72;
+        return new Rectangle(wx, wy, ww, wh);
+    };
+
+    Scene_AethelisNewGame.prototype.answerWindowRect = function() {
+        const above = this.questionWindowRect();
+        const ww = 240;
+        const wh = this.calcWindowHeight(2, true);
+        const wx = (Graphics.boxWidth - ww) / 2;
+        return new Rectangle(wx, above.y + above.height, ww, wh);
+    };
+
+    Scene_AethelisNewGame.prototype.showStep = function() {
+        const step = this._steps[this._stepIndex];
+        const question = localized(step.textKey, step.text);
+        const note = localized("ui.newGame.note", "Você pode mudar esta escolha depois, no menu Opções.");
+        this._questionWindow.setText(question + "\n" + note);
+        this._answerWindow.selectSymbol(ConfigManager[step.symbol] ? "yes" : "no");
+        this._answerWindow.activate();
+    };
+
+    Scene_AethelisNewGame.prototype.onAnswer = function(value) {
+        ConfigManager[this._steps[this._stepIndex].symbol] = value;
+        this._stepIndex++;
+        if (this._stepIndex < this._steps.length) {
+            this.showStep();
+        } else {
+            this.startNewGame();
+        }
+    };
+
+    Scene_AethelisNewGame.prototype.onCancel = function() {
+        if (this._stepIndex > 0) {
+            this._stepIndex--;
+            this.showStep();
+        } else {
+            this.popScene();
+        }
+    };
+
+    Scene_AethelisNewGame.prototype.startNewGame = function() {
+        ConfigManager.save();
+        DataManager.setupNewGame();
+        this._answerWindow.close();
+        this._questionWindow.close();
+        this.fadeOutAll();
+        SceneManager.clearStack();
+        SceneManager.goto(Scene_Map);
+    };
+
+    Scene_Title.prototype.commandNewGame = function() {
+        this._commandWindow.close();
+        SceneManager.push(Scene_AethelisNewGame);
+    };
+
+    window.Scene_AethelisNewGame = Scene_AethelisNewGame;
 
     window.AethelisOptions = {
         getEdition,

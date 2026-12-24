@@ -11,9 +11,11 @@
 - [x] **Épico `#11` — Prólogo Parte 1 (`#13–#20`, `#27`, concluído 2026-12-09):** DB/CEs `#6–#8`, 12 CGs (`816×624`), `Map002` (Cenas 0–8 + Name Input) e Mundo Real (`Map003`), aprovado nos testes manuais.
 - [x] **Épico `#12` — Prólogo Parte 2 (`#21–#26`, `#28`, concluído 2026-12-09):** `Map004` Floresta (Cena 9), `Map005` Vilarejo 1 provisório (Cena 10 Funeral + `[INÍCIO DA JOGABILIDADE]` + Quest Log + conexões bidirecionais `Map005 ↔ Map004` e `Map005 ↔ Map001`), aprovado nos testes manuais.
 - [x] **Sustentação Prólogo (`#29`, `#30`, `#32` em `#9`, 2026-12-10, PRs `#33`–`#35`):** refinamento das 3 CGs (`PRO_01`, `PRO_06B`, `PRO_10`), SE automotivo CC0 `Aethelis_CarEngine.ogg` e separação de Casa (`Map003`) e Distrito Corporativo (`Map006`) nas cutscenes de carro.
+- [x] **Épicos `#36`–`#38`, `#69` e `#70` (2026-12):** casa da família, Vilarejo 1 jogável, resgate da Liora, inglês completo e builds Steam/Completa.
+- [x] **Revisão do Prólogo Parte 2 (2026-12-23):** rotina por horário, sequência de missões, travas de porão/floresta/ponte, inimigos visíveis, perguntas no Novo Jogo e Carregar no menu (`prologo-parte2-opus-rev1`, aguardando playtest).
 
 ## Backlog Macro
 - [ ] **Épico `#9` — Sustentação:** contínuo sob demanda (0 sub-issues abertas no momento).
-- [ ] Receber descrição definitiva do **Vilarejo 1 + Ato I (Regalia)** (`Vilarejo 1 → Rio → Vilarejo 2 → Capital`, mapas a partir de `Map007`).
+- [ ] **Ato I (Regalia):** `Rio → Vilarejo 2 → Capital`, mapas a partir de `Map016`.
 - [ ] Atos II–V (Feralis, Sylvanel, Celestia, Eldorath, Terras Oni, Clímax e Epílogo).
 - [ ] Migração visual futura (Winlu ou Kokoro Reflections — no radar, somente quando o usuário decidir comprar).

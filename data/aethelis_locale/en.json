@@ -30,11 +30,6 @@
         "Reinos": "Kingdoms",
         "Secundária": "Side"
       },
-      "categoryTags": {
-        "Principal": "[M]",
-        "Reinos": "[K]",
-        "Secundária": "[S]"
-      },
       "emptyList": "No quests.",
       "emptyJournal": "Your Quest Journal is currently empty. Explore Aethelis and talk to inhabitants to record new quests.",
       "emptyFilter": "No quests found in this filter tab.",
@@ -43,7 +38,12 @@
       "locationLabel": "Location",
       "requesterLabel": "Requester",
       "noDescription": "No description recorded.",
-      "objectivesLabel": "Objectives:"
+      "objectivesLabel": "Objectives:",
+      "sections": {
+        "Principal": "Main",
+        "Reinos": "Kingdoms",
+        "Secundária": "Side Quests"
+      }
     },
     "affection": {
       "label": "Affection",
@@ -63,6 +63,16 @@
     "textLog": {
       "choiceFormat": "Choice: {choice}",
       "choiceCancelText": "Cancel"
+    },
+    "menu": {
+      "load": "Load"
+    },
+    "newGame": {
+      "yes": "Yes",
+      "no": "No",
+      "adultQuestion": "Enable 18+ Scenes?",
+      "familyQuestion": "Enable Family Content?",
+      "note": "You can change this later in the Options menu."
     }
   },
   "system": {
@@ -255,7 +265,7 @@
       "objectives": {
         "q1": "Bring a Bundle of Supplies from the Inn.",
         "q2": "Bring Field Herbs for compresses.",
-        "q3": "Accompany \\N[10] on the firewood road (southern forest entrance)."
+        "q3": "Meet \\N[10] on the firewood road (southern forest entrance)."
       }
     },
     "ato1_nova_vida": {
@@ -263,7 +273,9 @@
       "description": "The funeral is over. Explore Village 1 and prepare to seek the truth Elaria mentioned in Regalia.",
       "location": "Village 1",
       "requester": "Elaria",
-      "objectives": {}
+      "objectives": {
+        "vila": "Look after your family and help the villagers."
+      }
     },
     "heranca_pai": {
       "title": "Father's Legacy",
@@ -282,7 +294,13 @@
       "description": "Help your family and the residents of Village 1.",
       "location": "Village 1",
       "requester": "\\N[9]",
-      "objectives": {}
+      "objectives": {
+        "mae": "Help \\N[9] around the house.",
+        "irma": "Help \\N[10] with her chores.",
+        "ravena": "Help Ravena at the inn.",
+        "padre": "Help the Priest at the church.",
+        "descanso": "Go home and sleep until morning."
+      }
     },
     "mae_vila1": {
       "title": "Tending the Home",
@@ -292,7 +310,7 @@
       "objectives": {
         "q1": "Bring Dry Firewood from the edge of the Forest.",
         "q2": "Bring Field Herbs for the stew.",
-        "q3": "Visit the Priest at the Church and return with news."
+        "q3": "Talk to the Priest, then go back to have dinner with \\N[9]."
       }
     },
     "ravena_vila1": {
@@ -341,6 +359,27 @@
         "q1": "Bring Dry Firewood for the furnace.",
         "q2": "Deliver the first batch of Raw Iron Ore.",
         "q3": "Bring Raw Iron Ore and receive the Longsword."
+      }
+    },
+    "resgate_liora": {
+      "title": "Liora's Disappearance",
+      "description": "Liora went to gather moon herbs in the forest and never came back. Find the priestess and bring her home safely.",
+      "location": "Regalia Forest",
+      "requester": "Priest",
+      "objectives": {
+        "pistas": "Follow the trail in the forest to the bandits' hideout.",
+        "liora": "Rescue Liora.",
+        "templo": "Investigate the rune deep in the cave.",
+        "padre": "Return to the church and speak with the Priest."
+      }
+    },
+    "investigar_ponte": {
+      "title": "Investigate the Bridge",
+      "description": "The hunters and mercenaries sent to the bridge have not returned. Find out what happened.",
+      "location": "Divider River Bridge",
+      "requester": "Priest",
+      "objectives": {
+        "ponte": "Take the south road to the bridge."
       }
     }
   },
@@ -2274,6 +2313,16 @@
           "c0": {
             "type": "text",
             "lines": [
+              "The bridge is off limits until the hunters",
+              "return. I still have things to settle in",
+              "the village before I travel on."
+            ]
+          }
+        },
+        "ev2.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
               "Dividing River — The bridge leads to eastern Regalia."
             ]
           }
@@ -2691,15 +2740,15 @@
             ]
           }
         },
-        "ev10.p0": {
-          "c1": {
+        "ev10.p1": {
+          "c4": {
             "type": "text",
             "lines": [
               "\\N[1], help! These two",
               "blocked the firewood road!"
             ]
           },
-          "c4": {
+          "c7": {
             "type": "text",
             "lines": [
               "Out of the way, kid! We just want to take",
@@ -2707,24 +2756,32 @@
               "your sister."
             ]
           },
-          "c8": {
+          "c23": {
             "type": "text",
             "lines": [
               "Don't you lay a finger on \\N[10]!"
             ]
           },
-          "c11": {
+          "c26": {
             "type": "text",
             "lines": [
               "Damn! This kid knows how to fight! Let's get",
               "out of here!"
             ]
           },
-          "c14": {
+          "c38": {
             "type": "text",
             "lines": [
               "You did it, \\N[1]! Thank you for",
               "protecting me!"
+            ]
+          },
+          "c43": {
+            "type": "text",
+            "lines": [
+              "I'll take the basket home. Oh, and stop by",
+              "the Inn tomorrow: Ravena could use a",
+              "strong pair of arms."
             ]
           }
         },
@@ -2805,40 +2862,8 @@
             ]
           }
         },
-        "ev9.p1": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "It still hurts so much, \\N[1]… but knowing",
-              "you're standing strong beside us gives me",
-              "strength. Rest whenever you need to."
-            ]
-          }
-        },
-        "ev10.p1": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "The whole village respected Dad so much,",
-              "\\N[1]. If you need to head into the forest",
-              "or take the southern road, please be",
-              "very careful!"
-            ]
-          }
-        },
-        "ev11.p1": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "The doors of the church and my prayers",
-              "will always be open to your family, \\N[1].",
-              "May the light guide your steps across",
-              "Regalia."
-            ]
-          }
-        },
         "ev12.p1": {
-          "c0": {
+          "c1": {
             "type": "text",
             "lines": [
               "My condolences for your father, young man.",
@@ -2846,9 +2871,123 @@
               "following the southern road leads out to",
               "the plains of Regalia."
             ]
+          },
+          "c9": {
+            "type": "text",
+            "lines": [
+              "You're really going to the bridge? Then",
+              "take our hopes with you. No one has come",
+              "back from there in days."
+            ]
+          },
+          "c16": {
+            "type": "text",
+            "lines": [
+              "The priestess is back! This village owes",
+              "you, \\N[1]."
+            ]
+          },
+          "c22": {
+            "type": "text",
+            "lines": [
+              "Armed men were seen in the woods to the",
+              "north. If you're going after Liora, don't",
+              "go unprepared."
+            ]
+          },
+          "c29": {
+            "type": "text",
+            "lines": [
+              "Your mother is a strong woman, but no one",
+              "carries a household alone. Stay close to",
+              "her."
+            ]
+          },
+          "c36": {
+            "type": "text",
+            "lines": [
+              "I saw your sister hauling heavy loads by",
+              "herself again. Lend her a hand, lad."
+            ]
+          },
+          "c42": {
+            "type": "text",
+            "lines": [
+              "Ravena is looking for someone strong to",
+              "help at the Inn. I thought of you right",
+              "away."
+            ]
+          },
+          "c49": {
+            "type": "text",
+            "lines": [
+              "The Priest is at the church with the sick.",
+              "I know he'd welcome some help."
+            ]
+          },
+          "c54": {
+            "type": "text",
+            "lines": [
+              "Everyone in the village speaks well of",
+              "you. Your father would be proud."
+            ]
           }
         },
-        "ev23.p0": {
+        "ev19.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "The forest can wait. First I need to sort",
+              "things out at home with my mother."
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "It's too dark to go into the forest. I'd",
+              "better sleep and come back in the morning."
+            ]
+          }
+        },
+        "ev20.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "The forest can wait. First I need to sort",
+              "things out at home with my mother."
+            ]
+          },
+          "c10": {
+            "type": "text",
+            "lines": [
+              "It's too dark to go into the forest. I'd",
+              "better sleep and come back in the morning."
+            ]
+          }
+        },
+        "ev21.p0": {
+          "c9": {
+            "type": "text",
+            "lines": [
+              "The Priest asked everyone to stay off the",
+              "south road until the hunters return from",
+              "the bridge. And I'm still needed here in",
+              "the village."
+            ]
+          }
+        },
+        "ev22.p0": {
+          "c9": {
+            "type": "text",
+            "lines": [
+              "The Priest asked everyone to stay off the",
+              "south road until the hunters return from",
+              "the bridge. And I'm still needed here in",
+              "the village."
+            ]
+          }
+        },
+        "ev23.p1": {
           "c0": {
             "type": "text",
             "lines": [
@@ -2875,336 +3014,6 @@
               "The basement is dark and locked.",
               "Better talk to my mother",
               "first."
-            ]
-          }
-        },
-        "ev4.p0": {
-          "c1": {
-            "type": "text",
-            "lines": [
-              "Before talking, choose your mother's name",
-              "(or confirm the default)."
-            ]
-          },
-          "c8": {
-            "type": "text",
-            "lines": [
-              "Good morning, \\N[1]. Your father never",
-              "liked talking about it… but before he",
-              "was a woodcutter, he used to be an",
-              "adventurer."
-            ]
-          },
-          "c13": {
-            "type": "text",
-            "lines": [
-              "He always said that if anything ever",
-              "happened to him, he wanted you to",
-              "inherit what he left behind."
-            ]
-          },
-          "c17": {
-            "type": "text",
-            "lines": [
-              "At the back of the basement is a chest he",
-              "locked himself. Nobody has gone down there",
-              "in years… there might be rats. Please be",
-              "careful."
-            ]
-          }
-        },
-        "ev4.p1": {
-          "c1": {
-            "type": "text",
-            "lines": [
-              "Before talking, choose your mother's name",
-              "(or confirm the default)."
-            ]
-          },
-          "c8": {
-            "type": "text",
-            "lines": [
-              "The basement stairs are in the eastern",
-              "corner of the room. Be very careful down",
-              "there, \\N[1]."
-            ]
-          }
-        },
-        "ev4.p2": {
-          "c1": {
-            "type": "text",
-            "lines": [
-              "Before talking, choose your mother's name",
-              "(or confirm the default)."
-            ]
-          },
-          "c8": {
-            "type": "text",
-            "lines": [
-              "You cleared out the basement and found",
-              "your father's chest… Thank you, my",
-              "son."
-            ]
-          },
-          "c12": {
-            "type": "text",
-            "lines": [
-              "Your father would be so proud of you,",
-              "\\N[1]."
-            ]
-          },
-          "c15": {
-            "type": "text",
-            "lines": [
-              "(She smiles warmly, her cheeks faintly",
-              "flushed with happiness.)"
-            ]
-          },
-          "c19": {
-            "type": "text",
-            "lines": [
-              "With you looking after the house and",
-              "walking this path, I feel like we'll be",
-              "alright. Whenever you'd like, take a walk",
-              "around the village."
-            ]
-          }
-        },
-        "ev4.p3": {
-          "c2": {
-            "type": "text",
-            "lines": [
-              "How wonderful, \\N[1]! This dry firewood",
-              "will keep the house warm all night",
-              "long."
-            ]
-          },
-          "c6": {
-            "type": "text",
-            "lines": [
-              "Take this for your travels, my",
-              "son."
-            ]
-          },
-          "c14": {
-            "type": "text",
-            "lines": [
-              "If you can, bring some Field Herbs from",
-              "the edge of the forest too so I can make",
-              "a hearty stew."
-            ]
-          },
-          "c21": {
-            "type": "text",
-            "lines": [
-              "Son, we're almost out of firewood. Could",
-              "you gather some Dry Firewood at the",
-              "southern edge of the forest north of the",
-              "village?"
-            ]
-          }
-        },
-        "ev4.p4": {
-          "c2": {
-            "type": "text",
-            "lines": [
-              "These herbs are so fresh! Their scent has",
-              "already brightened up the whole",
-              "kitchen."
-            ]
-          },
-          "c11": {
-            "type": "text",
-            "lines": [
-              "I have one last favor: stop by the Church,",
-              "speak with the Priest to see if he needs",
-              "anything, and then come back so we can",
-              "have dinner"
-            ]
-          },
-          "c16": {
-            "type": "text",
-            "lines": [
-              "together."
-            ]
-          },
-          "c19": {
-            "type": "text",
-            "lines": [
-              "I still need Field Herbs for the stew,",
-              "\\N[1]. You can find them right at the",
-              "southern entrance of the forest."
-            ]
-          }
-        },
-        "ev4.p5": {
-          "c1": {
-            "type": "text",
-            "lines": [
-              "You already spoke with the Priest and even",
-              "helped out at the church? I'm so proud to",
-              "see the man you're becoming."
-            ]
-          },
-          "c10": {
-            "type": "text",
-            "lines": [
-              "That evening, \\N[1], \\N[9], and \\N[10] have",
-              "dinner together by the hearth. For the first",
-              "time since the funeral, the house is filled",
-              "with warmth and gentle laughter."
-            ]
-          },
-          "c15": {
-            "type": "text",
-            "lines": [
-              "Thank you for taking care of both of us,",
-              "\\N[1]. Keep this potion with you."
-            ]
-          },
-          "c24": {
-            "type": "text",
-            "lines": [
-              "Go to the village Church and help the",
-              "Priest with whatever he needs first, then",
-              "come back so we can have dinner",
-              "together."
-            ]
-          }
-        },
-        "ev4.p6": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "The house is in good order thanks to you,",
-              "\\N[1]. If you have spare time, check on",
-              "\\N[10], Ravena, the Priest, and the",
-              "neighbors around the village."
-            ]
-          }
-        },
-        "ev5.p0": {
-          "c1": {
-            "type": "text",
-            "lines": [
-              "Before continuing, choose what you'd like to",
-              "call your sister:"
-            ]
-          },
-          "c7": {
-            "type": "text",
-            "lines": [
-              "Talk to \\N[9] first, brother. She wanted",
-              "to ask for your help with the",
-              "basement."
-            ]
-          }
-        },
-        "ev5.p1": {
-          "c1": {
-            "type": "text",
-            "lines": [
-              "Before continuing, choose what you'd like to",
-              "call your sister:"
-            ]
-          },
-          "c9": {
-            "type": "text",
-            "lines": [
-              "Thank you, \\N[1]! With these supplies",
-              "from the inn, the pantry will last us all",
-              "week."
-            ]
-          },
-          "c18": {
-            "type": "text",
-            "lines": [
-              "Now we just need some Field Herbs to make",
-              "compresses for \\N[9]'s hands."
-            ]
-          },
-          "c25": {
-            "type": "text",
-            "lines": [
-              "Brother, could you fetch a Bundle of",
-              "Supplies over at Ravena's Inn? The crate",
-              "is right by the entrance to the main",
-              "hall."
-            ]
-          }
-        },
-        "ev5.p2": {
-          "c1": {
-            "type": "text",
-            "lines": [
-              "Before continuing, choose what you'd like to",
-              "call your sister:"
-            ]
-          },
-          "c9": {
-            "type": "text",
-            "lines": [
-              "Perfect! You always get things done so",
-              "quickly, \\N[1]."
-            ]
-          },
-          "c17": {
-            "type": "text",
-            "lines": [
-              "Brother, I need to head up to the forest",
-              "entrance to the north to gather more",
-              "firewood. There have been some shady guys",
-              "hanging around there — could you"
-            ]
-          },
-          "c22": {
-            "type": "text",
-            "lines": [
-              "meet me at the Forest entrance?"
-            ]
-          },
-          "c25": {
-            "type": "text",
-            "lines": [
-              "If you pass by the forest entrance, please",
-              "bring back Field Herbs so I can make",
-              "compresses for \\N[9]."
-            ]
-          }
-        },
-        "ev5.p3": {
-          "c1": {
-            "type": "text",
-            "lines": [
-              "Before continuing, choose what you'd like to",
-              "call your sister:"
-            ]
-          },
-          "c7": {
-            "type": "text",
-            "lines": [
-              "Let's head to the southern Forest entrance",
-              "north of the village for the firewood.",
-              "Stay alert — word is there are brutes",
-              "prowling the road."
-            ]
-          }
-        },
-        "ev5.p4": {
-          "c1": {
-            "type": "text",
-            "lines": [
-              "Before continuing, choose what you'd like to",
-              "call your sister:"
-            ]
-          },
-          "c7": {
-            "type": "text",
-            "lines": [
-              "I'm so glad you were with me on the",
-              "firewood road, \\N[1]. You fought so",
-              "bravely! I'm not scared anymore with you",
-              "around."
             ]
           }
         },
@@ -3244,14 +3053,14 @@
           }
         },
         "ev7.p0": {
-          "c2": {
+          "c7": {
             "type": "text",
             "lines": [
               "\\N[1]! Forgive me for knocking so early,",
               "but it's urgent…"
             ]
           },
-          "c5": {
+          "c10": {
             "type": "text",
             "lines": [
               "Liora went into the forest last night to",
@@ -3260,7 +3069,7 @@
               "a terrible feeling about this."
             ]
           },
-          "c10": {
+          "c15": {
             "type": "text",
             "lines": [
               "The hunters and mercenaries still haven't",
@@ -3269,7 +3078,7 @@
               "you can find her?"
             ]
           },
-          "c15": {
+          "c20": {
             "type": "text",
             "lines": [
               "Leave it to me, Priest. I'm heading into",
@@ -3283,13 +3092,13 @@
       "displayName": "Family Home — Upper Floor",
       "events": {
         "ev1.p0": {
-          "c2": {
+          "c1": {
             "type": "text",
             "lines": [
               "The night after the funeral passed slowly."
             ]
           },
-          "c7": {
+          "c6": {
             "type": "text",
             "lines": [
               "I'm really here… in Aethelis.",
@@ -3302,6 +3111,14 @@
     "Map009": {
       "displayName": "Family Home — Basement",
       "events": {
+        "ev1.p0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Clear out the rats first."
+            ]
+          }
+        },
         "ev2.p0": {
           "c0": {
             "type": "text",
@@ -3371,7 +3188,14 @@
       "displayName": "Inn",
       "events": {
         "ev3.p0": {
-          "c3": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "I heard about Liora. Work can wait,",
+              "\\N[1]. Go bring that girl back."
+            ]
+          },
+          "c9": {
             "type": "text",
             "lines": [
               "Oh, before I forget: I heard your neighbor",
@@ -3379,30 +3203,36 @@
               "Tonic for her husband. Take this flask on"
             ]
           },
-          "c8": {
+          "c14": {
             "type": "text",
             "lines": [
               "the house, handsome."
             ]
           },
-          "c16": {
+          "c22": {
             "type": "text",
             "lines": [
-              "Look who came back carrying the whole",
-              "bundle without even breaking a sweat...",
-              "I've always had a soft spot for brave and",
-              "helpful young men, \\N[1]."
+              "I'm sorry about your father, \\N[1]. Stay",
+              "with your mother today. My door is always",
+              "open."
             ]
           },
-          "c26": {
+          "c29": {
             "type": "text",
             "lines": [
-              "If you want another little treat from me,",
-              "bring some Dry Firewood from the forest to",
-              "keep my fireplace burning tonight."
+              "I've got work for you, but help your",
+              "mother first. Family comes first, dear."
             ]
           },
-          "c34": {
+          "c35": {
+            "type": "text",
+            "lines": [
+              "Your sister came by looking for you. See",
+              "what she needs, then come back and we'll",
+              "talk about work."
+            ]
+          },
+          "c48": {
             "type": "text",
             "lines": [
               "Well, well... look who grew up into quite",
@@ -3410,7 +3240,7 @@
               "\\N[1]."
             ]
           },
-          "c38": {
+          "c52": {
             "type": "text",
             "lines": [
               "I've always liked brave young men... and",
@@ -3419,15 +3249,47 @@
               "crate near the door"
             ]
           },
-          "c43": {
+          "c57": {
             "type": "text",
             "lines": [
               "and bring it over to the counter for me?"
             ]
+          },
+          "c64": {
+            "type": "text",
+            "lines": [
+              "The Bundle of Supplies is in the crate by",
+              "the door, dear. Bring it here to the",
+              "counter."
+            ]
+          },
+          "c74": {
+            "type": "text",
+            "lines": [
+              "Look who came back carrying the whole",
+              "bundle without even breaking a sweat...",
+              "I've always had a soft spot for brave and",
+              "helpful young men, \\N[1]."
+            ]
+          },
+          "c84": {
+            "type": "text",
+            "lines": [
+              "If you want another little treat from me,",
+              "bring some Dry Firewood from the forest to",
+              "keep my fireplace burning tonight."
+            ]
           }
         },
         "ev3.p1": {
-          "c3": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "I heard about Liora. Work can wait,",
+              "\\N[1]. Go bring that girl back."
+            ]
+          },
+          "c9": {
             "type": "text",
             "lines": [
               "Oh, before I forget: here's the",
@@ -3435,7 +3297,30 @@
               "Consider it a gift from me, darling."
             ]
           },
-          "c13": {
+          "c19": {
+            "type": "text",
+            "lines": [
+              "I'm sorry about your father, \\N[1]. Stay",
+              "with your mother today. My door is always",
+              "open."
+            ]
+          },
+          "c26": {
+            "type": "text",
+            "lines": [
+              "I've got work for you, but help your",
+              "mother first. Family comes first, dear."
+            ]
+          },
+          "c32": {
+            "type": "text",
+            "lines": [
+              "Your sister came by looking for you. See",
+              "what she needs, then come back and we'll",
+              "talk about work."
+            ]
+          },
+          "c44": {
             "type": "text",
             "lines": [
               "Wonderful work, \\N[1]. The crowd has",
@@ -3444,7 +3329,7 @@
               "properly."
             ]
           },
-          "c24": {
+          "c56": {
             "type": "text",
             "lines": [
               "I knew I could count on a brave young man",
@@ -3453,7 +3338,7 @@
               "darling."
             ]
           },
-          "c35": {
+          "c67": {
             "type": "text",
             "lines": [
               "Early tomorrow I'll need fresh Field Herbs",
@@ -3461,7 +3346,7 @@
               "some for me?"
             ]
           },
-          "c40": {
+          "c72": {
             "type": "text",
             "lines": [
               "I'm still waiting on that Dry Firewood for",
@@ -3471,21 +3356,59 @@
           }
         },
         "ev3.p2": {
-          "c3": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "I heard about Liora. Work can wait,",
+              "\\N[1]. Go bring that girl back."
+            ]
+          },
+          "c9": {
             "type": "text",
             "lines": [
               "Here's the Invigorating Tonic for Clarice,",
               "darling."
             ]
           },
-          "c12": {
+          "c18": {
+            "type": "text",
+            "lines": [
+              "I'm sorry about your father, \\N[1]. Stay",
+              "with your mother today. My door is always",
+              "open."
+            ]
+          },
+          "c25": {
+            "type": "text",
+            "lines": [
+              "I've got work for you, but help your",
+              "mother first. Family comes first, dear."
+            ]
+          },
+          "c31": {
+            "type": "text",
+            "lines": [
+              "Your sister came by looking for you. See",
+              "what she needs, then come back and we'll",
+              "talk about work."
+            ]
+          },
+          "c42": {
+            "type": "text",
+            "lines": [
+              "It's late, \\N[1]. Go get some sleep and",
+              "bring me the Field Herbs tomorrow, nice",
+              "and fresh."
+            ]
+          },
+          "c50": {
             "type": "text",
             "lines": [
               "What a lovely aroma... you're talented at",
               "everything you do, aren't you?"
             ]
           },
-          "c20": {
+          "c58": {
             "type": "text",
             "lines": [
               "To wrap up our little errands in style,",
@@ -3494,14 +3417,14 @@
               "always"
             ]
           },
-          "c25": {
+          "c63": {
             "type": "text",
             "lines": [
               "makes wonderful ones. Afterward, I'd like",
               "to talk with you in the private room."
             ]
           },
-          "c30": {
+          "c68": {
             "type": "text",
             "lines": [
               "I still need those Field Herbs, \\N[1].",
@@ -3511,14 +3434,44 @@
           }
         },
         "ev3.p3": {
-          "c3": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "I heard about Liora. Work can wait,",
+              "\\N[1]. Go bring that girl back."
+            ]
+          },
+          "c9": {
             "type": "text",
             "lines": [
               "Here's the Invigorating Tonic for Clarice,",
               "darling."
             ]
           },
-          "c12": {
+          "c18": {
+            "type": "text",
+            "lines": [
+              "I'm sorry about your father, \\N[1]. Stay",
+              "with your mother today. My door is always",
+              "open."
+            ]
+          },
+          "c25": {
+            "type": "text",
+            "lines": [
+              "I've got work for you, but help your",
+              "mother first. Family comes first, dear."
+            ]
+          },
+          "c31": {
+            "type": "text",
+            "lines": [
+              "Your sister came by looking for you. See",
+              "what she needs, then come back and we'll",
+              "talk about work."
+            ]
+          },
+          "c43": {
             "type": "text",
             "lines": [
               "You really brought the candle... Come with",
@@ -3526,7 +3479,13 @@
               "My shift ended early tonight."
             ]
           },
-          "c24": {
+          "c56": {
+            "type": "text",
+            "lines": [
+              "The next morning…"
+            ]
+          },
+          "c59": {
             "type": "text",
             "lines": [
               "That was an unforgettable night, \\N[1].",
@@ -3535,13 +3494,20 @@
               "care of"
             ]
           },
-          "c29": {
+          "c64": {
             "type": "text",
             "lines": [
               "you around here."
             ]
           },
-          "c38": {
+          "c74": {
+            "type": "text",
+            "lines": [
+              "Oh, and the Priest was asking for you.",
+              "Stop by the church when you can, dear."
+            ]
+          },
+          "c78": {
             "type": "text",
             "lines": [
               "Ask Liora at the Church for a Consecrated",
@@ -3551,19 +3517,33 @@
           }
         },
         "ev3.p4": {
-          "c3": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "I heard about Liora. Work can wait,",
+              "\\N[1]. Go bring that girl back."
+            ]
+          },
+          "c9": {
             "type": "text",
             "lines": [
               "Need the Invigorating Tonic for Clarice?",
               "Go right ahead and take it, darling."
             ]
           },
-          "c10": {
+          "c16": {
             "type": "text",
             "lines": [
               "My door and my counter are always open for",
               "you, \\N[1]. Take care out on the roads,",
               "alright?"
+            ]
+          },
+          "c21": {
+            "type": "text",
+            "lines": [
+              "The Priest is still waiting for you at the",
+              "church."
             ]
           }
         },
@@ -3575,11 +3555,18 @@
               "Supplies."
             ]
           },
-          "c7": {
+          "c9": {
             "type": "text",
             "lines": [
               "You picked up a neatly packed Bundle of",
               "Supplies."
+            ]
+          },
+          "c14": {
+            "type": "text",
+            "lines": [
+              "A crate of supply bundles belonging to the inn. Better",
+              "not touch it unless someone asks."
             ]
           }
         }
@@ -3588,196 +3575,6 @@
     "Map011": {
       "displayName": "Church",
       "events": {
-        "ev2.p0": {
-          "c2": {
-            "type": "text",
-            "lines": [
-              "May the Goddess bless your hands, \\N[1].",
-              "These herbs will ease the fever of the",
-              "village elders."
-            ]
-          },
-          "c11": {
-            "type": "text",
-            "lines": [
-              "Now I ask another favor: speak with the",
-              "priestess Liora in the sacristy to the",
-              "left and bring me a Consecrated Candle for",
-              "the altar."
-            ]
-          },
-          "c19": {
-            "type": "text",
-            "lines": [
-              "Peace be with you, \\N[1]. I see an",
-              "uncommon strength in your eyes — perhaps",
-              "even the call of the ancient Fragments of",
-              "the Goddess that watch over the"
-            ]
-          },
-          "c24": {
-            "type": "text",
-            "lines": [
-              "five kingdoms of Aethelis."
-            ]
-          },
-          "c26": {
-            "type": "text",
-            "lines": [
-              "While you prepare for what lies ahead,",
-              "could you help our small parish? I need",
-              "Field Herbs for the sick elders."
-            ]
-          }
-        },
-        "ev2.p1": {
-          "c2": {
-            "type": "text",
-            "lines": [
-              "Excellent! The light of this candle",
-              "consecrated by Liora keeps hope alive",
-              "beneath this roof."
-            ]
-          },
-          "c11": {
-            "type": "text",
-            "lines": [
-              "To finish your tasks for me before new",
-              "word arrives, bring Dry Firewood for the",
-              "parish shelter — and stay alert along the",
-              "forest"
-            ]
-          },
-          "c16": {
-            "type": "text",
-            "lines": [
-              "paths."
-            ]
-          },
-          "c19": {
-            "type": "text",
-            "lines": [
-              "Speak with the priestess Liora over to the",
-              "left. She will prepare the Consecrated",
-              "Candle for the altar."
-            ]
-          }
-        },
-        "ev2.p2": {
-          "c2": {
-            "type": "text",
-            "lines": [
-              "You fulfilled every request with humility",
-              "and courage, \\N[1]. Allow me to grant you",
-              "a blessing."
-            ]
-          },
-          "c8": {
-            "type": "text",
-            "lines": [
-              "Your dedication to the village is",
-              "admirable, \\N[1]. May the divine light",
-              "guide your steps."
-            ]
-          },
-          "c18": {
-            "type": "text",
-            "lines": [
-              "Keep growing stronger here in the village.",
-              "Soon I will have an even more urgent",
-              "matter to discuss with you."
-            ]
-          },
-          "c24": {
-            "type": "text",
-            "lines": [
-              "Bring Dry Firewood from the edge of the",
-              "forest so we can warm the parish shelter,",
-              "my boy."
-            ]
-          }
-        },
-        "ev2.p3": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "You have already done a great service for",
-              "the church, \\N[1]. Rest and prepare — the",
-              "road beyond the villages will soon open."
-            ]
-          }
-        },
-        "ev2.p4": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "Please, \\N[1], hurry to the Forest of",
-              "Regalia north of the village. I pray that",
-              "Liora is safe!"
-            ]
-          }
-        },
-        "ev2.p5": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "Thank the Goddess, Liora returned safe and",
-              "sound! Did you manage to discover what the",
-              "bandits wanted with that rune in the cave?"
-            ]
-          }
-        },
-        "ev2.p6": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "Thank you so much for bringing Liora back",
-              "safely, \\N[1]. So that rune truly hid an",
-              "ancient temple of the Goddess…"
-            ]
-          },
-          "c5": {
-            "type": "text",
-            "lines": [
-              "The signs are gathering far too quickly.",
-              "I have an important request for the two of",
-              "you."
-            ]
-          },
-          "c9": {
-            "type": "text",
-            "lines": [
-              "\\N[1], Liora… go to the bridge and find",
-              "out why the hunters and mercenaries still",
-              "haven't returned from their expedition."
-            ]
-          },
-          "c14": {
-            "type": "text",
-            "lines": [
-              "I'll go with you, \\N[1]. If something is",
-              "happening at the bridge, we'll uncover it",
-              "together."
-            ]
-          },
-          "c20": {
-            "type": "text",
-            "lines": [
-              "Prologue — Part II complete! The road to the",
-              "bridge awaits in the next arc."
-            ]
-          }
-        },
-        "ev2.p7": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "May the Goddess's light guide you both to",
-              "the bridge, \\N[1] and Liora. Be careful",
-              "out there."
-            ]
-          }
-        },
         "ev3.p0": {
           "c1": {
             "type": "text",
@@ -3847,502 +3644,6 @@
     "Map012": {
       "displayName": "Bandits' Cave",
       "events": {
-        "ev12.p0": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "Enough wasting time, priestess! Use your",
-              "sacred power on this rune right now and",
-              "open the treasure!"
-            ]
-          },
-          "c4": {
-            "type": "text",
-            "lines": [
-              "I already told you no! I will never use",
-              "the Goddess's blessing to feed your",
-              "greed!"
-            ]
-          },
-          "c8": {
-            "type": "text",
-            "lines": [
-              "Stubborn girl… If you won't cooperate the",
-              "easy way, my men will make you change your",
-              "mind soon enough!"
-            ]
-          },
-          "c12": {
-            "type": "text",
-            "lines": [
-              "(They've surrounded Liora in front of the",
-              "rune… What do I do?!)"
-            ]
-          },
-          "c15": {
-            "type": "choices",
-            "choices": [
-              "Help immediately",
-              "Wait and see, then help later"
-            ]
-          },
-          "c17": {
-            "type": "text",
-            "lines": [
-              "Let Liora go right now!"
-            ]
-          },
-          "c19": {
-            "type": "text",
-            "lines": [
-              "Who the hell are you?! Finish off this",
-              "meddler!"
-            ]
-          },
-          "c29": {
-            "type": "text",
-            "lines": [
-              "Stop… please, don't come any closer!"
-            ]
-          },
-          "c31": {
-            "type": "text",
-            "lines": [
-              "Enough! I won't let you lay a single",
-              "finger on her!"
-            ]
-          },
-          "c35": {
-            "type": "text",
-            "lines": [
-              "A damn last-minute hero! Get him!"
-            ]
-          },
-          "c41": {
-            "type": "text",
-            "lines": [
-              "Damn our luck… Fall back! Let's get out of",
-              "here!"
-            ]
-          },
-          "c47": {
-            "type": "text",
-            "lines": [
-              "You… took a little while, but I knew you",
-              "would come. Thank you for being here",
-              "now…"
-            ]
-          },
-          "c52": {
-            "type": "text",
-            "lines": [
-              "You came… The Priest sent you, didn't he?",
-              "Thank you for acting so quickly!"
-            ]
-          },
-          "c56": {
-            "type": "text",
-            "lines": [
-              "The Priest was terribly worried. Are you",
-              "alright?"
-            ]
-          },
-          "c59": {
-            "type": "text",
-            "lines": [
-              "I'm alright, thank the Goddess — and thank",
-              "you. Let me come with you: my healing and",
-              "light magic will be useful on the way",
-              "back."
-            ]
-          },
-          "c66": {
-            "type": "text",
-            "lines": [
-              "Liora joined the party!"
-            ]
-          },
-          "c68": {
-            "type": "text",
-            "lines": [
-              "Wait… that rune on the north wall is still",
-              "pulsing. Let's examine it before we head",
-              "back."
-            ]
-          }
-        },
-        "ev13.p0": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "Enough wasting time, priestess! Use your",
-              "sacred power on this rune right now and",
-              "open the treasure!"
-            ]
-          },
-          "c4": {
-            "type": "text",
-            "lines": [
-              "I already told you no! I will never use",
-              "the Goddess's blessing to feed your",
-              "greed!"
-            ]
-          },
-          "c8": {
-            "type": "text",
-            "lines": [
-              "Stubborn girl… If you won't cooperate the",
-              "easy way, my men will make you change your",
-              "mind soon enough!"
-            ]
-          },
-          "c12": {
-            "type": "text",
-            "lines": [
-              "(They've surrounded Liora in front of the",
-              "rune… What do I do?!)"
-            ]
-          },
-          "c15": {
-            "type": "choices",
-            "choices": [
-              "Help immediately",
-              "Wait and see, then help later"
-            ]
-          },
-          "c17": {
-            "type": "text",
-            "lines": [
-              "Let Liora go right now!"
-            ]
-          },
-          "c19": {
-            "type": "text",
-            "lines": [
-              "Who the hell are you?! Finish off this",
-              "meddler!"
-            ]
-          },
-          "c29": {
-            "type": "text",
-            "lines": [
-              "Stop… please, don't come any closer!"
-            ]
-          },
-          "c31": {
-            "type": "text",
-            "lines": [
-              "Enough! I won't let you lay a single",
-              "finger on her!"
-            ]
-          },
-          "c35": {
-            "type": "text",
-            "lines": [
-              "A damn last-minute hero! Get him!"
-            ]
-          },
-          "c41": {
-            "type": "text",
-            "lines": [
-              "Damn our luck… Fall back! Let's get out of",
-              "here!"
-            ]
-          },
-          "c47": {
-            "type": "text",
-            "lines": [
-              "You… took a little while, but I knew you",
-              "would come. Thank you for being here",
-              "now…"
-            ]
-          },
-          "c52": {
-            "type": "text",
-            "lines": [
-              "You came… The Priest sent you, didn't he?",
-              "Thank you for acting so quickly!"
-            ]
-          },
-          "c56": {
-            "type": "text",
-            "lines": [
-              "The Priest was terribly worried. Are you",
-              "alright?"
-            ]
-          },
-          "c59": {
-            "type": "text",
-            "lines": [
-              "I'm alright, thank the Goddess — and thank",
-              "you. Let me come with you: my healing and",
-              "light magic will be useful on the way",
-              "back."
-            ]
-          },
-          "c66": {
-            "type": "text",
-            "lines": [
-              "Liora joined the party!"
-            ]
-          },
-          "c68": {
-            "type": "text",
-            "lines": [
-              "Wait… that rune on the north wall is still",
-              "pulsing. Let's examine it before we head",
-              "back."
-            ]
-          }
-        },
-        "ev14.p0": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "Enough wasting time, priestess! Use your",
-              "sacred power on this rune right now and",
-              "open the treasure!"
-            ]
-          },
-          "c4": {
-            "type": "text",
-            "lines": [
-              "I already told you no! I will never use",
-              "the Goddess's blessing to feed your",
-              "greed!"
-            ]
-          },
-          "c8": {
-            "type": "text",
-            "lines": [
-              "Stubborn girl… If you won't cooperate the",
-              "easy way, my men will make you change your",
-              "mind soon enough!"
-            ]
-          },
-          "c12": {
-            "type": "text",
-            "lines": [
-              "(They've surrounded Liora in front of the",
-              "rune… What do I do?!)"
-            ]
-          },
-          "c15": {
-            "type": "choices",
-            "choices": [
-              "Help immediately",
-              "Wait and see, then help later"
-            ]
-          },
-          "c17": {
-            "type": "text",
-            "lines": [
-              "Let Liora go right now!"
-            ]
-          },
-          "c19": {
-            "type": "text",
-            "lines": [
-              "Who the hell are you?! Finish off this",
-              "meddler!"
-            ]
-          },
-          "c29": {
-            "type": "text",
-            "lines": [
-              "Stop… please, don't come any closer!"
-            ]
-          },
-          "c31": {
-            "type": "text",
-            "lines": [
-              "Enough! I won't let you lay a single",
-              "finger on her!"
-            ]
-          },
-          "c35": {
-            "type": "text",
-            "lines": [
-              "A damn last-minute hero! Get him!"
-            ]
-          },
-          "c41": {
-            "type": "text",
-            "lines": [
-              "Damn our luck… Fall back! Let's get out of",
-              "here!"
-            ]
-          },
-          "c47": {
-            "type": "text",
-            "lines": [
-              "You… took a little while, but I knew you",
-              "would come. Thank you for being here",
-              "now…"
-            ]
-          },
-          "c52": {
-            "type": "text",
-            "lines": [
-              "You came… The Priest sent you, didn't he?",
-              "Thank you for acting so quickly!"
-            ]
-          },
-          "c56": {
-            "type": "text",
-            "lines": [
-              "The Priest was terribly worried. Are you",
-              "alright?"
-            ]
-          },
-          "c59": {
-            "type": "text",
-            "lines": [
-              "I'm alright, thank the Goddess — and thank",
-              "you. Let me come with you: my healing and",
-              "light magic will be useful on the way",
-              "back."
-            ]
-          },
-          "c66": {
-            "type": "text",
-            "lines": [
-              "Liora joined the party!"
-            ]
-          },
-          "c68": {
-            "type": "text",
-            "lines": [
-              "Wait… that rune on the north wall is still",
-              "pulsing. Let's examine it before we head",
-              "back."
-            ]
-          }
-        },
-        "ev15.p0": {
-          "c0": {
-            "type": "text",
-            "lines": [
-              "Enough wasting time, priestess! Use your",
-              "sacred power on this rune right now and",
-              "open the treasure!"
-            ]
-          },
-          "c4": {
-            "type": "text",
-            "lines": [
-              "I already told you no! I will never use",
-              "the Goddess's blessing to feed your",
-              "greed!"
-            ]
-          },
-          "c8": {
-            "type": "text",
-            "lines": [
-              "Stubborn girl… If you won't cooperate the",
-              "easy way, my men will make you change your",
-              "mind soon enough!"
-            ]
-          },
-          "c12": {
-            "type": "text",
-            "lines": [
-              "(They've surrounded Liora in front of the",
-              "rune… What do I do?!)"
-            ]
-          },
-          "c15": {
-            "type": "choices",
-            "choices": [
-              "Help immediately",
-              "Wait and see, then help later"
-            ]
-          },
-          "c17": {
-            "type": "text",
-            "lines": [
-              "Let Liora go right now!"
-            ]
-          },
-          "c19": {
-            "type": "text",
-            "lines": [
-              "Who the hell are you?! Finish off this",
-              "meddler!"
-            ]
-          },
-          "c29": {
-            "type": "text",
-            "lines": [
-              "Stop… please, don't come any closer!"
-            ]
-          },
-          "c31": {
-            "type": "text",
-            "lines": [
-              "Enough! I won't let you lay a single",
-              "finger on her!"
-            ]
-          },
-          "c35": {
-            "type": "text",
-            "lines": [
-              "A damn last-minute hero! Get him!"
-            ]
-          },
-          "c41": {
-            "type": "text",
-            "lines": [
-              "Damn our luck… Fall back! Let's get out of",
-              "here!"
-            ]
-          },
-          "c47": {
-            "type": "text",
-            "lines": [
-              "You… took a little while, but I knew you",
-              "would come. Thank you for being here",
-              "now…"
-            ]
-          },
-          "c52": {
-            "type": "text",
-            "lines": [
-              "You came… The Priest sent you, didn't he?",
-              "Thank you for acting so quickly!"
-            ]
-          },
-          "c56": {
-            "type": "text",
-            "lines": [
-              "The Priest was terribly worried. Are you",
-              "alright?"
-            ]
-          },
-          "c59": {
-            "type": "text",
-            "lines": [
-              "I'm alright, thank the Goddess — and thank",
-              "you. Let me come with you: my healing and",
-              "light magic will be useful on the way",
-              "back."
-            ]
-          },
-          "c66": {
-            "type": "text",
-            "lines": [
-              "Liora joined the party!"
-            ]
-          },
-          "c68": {
-            "type": "text",
-            "lines": [
-              "Wait… that rune on the north wall is still",
-              "pulsing. Let's examine it before we head",
-              "back."
-            ]
-          }
-        },
         "ev16.p0": {
           "c0": {
             "type": "text",
@@ -4433,27 +3734,27 @@
       "displayName": "Clarice's House",
       "events": {
         "ev2.p0": {
-          "c2": {
+          "c1": {
             "type": "text",
             "lines": [
-              "Thank you so much, \\N[1]! You're always so",
-              "thoughtful... just like \\N[9] tells me."
+              "Liora is missing? Oh my… Hurry, \\N[1],",
+              "and be careful!"
             ]
           },
-          "c11": {
+          "c7": {
             "type": "text",
             "lines": [
-              "May I ask a somewhat... embarrassing",
-              "favor? My husband has been so exhausted",
-              "from the garden that he barely even looks",
-              "at me anymore. I hear Ravena"
+              "Hi, \\N[1]. I'm so sorry about your",
+              "father. Look after \\N[9] first; she needs",
+              "you close."
             ]
           },
-          "c16": {
+          "c14": {
             "type": "text",
             "lines": [
-              "keeps an Invigorating Tonic at the inn.",
-              "Could you fetch one for me?"
+              "The blacksmith said you're helping at the",
+              "forge. Finish up there and then stop by,",
+              "no rush."
             ]
           },
           "c23": {
@@ -4470,10 +3771,48 @@
             "lines": [
               "so I can brew some tea?"
             ]
+          },
+          "c35": {
+            "type": "text",
+            "lines": [
+              "The Field Herbs are at the forest",
+              "entrance, \\N[1]. I'll keep the water",
+              "warm."
+            ]
+          },
+          "c45": {
+            "type": "text",
+            "lines": [
+              "Thank you so much, \\N[1]! You're always so",
+              "thoughtful... just like \\N[9] tells me."
+            ]
+          },
+          "c54": {
+            "type": "text",
+            "lines": [
+              "May I ask a somewhat... embarrassing",
+              "favor? My husband has been so exhausted",
+              "from the garden that he barely even looks",
+              "at me anymore. I hear Ravena"
+            ]
+          },
+          "c59": {
+            "type": "text",
+            "lines": [
+              "keeps an Invigorating Tonic at the inn.",
+              "Could you fetch one for me?"
+            ]
           }
         },
         "ev2.p1": {
-          "c2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Liora is missing? Oh my… Hurry, \\N[1],",
+              "and be careful!"
+            ]
+          },
+          "c8": {
             "type": "text",
             "lines": [
               "You got the tonic! Wait just a moment,",
@@ -4481,14 +3820,14 @@
               "husband right now..."
             ]
           },
-          "c11": {
+          "c18": {
             "type": "text",
             "lines": [
               "Dear, I brought you an invigorating tonic",
               "so you can relax with me tonight..."
             ]
           },
-          "c15": {
+          "c22": {
             "type": "text",
             "lines": [
               "Not now, Clarice. I'm worn out from this",
@@ -4497,7 +3836,7 @@
               "flowerbeds."
             ]
           },
-          "c20": {
+          "c27": {
             "type": "text",
             "lines": [
               "He turns his back and returns to the soil without",
@@ -4505,7 +3844,7 @@
               "and walks back inside the house."
             ]
           },
-          "c28": {
+          "c36": {
             "type": "text",
             "lines": [
               "I'm sorry you had to see that, \\N[1]...",
@@ -4513,14 +3852,14 @@
               "trying to help me."
             ]
           },
-          "c37": {
+          "c45": {
             "type": "text",
             "lines": [
               "If you could bring some Dry Firewood",
               "later, I'd truly appreciate it."
             ]
           },
-          "c41": {
+          "c49": {
             "type": "text",
             "lines": [
               "Ravena at the Inn should have the",
@@ -4530,14 +3869,21 @@
           }
         },
         "ev2.p2": {
-          "c2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Liora is missing? Oh my… Hurry, \\N[1],",
+              "and be careful!"
+            ]
+          },
+          "c8": {
             "type": "text",
             "lines": [
               "My goodness, you always show up right when",
               "I need you most, \\N[1]."
             ]
           },
-          "c5": {
+          "c11": {
             "type": "text",
             "lines": [
               "It's impossible not to want to help a",
@@ -4545,7 +3891,7 @@
               "Your husband doesn't know how lucky he is."
             ]
           },
-          "c10": {
+          "c16": {
             "type": "text",
             "lines": [
               "W-what on earth are you saying, \\N[1]?!",
@@ -4553,7 +3899,7 @@
               "be your mother!"
             ]
           },
-          "c14": {
+          "c20": {
             "type": "text",
             "lines": [
               "Despite her shy scolding, Clarice's face turns",
@@ -4561,7 +3907,7 @@
               "smile."
             ]
           },
-          "c24": {
+          "c30": {
             "type": "text",
             "lines": [
               "A-ah, if you happen to pass by the inn,",
@@ -4569,7 +3915,7 @@
               "my kitchen?"
             ]
           },
-          "c29": {
+          "c35": {
             "type": "text",
             "lines": [
               "Whenever you get some Dry Firewood from",
@@ -4579,14 +3925,21 @@
           }
         },
         "ev2.p3": {
-          "c2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Liora is missing? Oh my… Hurry, \\N[1],",
+              "and be careful!"
+            ]
+          },
+          "c8": {
             "type": "text",
             "lines": [
               "Thank you, \\N[1]. Every time you stop by,",
               "the whole day feels so much lighter..."
             ]
           },
-          "c11": {
+          "c17": {
             "type": "text",
             "lines": [
               "Could you gather some more fragrant Field",
@@ -4594,7 +3947,7 @@
               "bath later."
             ]
           },
-          "c16": {
+          "c22": {
             "type": "text",
             "lines": [
               "The Bundle of Supplies is over at Ravena's",
@@ -4603,7 +3956,14 @@
           }
         },
         "ev2.p4": {
-          "c2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Liora is missing? Oh my… Hurry, \\N[1],",
+              "and be careful!"
+            ]
+          },
+          "c8": {
             "type": "text",
             "lines": [
               "You brought the aromatic herbs! I'll go",
@@ -4612,7 +3972,7 @@
               "the living room..."
             ]
           },
-          "c10": {
+          "c16": {
             "type": "text",
             "lines": [
               "Not realizing the curtain was left half-open,",
@@ -4621,7 +3981,7 @@
               "does not turn him away..."
             ]
           },
-          "c20": {
+          "c26": {
             "type": "text",
             "lines": [
               "I... shouldn't have let you stay there,",
@@ -4630,13 +3990,13 @@
               "gentle with me,"
             ]
           },
-          "c25": {
+          "c31": {
             "type": "text",
             "lines": [
               "\\N[1]."
             ]
           },
-          "c33": {
+          "c39": {
             "type": "text",
             "lines": [
               "My husband will be out all afternoon",
@@ -4645,13 +4005,13 @@
               "church, come"
             ]
           },
-          "c38": {
+          "c44": {
             "type": "text",
             "lines": [
               "talk with me."
             ]
           },
-          "c41": {
+          "c47": {
             "type": "text",
             "lines": [
               "I still need the aromatic Field Herbs for",
@@ -4660,14 +4020,21 @@
           }
         },
         "ev2.p5": {
-          "c2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Liora is missing? Oh my… Hurry, \\N[1],",
+              "and be careful!"
+            ]
+          },
+          "c8": {
             "type": "text",
             "lines": [
               "You really came... The house is quiet",
               "today. Close the door, \\N[1]..."
             ]
           },
-          "c12": {
+          "c18": {
             "type": "text",
             "lines": [
               "That was wonderful, \\N[1]... it's been",
@@ -4675,7 +4042,15 @@
               "cherish this moment deeply."
             ]
           },
-          "c25": {
+          "c32": {
+            "type": "text",
+            "lines": [
+              "If you can get a scented Consecrated",
+              "Candle from the Priest, come see me,",
+              "\\N[1]."
+            ]
+          },
+          "c38": {
             "type": "text",
             "lines": [
               "Ask the priestess Liora at the church for",
@@ -4685,7 +4060,14 @@
           }
         },
         "ev2.p6": {
-          "c0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Liora is missing? Oh my… Hurry, \\N[1],",
+              "and be careful!"
+            ]
+          },
+          "c6": {
             "type": "text",
             "lines": [
               "Whenever you want to rest a little and",
@@ -4700,7 +4082,44 @@
       "displayName": "Blacksmith",
       "events": {
         "ev2.p0": {
-          "c2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Bandits in the forest? Then don't waste time with me,",
+              "lad. Go get the priestess!"
+            ]
+          },
+          "c7": {
+            "type": "text",
+            "lines": [
+              "My condolences, lad. Your father was an old customer",
+              "of the forge. Look after your mother and sister first;",
+              "then we'll talk steel."
+            ]
+          },
+          "c14": {
+            "type": "text",
+            "lines": [
+              "I hear you're helping Clarice. Finish what you",
+              "started, then come by the forge."
+            ]
+          },
+          "c22": {
+            "type": "text",
+            "lines": [
+              "Hey, lad! Want to earn some solid supplies and",
+              "maybe a real blade? Start by bringing me Dry",
+              "Firewood to feed my furnace."
+            ]
+          },
+          "c32": {
+            "type": "text",
+            "lines": [
+              "The furnace is about to go out. Bring Dry Firewood",
+              "from the forest entrance."
+            ]
+          },
+          "c41": {
             "type": "text",
             "lines": [
               "Good firewood! That'll get the furnace roaring",
@@ -4708,25 +4127,24 @@
               "trouble, kid."
             ]
           },
-          "c11": {
+          "c50": {
             "type": "text",
             "lines": [
               "Now I need Raw Iron Ore. There are some good",
               "deposits right at the southern entrance of the",
               "forest to the north."
             ]
-          },
-          "c18": {
-            "type": "text",
-            "lines": [
-              "Hey, lad! Want to earn some solid supplies and",
-              "maybe a real blade? Start by bringing me Dry",
-              "Firewood to feed my furnace."
-            ]
           }
         },
         "ev2.p1": {
-          "c2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Bandits in the forest? Then don't waste time with me,",
+              "lad. Go get the priestess!"
+            ]
+          },
+          "c8": {
             "type": "text",
             "lines": [
               "Top-grade iron! Take these hi-potions and an",
@@ -4734,7 +4152,7 @@
               "comes your way."
             ]
           },
-          "c12": {
+          "c18": {
             "type": "text",
             "lines": [
               "Bring me just one more batch of that Raw Iron",
@@ -4742,7 +4160,7 @@
               "you!"
             ]
           },
-          "c17": {
+          "c23": {
             "type": "text",
             "lines": [
               "You'll find Raw Iron Ore in the rocks right at",
@@ -4752,14 +4170,21 @@
           }
         },
         "ev2.p2": {
-          "c2": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Bandits in the forest? Then don't waste time with me,",
+              "lad. Go get the priestess!"
+            ]
+          },
+          "c8": {
             "type": "text",
             "lines": [
               "Now that's what I'm talking about! Hang tight",
               "while I temper this blade right now!"
             ]
           },
-          "c11": {
+          "c17": {
             "type": "text",
             "lines": [
               "All done! Balanced, sharp, and far better than",
@@ -4767,13 +4192,13 @@
               "to good use, \\N[1]!"
             ]
           },
-          "c19": {
+          "c25": {
             "type": "text",
             "lines": [
               "You received the Longsword!"
             ]
           },
-          "c26": {
+          "c32": {
             "type": "text",
             "lines": [
               "Just one more batch of Raw Iron Ore and I'll",
@@ -4782,7 +4207,14 @@
           }
         },
         "ev2.p3": {
-          "c0": {
+          "c1": {
+            "type": "text",
+            "lines": [
+              "Bandits in the forest? Then don't waste time with me,",
+              "lad. Go get the priestess!"
+            ]
+          },
+          "c6": {
             "type": "text",
             "lines": [
               "That Longsword will serve you well all the way",
@@ -4852,6 +4284,944 @@
         "type": "text",
         "lines": [
           "[ESPAÇO RESERVADO — CENA OPCIONAL RAVENA (QUARTO DA ESTALAGEM, +18) — PREENCHIMENTO MANUAL]"
+        ]
+      }
+    },
+    "CE21": {
+      "c1": {
+        "type": "text",
+        "lines": [
+          "Before talking, choose your mother's name",
+          "(or confirm the default)."
+        ]
+      },
+      "c9": {
+        "type": "text",
+        "lines": [
+          "The basement stairs are in the eastern",
+          "corner of the room. Be very careful down",
+          "there, \\N[1]."
+        ]
+      },
+      "c16": {
+        "type": "text",
+        "lines": [
+          "You cleared out the basement and found",
+          "your father's chest… Thank you, my",
+          "son."
+        ]
+      },
+      "c20": {
+        "type": "text",
+        "lines": [
+          "Your father would be so proud of you,",
+          "\\N[1]."
+        ]
+      },
+      "c23": {
+        "type": "text",
+        "lines": [
+          "(She smiles warmly, her cheeks faintly",
+          "flushed with happiness.)"
+        ]
+      },
+      "c27": {
+        "type": "text",
+        "lines": [
+          "With you looking after the house and",
+          "following this path, I feel we'll be all",
+          "right."
+        ]
+      },
+      "c41": {
+        "type": "text",
+        "lines": [
+          "Son, we're almost out of firewood. Could",
+          "you gather some Dry Firewood at the",
+          "southern edge of the forest north of the",
+          "village?"
+        ]
+      },
+      "c49": {
+        "type": "text",
+        "lines": [
+          "Liora went missing in the forest? May the",
+          "Goddess protect her… Go, \\N[1], but come",
+          "home in one piece."
+        ]
+      },
+      "c58": {
+        "type": "text",
+        "lines": [
+          "It's late, son. The firewood can wait",
+          "until tomorrow. Go get some rest."
+        ]
+      },
+      "c66": {
+        "type": "text",
+        "lines": [
+          "Son, we're almost out of firewood. Could",
+          "you gather some Dry Firewood at the",
+          "southern edge of the forest north of the",
+          "village?"
+        ]
+      },
+      "c76": {
+        "type": "text",
+        "lines": [
+          "The Dry Firewood is right at the forest",
+          "entrance, north of the village. No need to",
+          "go far, \\N[1]."
+        ]
+      },
+      "c86": {
+        "type": "text",
+        "lines": [
+          "How wonderful, \\N[1]! This dry firewood",
+          "will keep the house warm all night",
+          "long."
+        ]
+      },
+      "c90": {
+        "type": "text",
+        "lines": [
+          "Take this for your travels, my",
+          "son."
+        ]
+      },
+      "c98": {
+        "type": "text",
+        "lines": [
+          "If you can, bring some Field Herbs from",
+          "the edge of the forest too so I can make",
+          "a hearty stew."
+        ]
+      },
+      "c111": {
+        "type": "text",
+        "lines": [
+          "These herbs are so fresh! Their scent has",
+          "already brightened up the whole",
+          "kitchen."
+        ]
+      },
+      "c117": {
+        "type": "text",
+        "lines": [
+          "I have just one more request. The Priest",
+          "spends his afternoons at the cemetery,",
+          "tending the graves. See if he's all right."
+        ]
+      },
+      "c121": {
+        "type": "text",
+        "lines": [
+          "Then come find me and we'll have dinner",
+          "together, all three of us."
+        ]
+      },
+      "c129": {
+        "type": "text",
+        "lines": [
+          "The morning flies by between pots and small talk. As",
+          "the sun begins to dip, \\N[9] heads to the square to",
+          "fetch water."
+        ]
+      },
+      "c145": {
+        "type": "text",
+        "lines": [
+          "The herbs can wait until tomorrow, \\N[1].",
+          "The forest is far too dangerous at night."
+        ]
+      },
+      "c150": {
+        "type": "text",
+        "lines": [
+          "I still need Field Herbs for the stew,",
+          "\\N[1]. You can find them right at the",
+          "southern entrance of the forest."
+        ]
+      },
+      "c162": {
+        "type": "text",
+        "lines": [
+          "So the Priest is well? What a relief.",
+          "Come, the stew is already on the fire.",
+          "Let's have dinner."
+        ]
+      },
+      "c172": {
+        "type": "text",
+        "lines": [
+          "That evening, \\N[1], \\N[9], and \\N[10] have",
+          "dinner together by the hearth. For the first",
+          "time since the funeral, the house is filled",
+          "with warmth and gentle laughter."
+        ]
+      },
+      "c178": {
+        "type": "text",
+        "lines": [
+          "Thank you for taking care of both of us,",
+          "\\N[1]. Keep this potion with you."
+        ]
+      },
+      "c183": {
+        "type": "text",
+        "lines": [
+          "Talk to \\N[10] first thing tomorrow. She",
+          "never complains, but she's been carrying",
+          "this house on her back."
+        ]
+      },
+      "c196": {
+        "type": "text",
+        "lines": [
+          "The dishes are put away, the candles go out and",
+          "everyone heads to their room. Your bed is upstairs."
+        ]
+      },
+      "c203": {
+        "type": "text",
+        "lines": [
+          "Talk to the Priest, then come find me for",
+          "dinner. He's at the cemetery in the",
+          "afternoon, and at the church the rest of",
+          "the day."
+        ]
+      },
+      "c217": {
+        "type": "text",
+        "lines": [
+          "Still awake, \\N[1]? Go to sleep, son.",
+          "Tomorrow is another day."
+        ]
+      },
+      "c223": {
+        "type": "text",
+        "lines": [
+          "I came to fetch water from the well and",
+          "get some air. It does me good to see",
+          "people again."
+        ]
+      },
+      "c230": {
+        "type": "text",
+        "lines": [
+          "The house is in order thanks to you. Now",
+          "go see \\N[10], she needs her brother."
+        ]
+      },
+      "c237": {
+        "type": "text",
+        "lines": [
+          "Ravena was asking for you. The inn has",
+          "been busy and she's alone at the counter."
+        ]
+      },
+      "c243": {
+        "type": "text",
+        "lines": [
+          "The Priest is at the church and could use",
+          "some help. He did so much for us at the",
+          "funeral… repay him for me."
+        ]
+      },
+      "c250": {
+        "type": "text",
+        "lines": [
+          "So you really are going to the bridge…",
+          "Your father had that same look. Come back",
+          "to us, \\N[1]."
+        ]
+      },
+      "c257": {
+        "type": "text",
+        "lines": [
+          "Liora came back with you! The whole",
+          "village breathed a sigh of relief. Take",
+          "her to the Priest, he's worried sick."
+        ]
+      },
+      "c263": {
+        "type": "text",
+        "lines": [
+          "You've helped half the village this week.",
+          "Get some rest in your bed, \\N[1]."
+        ]
+      }
+    },
+    "CE22": {
+      "c1": {
+        "type": "text",
+        "lines": [
+          "Before continuing, choose what you'd like to",
+          "call your sister:"
+        ]
+      },
+      "c9": {
+        "type": "text",
+        "lines": [
+          "Talk to \\N[9] first, brother. She wanted",
+          "to ask for your help with the",
+          "basement."
+        ]
+      },
+      "c16": {
+        "type": "text",
+        "lines": [
+          "I heard the racket from up here! Hurry and",
+          "tell \\N[9] that the rats are gone."
+        ]
+      },
+      "c22": {
+        "type": "text",
+        "lines": [
+          "Liora is my friend, \\N[1]. Please, bring",
+          "her back. And be careful!"
+        ]
+      },
+      "c29": {
+        "type": "text",
+        "lines": [
+          "I'm so sleepy, brother… I'll tell you what",
+          "I need in the morning."
+        ]
+      },
+      "c38": {
+        "type": "text",
+        "lines": [
+          "Brother, could you fetch a Bundle of",
+          "Supplies over at Ravena's Inn? The crate",
+          "is right by the entrance to the main",
+          "hall."
+        ]
+      },
+      "c48": {
+        "type": "text",
+        "lines": [
+          "The Bundle of Supplies is in a crate right",
+          "by the entrance of Ravena's Inn."
+        ]
+      },
+      "c57": {
+        "type": "text",
+        "lines": [
+          "Thank you, \\N[1]! With these supplies",
+          "from the inn, the pantry will last us all",
+          "week."
+        ]
+      },
+      "c66": {
+        "type": "text",
+        "lines": [
+          "Now we just need some Field Herbs to make",
+          "compresses for \\N[9]'s hands."
+        ]
+      },
+      "c76": {
+        "type": "text",
+        "lines": [
+          "Perfect! You always get things done so",
+          "quickly, \\N[1]."
+        ]
+      },
+      "c83": {
+        "type": "text",
+        "lines": [
+          "I'll use the afternoon to get more wood at",
+          "the forest entrance. Strange people have",
+          "been showing up there…"
+        ]
+      },
+      "c87": {
+        "type": "text",
+        "lines": [
+          "Will you meet me there? I'll go on ahead!"
+        ]
+      },
+      "c93": {
+        "type": "text",
+        "lines": [
+          "\\N[10] grabs her basket and heads out the door. The",
+          "afternoon comes and she isn't back yet."
+        ]
+      },
+      "c100": {
+        "type": "text",
+        "lines": [
+          "If you pass by the forest entrance, please",
+          "bring back Field Herbs so I can make",
+          "compresses for \\N[9]."
+        ]
+      },
+      "c113": {
+        "type": "text",
+        "lines": [
+          "Good night, brother. Close the door on",
+          "your way out, okay?"
+        ]
+      },
+      "c119": {
+        "type": "text",
+        "lines": [
+          "I'm stacking the wood before it gets cold.",
+          "Dad did this every afternoon, remember?"
+        ]
+      },
+      "c125": {
+        "type": "text",
+        "lines": [
+          "Help \\N[9] first, brother. I can manage",
+          "for now."
+        ]
+      },
+      "c131": {
+        "type": "text",
+        "lines": [
+          "I'm so glad you were with me on the",
+          "firewood road, \\N[1]. You fought so",
+          "bravely! I'm not scared anymore with you",
+          "around."
+        ]
+      },
+      "c136": {
+        "type": "text",
+        "lines": [
+          "Ravena heard about the fight and wants to",
+          "talk to you over at the Inn."
+        ]
+      },
+      "c142": {
+        "type": "text",
+        "lines": [
+          "The Priest came by asking for you. He's at",
+          "the church."
+        ]
+      },
+      "c148": {
+        "type": "text",
+        "lines": [
+          "I'll take care of \\N[9] while you're",
+          "away. Promise you'll come back?"
+        ]
+      },
+      "c154": {
+        "type": "text",
+        "lines": [
+          "You brought Liora back! I knew it! Hurry,",
+          "the Priest is waiting at the church."
+        ]
+      },
+      "c159": {
+        "type": "text",
+        "lines": [
+          "You haven't stopped for a minute these",
+          "days. Go get some sleep, brother!"
+        ]
+      }
+    },
+    "CE23": {
+      "c2": {
+        "type": "text",
+        "lines": [
+          "Liora left a Consecrated Candle ready in",
+          "the sacristy. Take it, I know someone in",
+          "the village is waiting for one."
+        ]
+      },
+      "c10": {
+        "type": "text",
+        "lines": [
+          "May the Goddess's light guide you both to",
+          "the bridge, \\N[1] and Liora. Be careful",
+          "out there."
+        ]
+      },
+      "c17": {
+        "type": "text",
+        "lines": [
+          "Thank you so much for bringing Liora back",
+          "safely, \\N[1]. So that rune truly hid an",
+          "ancient temple of the Goddess…"
+        ]
+      },
+      "c22": {
+        "type": "text",
+        "lines": [
+          "The signs are gathering far too quickly.",
+          "I have an important request for the two of",
+          "you."
+        ]
+      },
+      "c26": {
+        "type": "text",
+        "lines": [
+          "\\N[1], Liora… go to the bridge and find",
+          "out why the hunters and mercenaries still",
+          "haven't returned from their expedition."
+        ]
+      },
+      "c31": {
+        "type": "text",
+        "lines": [
+          "I'll go with you, \\N[1]. If something is",
+          "happening at the bridge, we'll uncover it",
+          "together."
+        ]
+      },
+      "c44": {
+        "type": "text",
+        "lines": [
+          "Prologue — Part II complete! The road to the",
+          "bridge awaits in the next arc."
+        ]
+      },
+      "c50": {
+        "type": "text",
+        "lines": [
+          "Thank the Goddess, Liora returned safe and",
+          "sound! Did you manage to discover what the",
+          "bandits wanted with that rune in the cave?"
+        ]
+      },
+      "c55": {
+        "type": "text",
+        "lines": [
+          "Not yet, Father. The rune reacted to my",
+          "light… we need to examine that place",
+          "thoroughly."
+        ]
+      },
+      "c60": {
+        "type": "text",
+        "lines": [
+          "Liora left a Consecrated Candle ready in",
+          "the sacristy. Take it, I know someone in",
+          "the village is waiting for one."
+        ]
+      },
+      "c71": {
+        "type": "text",
+        "lines": [
+          "Please, \\N[1], hurry to the Forest of",
+          "Regalia north of the village. I pray that",
+          "Liora is safe!"
+        ]
+      },
+      "c83": {
+        "type": "text",
+        "lines": [
+          "Peace be with you, \\N[1]. I see an",
+          "uncommon strength in your eyes — perhaps",
+          "even the call of the ancient Fragments of",
+          "the Goddess that watch over the"
+        ]
+      },
+      "c88": {
+        "type": "text",
+        "lines": [
+          "five kingdoms of Aethelis."
+        ]
+      },
+      "c90": {
+        "type": "text",
+        "lines": [
+          "While you prepare for what lies ahead,",
+          "could you help our small parish? I need",
+          "Field Herbs for the sick elders."
+        ]
+      },
+      "c100": {
+        "type": "text",
+        "lines": [
+          "Field Herbs grow at the forest entrance.",
+          "The sick will be grateful, \\N[1]."
+        ]
+      },
+      "c109": {
+        "type": "text",
+        "lines": [
+          "May the Goddess bless your hands, \\N[1].",
+          "These herbs will ease the fever of the",
+          "village elders."
+        ]
+      },
+      "c118": {
+        "type": "text",
+        "lines": [
+          "Now I ask another favor: speak with the",
+          "priestess Liora in the sacristy to the",
+          "left and bring me a Consecrated Candle for",
+          "the altar."
+        ]
+      },
+      "c130": {
+        "type": "text",
+        "lines": [
+          "Excellent! The light of this candle",
+          "consecrated by Liora keeps hope alive",
+          "beneath this roof."
+        ]
+      },
+      "c139": {
+        "type": "text",
+        "lines": [
+          "To finish your tasks for me before new",
+          "word arrives, bring Dry Firewood for the",
+          "parish shelter — and stay alert along the",
+          "forest"
+        ]
+      },
+      "c144": {
+        "type": "text",
+        "lines": [
+          "paths."
+        ]
+      },
+      "c147": {
+        "type": "text",
+        "lines": [
+          "Speak with the priestess Liora over to the",
+          "left. She will prepare the Consecrated",
+          "Candle for the altar."
+        ]
+      },
+      "c156": {
+        "type": "text",
+        "lines": [
+          "You fulfilled every request with humility",
+          "and courage, \\N[1]. Allow me to grant you",
+          "a blessing."
+        ]
+      },
+      "c162": {
+        "type": "text",
+        "lines": [
+          "Your dedication to the village is",
+          "admirable, \\N[1]. May the divine light",
+          "guide your steps."
+        ]
+      },
+      "c172": {
+        "type": "text",
+        "lines": [
+          "You've worked all day, \\N[1]. Go home and",
+          "sleep. If anything urgent comes up, I'll",
+          "come find you myself."
+        ]
+      },
+      "c181": {
+        "type": "text",
+        "lines": [
+          "By the time \\N[1] finishes stacking the wood in the",
+          "shelter, the stars are already shining over the",
+          "village."
+        ]
+      },
+      "c188": {
+        "type": "text",
+        "lines": [
+          "Bring Dry Firewood from the edge of the",
+          "forest so we can warm the parish shelter,",
+          "my boy."
+        ]
+      },
+      "c202": {
+        "type": "text",
+        "lines": [
+          "Your father rests in peace, \\N[1]. I come",
+          "here every afternoon to tend the flowers",
+          "and say a prayer for him."
+        ]
+      },
+      "c208": {
+        "type": "text",
+        "lines": [
+          "Come in, \\N[1]. I was just saying a",
+          "prayer for your father."
+        ]
+      },
+      "c213": {
+        "type": "text",
+        "lines": [
+          "My mother asked me to check if you're all",
+          "right."
+        ]
+      },
+      "c216": {
+        "type": "text",
+        "lines": [
+          "Tell her I'm well, and that her strength",
+          "inspires this village. Now go, don't let",
+          "her dine alone."
+        ]
+      },
+      "c224": {
+        "type": "text",
+        "lines": [
+          "Go back to your mother, \\N[1]. A full",
+          "table heals more than any medicine."
+        ]
+      },
+      "c229": {
+        "type": "text",
+        "lines": [
+          "Peace be with you, \\N[1]. Your mother",
+          "needs you more than I do right now. Start",
+          "with her."
+        ]
+      },
+      "c240": {
+        "type": "text",
+        "lines": [
+          "Look after your sister, \\N[1]. She smiles",
+          "at everyone, but she lost her father too."
+        ]
+      },
+      "c246": {
+        "type": "text",
+        "lines": [
+          "Ravena is overwhelmed at the inn. Help her",
+          "first; then I'll have work for you at the",
+          "church."
+        ]
+      },
+      "c253": {
+        "type": "text",
+        "lines": [
+          "The church doors will always be open to",
+          "your family, \\N[1]. Stay with your mother",
+          "today."
+        ]
+      },
+      "c259": {
+        "type": "text",
+        "lines": [
+          "You've done so much for the village,",
+          "\\N[1]. Go home and sleep until morning."
+        ]
+      }
+    },
+    "CE24": {
+      "c1": {
+        "type": "text",
+        "lines": [
+          "I just woke up. I need to take care of",
+          "things around the house first."
+        ]
+      },
+      "c7": {
+        "type": "text",
+        "lines": [
+          "Liora is in danger. I can't sleep now."
+        ]
+      },
+      "c13": {
+        "type": "text",
+        "lines": [
+          "Someone is knocking at the door",
+          "downstairs. I need to go down."
+        ]
+      },
+      "c19": {
+        "type": "text",
+        "lines": [
+          "\\N[10] is waiting for me at the forest",
+          "entrance. I can't leave her alone."
+        ]
+      },
+      "c25": {
+        "type": "choices",
+        "choices": [
+          "Sleep until morning",
+          "Cancel"
+        ]
+      },
+      "c44": {
+        "type": "text",
+        "lines": [
+          "Someone knocking this early? I'd better go",
+          "down and see who it is."
+        ]
+      },
+      "c49": {
+        "type": "text",
+        "lines": [
+          "It's morning already. Time to get up."
+        ]
+      },
+      "c60": {
+        "type": "choices",
+        "choices": [
+          "Rest until night",
+          "Sleep until morning",
+          "Cancel"
+        ]
+      },
+      "c68": {
+        "type": "text",
+        "lines": [
+          "It's dark already. The house is quiet."
+        ]
+      },
+      "c89": {
+        "type": "text",
+        "lines": [
+          "Someone knocking this early? I'd better go",
+          "down and see who it is."
+        ]
+      },
+      "c94": {
+        "type": "text",
+        "lines": [
+          "It's morning already. Time to get up."
+        ]
+      },
+      "c104": {
+        "type": "choices",
+        "choices": [
+          "Rest until afternoon",
+          "Rest until night",
+          "Cancel"
+        ]
+      },
+      "c112": {
+        "type": "text",
+        "lines": [
+          "I slept longer than I should have. It's",
+          "already afternoon."
+        ]
+      },
+      "c123": {
+        "type": "text",
+        "lines": [
+          "It's dark already. The house is quiet."
+        ]
+      }
+    },
+    "CE25": {
+      "c0": {
+        "type": "text",
+        "lines": [
+          "Enough wasting time, priestess! Use your",
+          "sacred power on this rune right now and",
+          "open the treasure!"
+        ]
+      },
+      "c4": {
+        "type": "text",
+        "lines": [
+          "I already told you no! I will never use",
+          "the Goddess's blessing to feed your",
+          "greed!"
+        ]
+      },
+      "c8": {
+        "type": "text",
+        "lines": [
+          "Stubborn girl… If you won't cooperate the",
+          "easy way, my men will make you change your",
+          "mind soon enough!"
+        ]
+      },
+      "c12": {
+        "type": "text",
+        "lines": [
+          "(They've surrounded Liora in front of the",
+          "rune… What do I do?!)"
+        ]
+      },
+      "c15": {
+        "type": "choices",
+        "choices": [
+          "Help immediately",
+          "Wait and see, then help later"
+        ]
+      },
+      "c17": {
+        "type": "text",
+        "lines": [
+          "Let Liora go right now!"
+        ]
+      },
+      "c19": {
+        "type": "text",
+        "lines": [
+          "Who the hell are you?! Finish off this",
+          "meddler!"
+        ]
+      },
+      "c29": {
+        "type": "text",
+        "lines": [
+          "Stop… please, don't come any closer!"
+        ]
+      },
+      "c31": {
+        "type": "text",
+        "lines": [
+          "Enough! I won't let you lay a single",
+          "finger on her!"
+        ]
+      },
+      "c35": {
+        "type": "text",
+        "lines": [
+          "A damn last-minute hero! Get him!"
+        ]
+      },
+      "c41": {
+        "type": "text",
+        "lines": [
+          "Damn our luck… Fall back! Let's get out of",
+          "here!"
+        ]
+      },
+      "c51": {
+        "type": "text",
+        "lines": [
+          "You… took a little while, but I knew you",
+          "would come. Thank you for being here",
+          "now…"
+        ]
+      },
+      "c56": {
+        "type": "text",
+        "lines": [
+          "You came… The Priest sent you, didn't he?",
+          "Thank you for acting so quickly!"
+        ]
+      },
+      "c60": {
+        "type": "text",
+        "lines": [
+          "The Priest was terribly worried. Are you",
+          "alright?"
+        ]
+      },
+      "c63": {
+        "type": "text",
+        "lines": [
+          "I'm alright, thank the Goddess — and thank",
+          "you. Let me come with you: my healing and",
+          "light magic will be useful on the way",
+          "back."
+        ]
+      },
+      "c71": {
+        "type": "text",
+        "lines": [
+          "Liora joined the party!"
+        ]
+      },
+      "c73": {
+        "type": "text",
+        "lines": [
+          "Wait… that rune on the north wall is still",
+          "pulsing. Let's examine it before we head",
+          "back."
         ]
       }
     }

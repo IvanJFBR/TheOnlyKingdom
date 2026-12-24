@@ -57,6 +57,11 @@
         "file": "data/aethelis_locale/en.json",
         "path": "ui.options.familyContent",
         "steamAction": "delete_key"
+      },
+      {
+        "file": "data/aethelis_locale/en.json",
+        "path": "ui.newGame.familyQuestion",
+        "steamAction": "delete_key"
       }
     ],
     "commonEvents": [],
@@ -69,7 +74,8 @@
       36
     ],
     "forbiddenLocalePaths": [
-      "ui.options.familyContent"
+      "ui.options.familyContent",
+      "ui.newGame.familyQuestion"
     ],
     "forbiddenPluginParams": {
       "Aethelis_Options": [

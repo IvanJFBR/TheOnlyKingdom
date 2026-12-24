@@ -4,17 +4,18 @@
 
 ## Estado Atual
 - **Título Oficial:** **The Only Kingdom: Aethelis** (pipeline 100% nativo RMMZ; `VisuMZ_5_TiledMZ: false`).
-- **GitHub:** `gh` em `C:\Program Files\GitHub CLI\gh.exe` (`IvanJFBR`). **Project `#1`** (`PVT_kwHOAjQF9c4BuwRt`).
-- **Prólogo 100% Concluído, Polido & Validado:** **Épico `#11`** e **Épico `#12`** fechados (`Done`); ajustes de Sustentação **`#29`**, **`#30`** e **`#32`** concluídos, mergeados (PRs `#33`–`#35`) e **100% aprovados nos testes manuais (`[CT-01..CT-05]`)** em 2026-12-10:
-  - **`#30` (PR `#33`, `Done`):** 3 CGs refinadas (`PRO_01_despedida.png`, `PRO_06B_flagra.png`, `PRO_10_elaria_holograma.png`, `816×624`, QA visual direto aprovado).
-  - **`#29` (PR `#34`, `Done`):** SE automotivo CC0 `audio/se/Aethelis_CarEngine.ogg` (`3.34s`, Freesound `#119829`) + créditos em `docs/assets-credits.md`.
-  - **`#32` (PR `#35`, `Done`):** Casa (`Map003` Bairro Residencial) e Trabalho (`Map006` Distrito Corporativo) separados em 2 mapas distintos nas Cenas 2 e 5, com `Aethelis_CarEngine`, preservando `VAR #11` (`0..9`) e `Map004`/`Map005` intocados.
-- **Épico `#9` (Sustentação):** permanece aberto continuamente, agora com **0 sub-issues abertas**.
+- **Branch de trabalho:** `feat/epic-70-split-builds-steam-full` (Épicos `#69` e `#70` ainda sem merge na `main`).
+- **Prólogo Parte 2 (Vilarejo 1) revisado em 2026-12-23**, versão itch.io `prologo-parte2-opus-rev1`, **aguardando playtest manual do Ivan**:
+  - Sequência obrigatória: Mãe → Irmã → Ravena → Padre → dormir → batidas na porta → resgate da Liora → altar do templo → Padre (fim do Prólogo, `SW #34`).
+  - Rotina Manhã/Tarde/Noite sem NPC duplicado (`Aethelis_Routine.js`).
+  - Porão, floresta à noite e saída sul travados conforme a história; ponte liberada só com `SW #34`.
+  - Inimigos visíveis em `Map004`, `Map009` e `Map012` (sem encontros aleatórios).
+  - Novo Jogo pergunta **Cenas +18** e **Conteúdo familiar** (Steam: só a primeira); **Carregar** no menu; Diário com Principais/Secundárias.
 
-## Base Pronta no Repositório
-- **Plugins (11 ativos):** `Aethelis_QuestLog`, `Aethelis_SealSkills`, `Aethelis_TextLogCompat` + stack VN/CG (`docs/plugins-manifest.md`).
-- **Pesquisa de Assets (`#10` concluída):** `docs/guides/asset-packs-research.md` + `.pdf` (radar: **Winlu** e **Kokoro Reflections**).
-- **Prólogo Completo Jogável:** `Map001`..`Map006`, 12 CGs `PRO_*.png` (`816×624`), `Aethelis_CarEngine.ogg`, wrappers `Aethelis_Prologo_Moderno`/`Vila`, CEs `#6–#8`, Cânone Era Antiga (`era-antiga-canon.md`, `visual-bible.md`).
+## Pontos de Atenção
+- O rio do `Map001` provisório pode ser contornado pelo norte; quem segura o jogador antes do fim do Prólogo é a saída sul da vila.
+- Posição e sobreposição dos assets provisórios dos mapas ficam para a troca visual futura.
+- Faixa reservada ao Ato I: `SW #47–#64`, `VAR #24–#26`, CEs `#14–#15` (`VAR #24` e `#25` já em uso com o mesmo significado).
 
 ## Próximo Passo Imediato
-- Receber o documento com a descrição definitiva do **Vilarejo 1 + Ato I (Regalia)** para produzir o Story Pack → aprovação → fatiamento em Épicos coesos (mapas do Ato I a partir de `Map007`) → execução DAG (até 5 Workers).
+- Receber o resultado do playtest do Ivan, ajustar as decisões de design que ele pedir e só então seguir para o Ato I (Regalia).

@@ -634,12 +634,9 @@
             this.changePaintOpacity(true);
         };
 
-        const _QL_categoryShortTag = window.Window_AethelisQuestList.prototype.categoryShortTag;
-        window.Window_AethelisQuestList.prototype.categoryShortTag = function(category) {
-            if (!isEnglish()) {
-                return _QL_categoryShortTag.call(this, category);
-            }
-            return t("ui.questLog.categoryTags." + category, _QL_categoryShortTag.call(this, category));
+        const _QL_sectionLabel = window.Window_AethelisQuestList.prototype.sectionLabel;
+        window.Window_AethelisQuestList.prototype.sectionLabel = function(category) {
+            return t("ui.questLog.sections." + category, _QL_sectionLabel.call(this, category));
         };
 
         const _QL_drawItem = window.Window_AethelisQuestList.prototype.drawItem;
