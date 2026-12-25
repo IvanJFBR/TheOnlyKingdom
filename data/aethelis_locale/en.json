@@ -4464,28 +4464,38 @@
           }
         },
         "ev16.p1": {
-          "c0": {
+          "c1": {
             "type": "text",
             "lines": [
-              "What a strange inscription… it seems to",
-              "call out for the light. Let me touch it",
-              "for a moment…"
+              "This rune calls for the light.",
+              "I am a priestess. Let me",
+              "touch it for a moment…"
             ]
           },
-          "c9": {
+          "c10": {
             "type": "text",
             "lines": [
-              "This isn't some bandits' treasure. It's a",
-              "sacred place… and I think it was waiting",
-              "for someone."
+              "The passage to the Hidden Temple",
+              "has opened. Examine the rune",
+              "again to enter."
             ]
           },
-          "c13": {
+          "c16": {
             "type": "text",
             "lines": [
-              "The rock pulled back, revealing a passage",
-              "into the Hidden Temple! Examine the passage",
-              "to enter."
+              "The rune stays cold.",
+              "I need to rescue Liora",
+              "before I open the passage."
+            ]
+          }
+        },
+        "ev16.p2": {
+          "c5": {
+            "type": "text",
+            "lines": [
+              "The passage is open, but",
+              "without Liora I cannot enter",
+              "the temple."
             ]
           }
         },
@@ -4562,46 +4572,98 @@
       "displayName": "Hidden Temple",
       "events": {
         "ev4.p0": {
-          "c2": {
+          "c0": {
             "type": "text",
             "lines": [
-              "The altar's inscriptions glow softly as",
-              "\\N[1] approaches. A warm, serene presence",
-              "envelops the entire sanctuary."
+              "The stairway is still sealed.",
+              "The Guardian's trial is not over yet."
+            ]
+          }
+        },
+        "ev4.p1": {
+          "c3": {
+            "type": "text",
+            "lines": [
+              "A golden light descends upon the altar.",
+              "The sanctuary air grows still, as if",
+              "the temple were holding its breath."
             ]
           },
-          "c6": {
+          "c7": {
             "type": "text",
             "lines": [
-              "This presence… it's the Goddess Elaria.",
-              "I can feel that this temple holds part of",
-              "the truth she asked me to seek in",
-              "Aethelis."
+              "A warm presence envelops the sanctuary.",
+              "There is no voice, only the certainty that",
+              "the Goddess Elaria is here."
             ]
           },
           "c11": {
             "type": "text",
             "lines": [
-              "The Goddess's light still responds to you",
-              "in here… That's extraordinary! We need to",
-              "return to the church and tell the Priest",
-              "what we"
+              "That presence… it's the Goddess Elaria.",
+              "This trail is the same one in my father's",
+              "journal. He came all the way here."
             ]
           },
-          "c16": {
+          "c15": {
             "type": "text",
             "lines": [
-              "found."
+              "He died rather than give up",
+              "this place."
+            ]
+          },
+          "c18": {
+            "type": "text",
+            "lines": [
+              "Elaria… thank you for keeping",
+              "this sanctuary. May the light",
+              "never go out."
+            ]
+          },
+          "c22": {
+            "type": "text",
+            "lines": [
+              "Liora kneels for a moment and prays",
+              "in silence."
+            ]
+          },
+          "c25": {
+            "type": "text",
+            "lines": [
+              "\\N[1], your hand is cut.",
+              "Let me take care of that."
+            ]
+          },
+          "c28": {
+            "type": "text",
+            "lines": [
+              "She wraps the cut with care.",
+              "When she finishes, she lingers a moment",
+              "before letting go of the hand."
+            ]
+          },
+          "c32": {
+            "type": "text",
+            "lines": [
+              "There. It isn't serious."
+            ]
+          },
+          "c34": {
+            "type": "text",
+            "lines": [
+              "We need to return to the village and speak",
+              "with the Priest. Then we head south,",
+              "toward the bridge and Regalia."
             ]
           }
         },
-        "ev4.p1": {
+        "ev4.p2": {
           "c0": {
             "type": "text",
             "lines": [
-              "The temple's sacred inscriptions glow in",
-              "peace. Time to head back to the church and",
-              "speak with the Priest."
+              "The altar remains at peace.",
+              "Time to return to the church and speak",
+              "with the Priest."
             ]
           }
         },
@@ -4614,15 +4676,37 @@
               "grants a name and a choice.\""
             ]
           },
-          "c12": {
+          "c8": {
+            "type": "text",
+            "lines": [
+              "The first flame is lit.",
+              "The one who fought was honored first."
+            ]
+          },
+          "c15": {
             "type": "text",
             "lines": [
               "The cup hisses and goes out. The other flames die",
               "along with it."
             ]
+          },
+          "c18": {
+            "type": "text",
+            "lines": [
+              "The flames went out.",
+              "We need to start over."
+            ]
           }
         },
         "ev13.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The flame in the cup burns without smoke or heat."
+            ]
+          }
+        },
+        "ev13.p2": {
           "c0": {
             "type": "text",
             "lines": [
@@ -4639,15 +4723,37 @@
               "prayed for me.\""
             ]
           },
-          "c12": {
+          "c8": {
+            "type": "text",
+            "lines": [
+              "The second flame. The one who prayed.",
+              "Now the one who waited remains."
+            ]
+          },
+          "c15": {
             "type": "text",
             "lines": [
               "The cup hisses and goes out. The other flames die",
               "along with it."
             ]
+          },
+          "c18": {
+            "type": "text",
+            "lines": [
+              "The flames went out.",
+              "We need to start over."
+            ]
           }
         },
         "ev14.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The flame in the cup burns without smoke or heat."
+            ]
+          }
+        },
+        "ev14.p2": {
           "c0": {
             "type": "text",
             "lines": [
@@ -4666,19 +4772,35 @@
           "c11": {
             "type": "text",
             "lines": [
-              "All three cups are lit! Look, the figure",
-              "by the stairway... it moved."
+              "All three cups are lit!",
+              "The figure by the stairway has awakened.",
+              "The arena has opened."
             ]
           },
-          "c18": {
+          "c19": {
             "type": "text",
             "lines": [
               "The cup hisses and goes out. The other flames die",
               "along with it."
             ]
+          },
+          "c22": {
+            "type": "text",
+            "lines": [
+              "The flames went out.",
+              "We need to start over."
+            ]
           }
         },
         "ev15.p1": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "The flame in the cup burns without smoke or heat."
+            ]
+          }
+        },
+        "ev15.p2": {
           "c0": {
             "type": "text",
             "lines": [
@@ -4700,24 +4822,45 @@
           "c0": {
             "type": "text",
             "lines": [
-              "A human-sized suit of stone armor. Dark runes cover",
-              "its chest, and it bars the stairway."
+              "A human-sized suit of stone armor. Faded runes",
+              "cover its chest, and it bars the stairway."
             ]
           }
         },
         "ev17.p1": {
-          "c0": {
+          "c1": {
             "type": "text",
             "lines": [
               "Whoever seeks the Goddess must prove their weight."
             ]
           },
-          "c5": {
+          "c7": {
             "type": "text",
             "lines": [
               "He knelt before crumbling away...",
               "\\N[1], I think he was waiting",
               "for you."
+            ]
+          },
+          "c12": {
+            "type": "text",
+            "lines": [
+              "I'm glad it was you",
+              "beside me in this trial."
+            ]
+          },
+          "c18": {
+            "type": "text",
+            "lines": [
+              "The trial is over. Let us",
+              "proceed with care."
+            ]
+          },
+          "c31": {
+            "type": "text",
+            "lines": [
+              "The trial asks for the priestess's light.",
+              "Without her, the armor will not move."
             ]
           }
         },
@@ -5787,43 +5930,50 @@
       "c17": {
         "type": "text",
         "lines": [
-          "Thank you so much for bringing Liora back",
-          "safely, \\N[1]. So that rune truly hid an",
-          "ancient temple of the Goddess…"
+          "Priest, the rune opened a temple.",
+          "At the altar, the Guardian put us to the test."
         ]
       },
-      "c21": {
+      "c20": {
         "type": "text",
         "lines": [
-          "The signs are gathering far too",
-          "quickly. I have an important request",
-          "for the two of you."
+          "Then the signs were true.",
+          "Thank you for returning unharmed,",
+          "\\N[1] and Liora."
         ]
       },
-      "c25": {
+      "c24": {
         "type": "text",
         "lines": [
-          "\\N[1], Liora… go to the bridge and",
-          "see why the hunters and",
-          "mercenaries still haven't returned."
+          "Hunters and mercenaries went",
+          "to the Divider River Bridge.",
+          "None of them returned."
         ]
       },
-      "c29": {
+      "c28": {
         "type": "text",
         "lines": [
-          "I'll go with you, \\N[1]. If something",
-          "is happening at the bridge,",
-          "we'll find out together."
+          "Head south, \\N[1] and Liora.",
+          "Leave the village through the world map",
+          "to the bridge, toward Regalia."
         ]
       },
-      "c42": {
+      "c32": {
         "type": "text",
         "lines": [
-          "Prologue — Part II complete! The road to the",
-          "bridge awaits in the next arc."
+          "I'll go with you, \\N[1].",
+          "We'll find out what happened at the bridge."
         ]
       },
-      "c48": {
+      "c44": {
+        "type": "text",
+        "lines": [
+          "Prologue — Part II complete!",
+          "Head south through the world map",
+          "to the Divider River Bridge."
+        ]
+      },
+      "c51": {
         "type": "text",
         "lines": [
           "Thanks to the Goddess, Liora returned safe and",
@@ -5831,7 +5981,7 @@
           "what the bandits wanted with the rune?"
         ]
       },
-      "c52": {
+      "c55": {
         "type": "text",
         "lines": [
           "Not yet, Priest. The rune reacted to my",
@@ -5839,7 +5989,7 @@
           "the end."
         ]
       },
-      "c57": {
+      "c60": {
         "type": "text",
         "lines": [
           "Liora left a Consecrated Candle ready in",
@@ -5847,7 +5997,7 @@
           "the village is waiting for one."
         ]
       },
-      "c68": {
+      "c71": {
         "type": "text",
         "lines": [
           "Please, \\N[1], go quickly to the",
@@ -5855,7 +6005,7 @@
           "village. I pray for Liora!"
         ]
       },
-      "c81": {
+      "c84": {
         "type": "text",
         "lines": [
           "Peace be with you, \\N[1]. I see in",
@@ -5863,7 +6013,7 @@
           "perhaps the call of the Fragments."
         ]
       },
-      "c85": {
+      "c88": {
         "type": "text",
         "lines": [
           "Before any duty, read this.",
@@ -5871,7 +6021,7 @@
           "among the sacristy papers."
         ]
       },
-      "c89": {
+      "c92": {
         "type": "text",
         "lines": [
           "The sheet says, in cramped handwriting:",
@@ -5879,7 +6029,7 @@
           "from death.\""
         ]
       },
-      "c93": {
+      "c96": {
         "type": "text",
         "lines": [
           "I should have burned this.",
@@ -5887,49 +6037,49 @@
           "since you woke up."
         ]
       },
-      "c97": {
+      "c100": {
         "type": "choices",
         "choices": [
           "Keep the sheet",
           "Return the sheet"
         ]
       },
-      "c100": {
+      "c103": {
         "type": "text",
         "lines": [
           "I'll keep it. If this speaks of me,",
           "I need to understand what it means."
         ]
       },
-      "c103": {
+      "c106": {
         "type": "text",
         "lines": [
           "May the Goddess protect you. Don't show",
           "that sheet to just anyone."
         ]
       },
-      "c108": {
+      "c111": {
         "type": "text",
         "lines": [
           "Keep it, Priest. I've already read",
           "enough for today."
         ]
       },
-      "c111": {
+      "c114": {
         "type": "text",
         "lines": [
           "Perhaps that's wisest. Even",
           "so, the words won't leave me."
         ]
       },
-      "c121": {
+      "c124": {
         "type": "text",
         "lines": [
           "Come back later. I need to think about",
           "what that sheet did to us."
         ]
       },
-      "c127": {
+      "c130": {
         "type": "text",
         "lines": [
           "I barely closed my eyes.",
@@ -5937,7 +6087,7 @@
           "from death… and you returned, \\N[1]."
         ]
       },
-      "c131": {
+      "c134": {
         "type": "text",
         "lines": [
           "I am a man of faith, not of",
@@ -5945,14 +6095,14 @@
           "I had opened the wrong door."
         ]
       },
-      "c135": {
+      "c138": {
         "type": "text",
         "lines": [
           "You don't have to carry",
           "this alone. I'm here."
         ]
       },
-      "c138": {
+      "c141": {
         "type": "text",
         "lines": [
           "Thank you. Tomorrow, or when my",
@@ -5960,7 +6110,7 @@
           "blessing. Come speak with me again."
         ]
       },
-      "c149": {
+      "c152": {
         "type": "text",
         "lines": [
           "You heard what I did not dare",
@@ -5968,7 +6118,7 @@
           "to grant you a blessing."
         ]
       },
-      "c155": {
+      "c158": {
         "type": "text",
         "lines": [
           "Your presence calms this church,",
@@ -5976,7 +6126,7 @@
           "your steps."
         ]
       },
-      "c165": {
+      "c168": {
         "type": "text",
         "lines": [
           "You have done much for us, \\N[1]. Go",
@@ -5984,14 +6134,14 @@
           "arises, I myself will come find you."
         ]
       },
-      "c174": {
+      "c177": {
         "type": "text",
         "lines": [
           "When the blessing ends, the stars",
           "already shine over the village."
         ]
       },
-      "c188": {
+      "c191": {
         "type": "text",
         "lines": [
           "Your father rests in peace, \\N[1]. I come",
@@ -5999,21 +6149,21 @@
           "a prayer for him."
         ]
       },
-      "c194": {
+      "c197": {
         "type": "text",
         "lines": [
           "Come in, \\N[1]. I was just",
           "praying for your father."
         ]
       },
-      "c199": {
+      "c202": {
         "type": "text",
         "lines": [
           "My mother asked me to see if you are",
           "well."
         ]
       },
-      "c202": {
+      "c205": {
         "type": "text",
         "lines": [
           "Tell her I am well, and that her strength",
@@ -6021,14 +6171,14 @@
           "leave her to dine alone."
         ]
       },
-      "c210": {
+      "c213": {
         "type": "text",
         "lines": [
           "Go back to your mother, \\N[1]. A full",
           "table heals more than any medicine."
         ]
       },
-      "c215": {
+      "c218": {
         "type": "text",
         "lines": [
           "Peace be with you, \\N[1]. Your mother",
@@ -6036,14 +6186,14 @@
           "now. Start with her."
         ]
       },
-      "c226": {
+      "c229": {
         "type": "text",
         "lines": [
           "Look after your sister, \\N[1]. She smiles for",
           "everyone, but she also lost her father."
         ]
       },
-      "c232": {
+      "c235": {
         "type": "text",
         "lines": [
           "Ravena is overworked at the inn.",
@@ -6051,7 +6201,7 @@
           "for you at the church."
         ]
       },
-      "c239": {
+      "c242": {
         "type": "text",
         "lines": [
           "The church doors will always be open",
@@ -6059,7 +6209,7 @@
           "mother today."
         ]
       },
-      "c245": {
+      "c248": {
         "type": "text",
         "lines": [
           "You've already done much for the village, \\N[1]. Go",
@@ -6310,9 +6460,81 @@
       "c0": {
         "type": "text",
         "lines": [
-          "He isn't an enemy, \\N[1]... he's a",
-          "trial. When the runes glow, defend",
-          "yourself. The light can reach him!"
+          "He isn't a bandit, \\N[1].",
+          "The Guardian is a trial."
+        ]
+      },
+      "c3": {
+        "type": "text",
+        "lines": [
+          "My Sacred Light wounds the runes.",
+          "When he gathers the pulse,",
+          "protect yourselves: Guard or Blessing."
+        ]
+      },
+      "c8": {
+        "type": "text",
+        "lines": [
+          "I trust you, \\N[1].",
+          "Stay by my side in this trial."
+        ]
+      },
+      "c14": {
+        "type": "text",
+        "lines": [
+          "The wait in the cave still weighs on me.",
+          "Even so, fight with me."
+        ]
+      },
+      "c19": {
+        "type": "text",
+        "lines": [
+          "Cover me while I cast.",
+          "My light opens the way."
+        ]
+      }
+    },
+    "CE20": {
+      "c1": {
+        "type": "text",
+        "lines": [
+          "I am with you. The Goddess unites us.",
+          "Feel the bond and hold firm!"
+        ]
+      },
+      "c10": {
+        "type": "text",
+        "lines": [
+          "I'm still here. I will not retreat.",
+          "Keep your guard up, please."
+        ]
+      },
+      "c15": {
+        "type": "text",
+        "lines": [
+          "Stay together. I'll cover what I can.",
+          "The Light can still wound him."
+        ]
+      }
+    },
+    "CE26": {
+      "c2": {
+        "type": "text",
+        "lines": [
+          "The runes on his chest are glowing!",
+          "Rune Pulse comes next.",
+          "Guard and Goddess's Blessing",
+          "reduce the area strike."
+        ]
+      }
+    },
+    "CE27": {
+      "c2": {
+        "type": "text",
+        "lines": [
+          "The runes crack, but he does not fall.",
+          "No reinforcements will come. This trial is all.",
+          "The Light can still pierce the stone."
         ]
       }
     },
