@@ -3,19 +3,18 @@
 > Meta: ≤ 45 linhas. Atualize sempre ao concluir uma issue, mudar de Wave ou encerrar uma sessão.
 
 ## Estado Atual
-- **Título Oficial:** **The Only Kingdom: Aethelis** (pipeline 100% nativo RMMZ; `VisuMZ_5_TiledMZ: false`).
-- **Branch de trabalho:** `feat/epic-70-split-builds-steam-full` (Épicos `#69` e `#70` ainda sem merge na `main`).
-- **Prólogo Parte 2 (Vilarejo 1) revisado em 2026-12-23**, versão itch.io `prologo-parte2-opus-rev1`, **aguardando playtest manual do Ivan**:
-  - Sequência obrigatória: Mãe → Irmã → Ravena → Padre → dormir → batidas na porta → resgate da Liora → altar do templo → Padre (fim do Prólogo, `SW #34`).
-  - Rotina Manhã/Tarde/Noite sem NPC duplicado (`Aethelis_Routine.js`).
-  - Porão, floresta à noite e saída sul travados conforme a história; ponte liberada só com `SW #34`.
-  - Inimigos visíveis em `Map004`, `Map009` e `Map012` (sem encontros aleatórios).
-  - Novo Jogo pergunta **Cenas +18** e **Conteúdo familiar** (Steam: só a primeira); **Carregar** no menu; Diário com Principais/Secundárias.
+- **Título Oficial:** **The Only Kingdom: Aethelis** (pipeline 100% nativo RMMZ; tilesets Winlu `7`–`12`).
+- **Branch:** `feat/prologue-redesign-winlu`. Onda 2 já commitada (`78e4186`). Onda 3 no disco, **sem commit/push** (pedido explícito).
+- **Épicos ativos:** `#100` e `#101` abertos até o playtest do Ivan. `#111` implementada; **não fechar** o Épico pai.
+- **Onda 3 (`#111`) implementada (2026-12-24), aguardando playtest.** Arquivos: `Map012`/`Map013`/`Troops` `#17`/`CommonEvents` `#19/#20/#23/#26/#27`/`en.json`.
+- **Map005 Anti-Caixote (2026-12-25), no disco, sem commit:** igreja com frontão, torre e vitral; Estalagem, Klegor, Clarice, Ferraria e Casa C com frontão + L ou dois níveis. KB `ART_AND_MAPPING_KB.md` §3.8. Render: `C:\Users\Ivan\AppData\Local\Temp\map05_arch_full.png`.
+- **Proteções Map005 preservadas:** chaminés EV28–EV31, escada da igreja `(41–43,14–15)`, placa sul EV51 `(27,39)`, varal nos postes, horta 2×3 da Clarice, portas EV13–EV18/EV24, saídas `(29–31,0)` e `(29–31,44)`.
+- **Validações Lead (Map005):** `check_passability` nas portas/rotas · `validate_references` ok · `validate_project` só avisos pré-existentes de diálogo/plugin.
 
 ## Pontos de Atenção
-- O rio do `Map001` provisório pode ser contornado pelo norte; quem segura o jogador antes do fim do Prólogo é a saída sul da vila.
-- Posição e sobreposição dos assets provisórios dos mapas ficam para a troca visual futura.
-- Faixa reservada ao Ato I: `SW #47–#64`, `VAR #24–#26`, CEs `#14–#15` (`VAR #24` e `#25` já em uso com o mesmo significado).
+- Fluxo canônico: Caverna → Templo → volta → Vila → Igreja/Padre → saída sul → Overworld `(12,63)` → Ponte.
+- Portas rentes ao chão em `Map005`. Torre da igreja bloqueada com tile 771 sob o cone 982.
+- Épicos `#100`/`#101` permanecem abertos até o playtest.
 
 ## Próximo Passo Imediato
-- Receber o resultado do playtest do Ivan, ajustar as decisões de design que ele pedir e só então seguir para o Ato I (Regalia).
+- Ivan revisa visualmente `Map005` (`map05_arch_full.png`) e o playtest da Onda 3. Sem commit até o Ivan pedir.

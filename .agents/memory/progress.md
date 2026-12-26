@@ -13,6 +13,10 @@
 - [x] **Sustentação Prólogo (`#29`, `#30`, `#32` em `#9`, 2026-12-10, PRs `#33`–`#35`):** refinamento das 3 CGs (`PRO_01`, `PRO_06B`, `PRO_10`), SE automotivo CC0 `Aethelis_CarEngine.ogg` e separação de Casa (`Map003`) e Distrito Corporativo (`Map006`) nas cutscenes de carro.
 - [x] **Épicos `#36`–`#38`, `#69` e `#70` (2026-12):** casa da família, Vilarejo 1 jogável, resgate da Liora, inglês completo e builds Steam/Completa.
 - [x] **Revisão do Prólogo Parte 2 (2026-12-23):** rotina por horário, sequência de missões, travas de porão/floresta/ponte, inimigos visíveis, perguntas no Novo Jogo e Carregar no menu (`prologo-parte2-opus-rev1`, aguardando playtest).
+- [x] **Onda 2 do redesign Winlu (2026-12-24, `#107`/`#108`/`#110`/`#112`):** família/igreja, Ravena/ferreiro/Javali Alfa, Clarice, inimigos visíveis em Map004/Map012, locale EN e audit Steam PASS. Commit `78e4186`.
+- [x] **Onda 3 do redesign Winlu (2026-12-24, `#111`):** clímax do Templo (enigma, Guardião, altar, gancho da ponte), locale EN, Steam PASS e builds locais Full/Steam. Sem commit; aguardando playtest.
+- [x] **Bases de conhecimento (2026-12-24):** `docs/knowledge/` — design, arte/Winlu, engenharia, storytelling e criação de personagens (`CHARACTER_CREATION_KB.md`, 738 linhas). Sem commit.
+- [x] **Map005 Anti-Caixote (2026-12-25):** igreja com frontão/torre/vitral e 5 casas com silhueta composta; KB §3.8. Sem commit; aguardando revisão visual.
 
 ## Backlog Macro
 - [ ] **Épico `#9` — Sustentação:** contínuo sob demanda (0 sub-issues abertas no momento).

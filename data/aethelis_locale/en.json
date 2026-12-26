@@ -3552,6 +3552,23 @@
               "pine, the way woodcutters do."
             ]
           }
+        },
+        "ev51.p0": {
+          "c0": {
+            "type": "text",
+            "lines": [
+              "South entrance to the village.",
+              "North: the square and the forest.",
+              "South: the road to Regalia."
+            ]
+          },
+          "c4": {
+            "type": "text",
+            "lines": [
+              "West: the inn and Klegor's house.",
+              "East: the church and the smithy."
+            ]
+          }
         }
       }
     },
