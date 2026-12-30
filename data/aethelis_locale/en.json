@@ -2536,8 +2536,8 @@
           "c5": {
             "type": "text",
             "lines": [
-              "Before beginning your journey, choose the",
-              "protagonist's name."
+              "Before beginning your journey,",
+              "choose the protagonist's name."
             ]
           },
           "c14": {
@@ -2551,14 +2551,14 @@
             "lines": [
               "Unfortunately, yes. We delivered the project last night,",
               "but I have to stay late today to put out the early",
-              "post-launch fires. You know how the office crew is…",
-              "if I'm not watching over everything, it all"
+              "post-launch fires."
             ]
           },
-          "c21": {
+          "c20": {
             "type": "text",
             "lines": [
-              "falls apart."
+              "You know how the office crew is…",
+              "If I'm not watching over everything, it all falls apart."
             ]
           },
           "c23": {
@@ -2709,39 +2709,47 @@
             "type": "text",
             "lines": [
               "Stop making a scene, \\N[1]. Have you looked at yourself?",
-              "Now you're just a pathetic unemployed loser. Wake up:",
-              "I never really loved you. I married you because it was",
-              "convenient, because you worked like a dog and"
+              "Now you're just a pathetic unemployed loser.",
+              "Wake up: I never really loved you."
             ]
           },
-          "c35": {
+          "c34": {
             "type": "text",
             "lines": [
-              "paid all the bills without asking questions."
+              "I married you because it was convenient,",
+              "because you worked like a dog",
+              "and paid all the bills without asking questions."
             ]
           },
-          "c37": {
+          "c38": {
             "type": "text",
             "lines": [
               "I spent years working myself to death for you…"
             ]
           },
-          "c39": {
+          "c40": {
             "type": "text",
             "lines": [
-              "And even then, being around you was boring as hell. You",
-              "were always a doormat — at the office and inside this",
-              "house. At least your boss knows how to treat a real",
-              "woman… and has a future. Grab your things and"
+              "And even then, being around you was boring as hell.",
+              "You were always a doormat — at the office",
+              "and inside this house."
             ]
           },
           "c44": {
             "type": "text",
             "lines": [
-              "get out of here. You're good for nothing anymore."
+              "At least your boss knows how to treat",
+              "a real woman… and has a future."
             ]
           },
-          "c46": {
+          "c47": {
+            "type": "text",
+            "lines": [
+              "Grab your things and get out of here.",
+              "You're good for nothing anymore."
+            ]
+          },
+          "c50": {
             "type": "text",
             "lines": [
               "The boss chuckles softly as she turns her face away,",
@@ -2882,8 +2890,8 @@
           "c1": {
             "type": "text",
             "lines": [
-              "You are already carrying a bundle of Dry",
-              "Firewood."
+              "You are already carrying",
+              "a bundle of Dry Firewood."
             ]
           },
           "c7": {
@@ -2897,8 +2905,8 @@
           "c1": {
             "type": "text",
             "lines": [
-              "You are already carrying fresh Field",
-              "Herbs."
+              "You are already carrying",
+              "fresh Field Herbs."
             ]
           },
           "c7": {
@@ -2912,8 +2920,8 @@
           "c1": {
             "type": "text",
             "lines": [
-              "You are already carrying Raw Iron",
-              "Ore."
+              "You are already carrying",
+              "Raw Iron Ore."
             ]
           },
           "c7": {
